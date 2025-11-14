@@ -1,0 +1,5 @@
+robotframework
+PyPDF2
+robotframework-seleniumlibrary
+robotframework-requests
+rpaframework-pdf

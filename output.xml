@@ -1,0 +1,2265 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.14.0 on win32)" generated="2025-11-13T09:56:33.807244" rpa="false" schemaversion="5">
+<suite id="s1" name="Check Pdf Text" source="C:\Users\david.nowak\VSCode Projects\pdf_checker\tests\check_pdf_text.robot">
+<test id="s1-t1" name="Vérifier Plusieurs Textes sur Plusieurs Pages" line="47">
+<kw name="Create List" owner="BuiltIn">
+<msg time="2025-11-13T09:56:33.946658" level="INFO">@{failures} = [ ]</msg>
+<var>@{failures}</var>
+<doc>Returns a list containing given items.</doc>
+<status status="PASS" start="2025-11-13T09:56:33.946006" elapsed="0.000719"/>
+</kw>
+<for flavor="IN">
+<iter>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:33.948991" level="INFO">Vérification du texte "VariaInvest - Assurance vie épargne à primes périodiques" à la page 1</msg>
+<arg>Vérification du texte "${text}" à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:33.948470" elapsed="0.000610"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Text Should Be On Page" owner="PDFKeywords">
+<msg time="2025-11-13T09:56:33.983498" level="INFO">--- Contenu extrait de la page 1 ---
+Assureur Groupe Mutuel Vie GMV SAPersonne assurée Madame Fanny Calabro ( 01.01.1984 / 42 ans / PA1) Service commissionnement, Rue des Cèdres 5 Case postale, 1919 Martigny Groupe MutuelConseiller IT PCDA Acquisition Offre établie le Validité 20.11.2025 Date d'effet 01.11.2025 Durée 20 ans Date de fin 31.10.204520.10.2025 VariaInvest - Assurance vie épargne à primes périodiques Prévoyance libre (3b) Offre n° 90000094155 Description de l'assurance principale L'assurance VariaInvest (VI) permet au preneur d'assurance de se constituer une solution de prévoyance mêlant une composante d'épargne garantie et une épargne investie dans des parts de fonds de placement. Ce produit offre des perspectives de rentabilité plus ou moins élevée, selon le plan d'investissement choisi par le preneur d'assurance, sur la base de son profil d'investisseur. Cette assurance prévoit en outre une éventuelle participation aux excédents sur l'épargne garantie, laquelle s'ajoute aux prestations qui seront versées à l'échéance du contrat, respectivement en cas de rachat avant terme, ou si la personne assurée décède prématurément. Assurance sur la vie qualifiée: La composante d'épargne investie de VariaInvest relève de l'assurance vie qualifiée au sens de la loi sur la surveillance des assurances. Il s'agit d'une assurance sur la vie dans laquelle le preneur d'assurance supporte un risque de perte dans le processus d'épargne lorsqu'il choisit un plan d'investissement contenant une composante d'épargne investie dans des parts de fonds de placement. Conditions d'assurances CGA 12002 - Edition 01.05.2023 Conditions générales pour l'assurance sur la vie 'VariaInvest' - VI CPA 10507 - Edition 01.05.2023 Conditions particulières applicables aux assurances complémentaires - Catégories DA, LP, RIG, IP et CI 1/ 22858 - 90000094155 - 20.10.2025 08:25:13.820 - v 225.6.1 p 50'000.00 (100%) 8
+--- Fin de page 1 ---</msg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<status status="PASS" start="2025-11-13T09:56:33.949359" elapsed="0.034332"/>
+</kw>
+<msg time="2025-11-13T09:56:33.983832" level="INFO">${status} = True</msg>
+<var>${status}</var>
+<arg>Text Should Be On Page</arg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2025-11-13T09:56:33.949221" elapsed="0.034633"/>
+</kw>
+<if>
+<branch type="IF" condition="not ${status}">
+<kw name="Set Variable" owner="BuiltIn">
+<var>${error_msg}</var>
+<arg>❌ Le texte '${text}' n'a pas été trouvé à la page ${page}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:33.984467" elapsed="0.000023"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>${error_msg}</arg>
+<arg>level=WARN</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:33.984581" elapsed="0.000015"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${failures}</arg>
+<arg>${error_msg}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:33.984662" elapsed="0.000014"/>
+</kw>
+<status status="NOT RUN" start="2025-11-13T09:56:33.984085" elapsed="0.000668"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:33.985475" level="INFO">✅ Le texte 'VariaInvest - Assurance vie épargne à primes périodiques' a été trouvé à la page 1</msg>
+<arg>✅ Le texte '${text}' a été trouvé à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:33.984874" elapsed="0.000657"/>
+</kw>
+<status status="PASS" start="2025-11-13T09:56:33.984788" elapsed="0.000779"/>
+</branch>
+<status status="PASS" start="2025-11-13T09:56:33.984007" elapsed="0.001583"/>
+</if>
+<var name="${text}">VariaInvest - Assurance vie épargne à primes périodiques</var>
+<var name="${page}">1</var>
+<status status="PASS" start="2025-11-13T09:56:33.948314" elapsed="0.037301"/>
+</iter>
+<iter>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:33.987228" level="INFO">Vérification du texte "Prévoyance libre (3b)" à la page 1</msg>
+<arg>Vérification du texte "${text}" à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:33.986162" elapsed="0.001374"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Text Should Be On Page" owner="PDFKeywords">
+<msg time="2025-11-13T09:56:34.008794" level="INFO">--- Contenu extrait de la page 1 ---
+Assureur Groupe Mutuel Vie GMV SAPersonne assurée Madame Fanny Calabro ( 01.01.1984 / 42 ans / PA1) Service commissionnement, Rue des Cèdres 5 Case postale, 1919 Martigny Groupe MutuelConseiller IT PCDA Acquisition Offre établie le Validité 20.11.2025 Date d'effet 01.11.2025 Durée 20 ans Date de fin 31.10.204520.10.2025 VariaInvest - Assurance vie épargne à primes périodiques Prévoyance libre (3b) Offre n° 90000094155 Description de l'assurance principale L'assurance VariaInvest (VI) permet au preneur d'assurance de se constituer une solution de prévoyance mêlant une composante d'épargne garantie et une épargne investie dans des parts de fonds de placement. Ce produit offre des perspectives de rentabilité plus ou moins élevée, selon le plan d'investissement choisi par le preneur d'assurance, sur la base de son profil d'investisseur. Cette assurance prévoit en outre une éventuelle participation aux excédents sur l'épargne garantie, laquelle s'ajoute aux prestations qui seront versées à l'échéance du contrat, respectivement en cas de rachat avant terme, ou si la personne assurée décède prématurément. Assurance sur la vie qualifiée: La composante d'épargne investie de VariaInvest relève de l'assurance vie qualifiée au sens de la loi sur la surveillance des assurances. Il s'agit d'une assurance sur la vie dans laquelle le preneur d'assurance supporte un risque de perte dans le processus d'épargne lorsqu'il choisit un plan d'investissement contenant une composante d'épargne investie dans des parts de fonds de placement. Conditions d'assurances CGA 12002 - Edition 01.05.2023 Conditions générales pour l'assurance sur la vie 'VariaInvest' - VI CPA 10507 - Edition 01.05.2023 Conditions particulières applicables aux assurances complémentaires - Catégories DA, LP, RIG, IP et CI 1/ 22858 - 90000094155 - 20.10.2025 08:25:13.820 - v 225.6.1 p 50'000.00 (100%) 8
+--- Fin de page 1 ---</msg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<status status="PASS" start="2025-11-13T09:56:33.988141" elapsed="0.020752"/>
+</kw>
+<msg time="2025-11-13T09:56:34.009011" level="INFO">${status} = True</msg>
+<var>${status}</var>
+<arg>Text Should Be On Page</arg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2025-11-13T09:56:33.987886" elapsed="0.021159"/>
+</kw>
+<if>
+<branch type="IF" condition="not ${status}">
+<kw name="Set Variable" owner="BuiltIn">
+<var>${error_msg}</var>
+<arg>❌ Le texte '${text}' n'a pas été trouvé à la page ${page}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.009366" elapsed="0.000021"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>${error_msg}</arg>
+<arg>level=WARN</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.009464" elapsed="0.000014"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${failures}</arg>
+<arg>${error_msg}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.009540" elapsed="0.000014"/>
+</kw>
+<status status="NOT RUN" start="2025-11-13T09:56:34.009146" elapsed="0.000432"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.009840" level="INFO">✅ Le texte 'Prévoyance libre (3b)' a été trouvé à la page 1</msg>
+<arg>✅ Le texte '${text}' a été trouvé à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.009676" elapsed="0.000204"/>
+</kw>
+<status status="PASS" start="2025-11-13T09:56:34.009601" elapsed="0.000306"/>
+</branch>
+<status status="PASS" start="2025-11-13T09:56:34.009117" elapsed="0.000807"/>
+</if>
+<var name="${text}">Prévoyance libre (3b)</var>
+<var name="${page}">1</var>
+<status status="PASS" start="2025-11-13T09:56:33.985831" elapsed="0.024114"/>
+</iter>
+<iter>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.010278" level="INFO">Vérification du texte "Description de l'assurance principale" à la page 1</msg>
+<arg>Vérification du texte "${text}" à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.010165" elapsed="0.000146"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Text Should Be On Page" owner="PDFKeywords">
+<msg time="2025-11-13T09:56:34.029925" level="INFO">--- Contenu extrait de la page 1 ---
+Assureur Groupe Mutuel Vie GMV SAPersonne assurée Madame Fanny Calabro ( 01.01.1984 / 42 ans / PA1) Service commissionnement, Rue des Cèdres 5 Case postale, 1919 Martigny Groupe MutuelConseiller IT PCDA Acquisition Offre établie le Validité 20.11.2025 Date d'effet 01.11.2025 Durée 20 ans Date de fin 31.10.204520.10.2025 VariaInvest - Assurance vie épargne à primes périodiques Prévoyance libre (3b) Offre n° 90000094155 Description de l'assurance principale L'assurance VariaInvest (VI) permet au preneur d'assurance de se constituer une solution de prévoyance mêlant une composante d'épargne garantie et une épargne investie dans des parts de fonds de placement. Ce produit offre des perspectives de rentabilité plus ou moins élevée, selon le plan d'investissement choisi par le preneur d'assurance, sur la base de son profil d'investisseur. Cette assurance prévoit en outre une éventuelle participation aux excédents sur l'épargne garantie, laquelle s'ajoute aux prestations qui seront versées à l'échéance du contrat, respectivement en cas de rachat avant terme, ou si la personne assurée décède prématurément. Assurance sur la vie qualifiée: La composante d'épargne investie de VariaInvest relève de l'assurance vie qualifiée au sens de la loi sur la surveillance des assurances. Il s'agit d'une assurance sur la vie dans laquelle le preneur d'assurance supporte un risque de perte dans le processus d'épargne lorsqu'il choisit un plan d'investissement contenant une composante d'épargne investie dans des parts de fonds de placement. Conditions d'assurances CGA 12002 - Edition 01.05.2023 Conditions générales pour l'assurance sur la vie 'VariaInvest' - VI CPA 10507 - Edition 01.05.2023 Conditions particulières applicables aux assurances complémentaires - Catégories DA, LP, RIG, IP et CI 1/ 22858 - 90000094155 - 20.10.2025 08:25:13.820 - v 225.6.1 p 50'000.00 (100%) 8
+--- Fin de page 1 ---</msg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<status status="PASS" start="2025-11-13T09:56:34.010477" elapsed="0.019538"/>
+</kw>
+<msg time="2025-11-13T09:56:34.030125" level="INFO">${status} = True</msg>
+<var>${status}</var>
+<arg>Text Should Be On Page</arg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.010388" elapsed="0.019756"/>
+</kw>
+<if>
+<branch type="IF" condition="not ${status}">
+<kw name="Set Variable" owner="BuiltIn">
+<var>${error_msg}</var>
+<arg>❌ Le texte '${text}' n'a pas été trouvé à la page ${page}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.030440" elapsed="0.000021"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>${error_msg}</arg>
+<arg>level=WARN</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.030536" elapsed="0.000014"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${failures}</arg>
+<arg>${error_msg}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.030609" elapsed="0.000011"/>
+</kw>
+<status status="NOT RUN" start="2025-11-13T09:56:34.030226" elapsed="0.000416"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.030900" level="INFO">✅ Le texte 'Description de l'assurance principale' a été trouvé à la page 1</msg>
+<arg>✅ Le texte '${text}' a été trouvé à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.030723" elapsed="0.000219"/>
+</kw>
+<status status="PASS" start="2025-11-13T09:56:34.030664" elapsed="0.000306"/>
+</branch>
+<status status="PASS" start="2025-11-13T09:56:34.030204" elapsed="0.000783"/>
+</if>
+<var name="${text}">Description de l'assurance principale</var>
+<var name="${page}">1</var>
+<status status="PASS" start="2025-11-13T09:56:34.010101" elapsed="0.020905"/>
+</iter>
+<iter>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.031567" level="INFO">Vérification du texte "Conditions d'assurances" à la page 1</msg>
+<arg>Vérification du texte "${text}" à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.031415" elapsed="0.000195"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Text Should Be On Page" owner="PDFKeywords">
+<msg time="2025-11-13T09:56:34.052095" level="INFO">--- Contenu extrait de la page 1 ---
+Assureur Groupe Mutuel Vie GMV SAPersonne assurée Madame Fanny Calabro ( 01.01.1984 / 42 ans / PA1) Service commissionnement, Rue des Cèdres 5 Case postale, 1919 Martigny Groupe MutuelConseiller IT PCDA Acquisition Offre établie le Validité 20.11.2025 Date d'effet 01.11.2025 Durée 20 ans Date de fin 31.10.204520.10.2025 VariaInvest - Assurance vie épargne à primes périodiques Prévoyance libre (3b) Offre n° 90000094155 Description de l'assurance principale L'assurance VariaInvest (VI) permet au preneur d'assurance de se constituer une solution de prévoyance mêlant une composante d'épargne garantie et une épargne investie dans des parts de fonds de placement. Ce produit offre des perspectives de rentabilité plus ou moins élevée, selon le plan d'investissement choisi par le preneur d'assurance, sur la base de son profil d'investisseur. Cette assurance prévoit en outre une éventuelle participation aux excédents sur l'épargne garantie, laquelle s'ajoute aux prestations qui seront versées à l'échéance du contrat, respectivement en cas de rachat avant terme, ou si la personne assurée décède prématurément. Assurance sur la vie qualifiée: La composante d'épargne investie de VariaInvest relève de l'assurance vie qualifiée au sens de la loi sur la surveillance des assurances. Il s'agit d'une assurance sur la vie dans laquelle le preneur d'assurance supporte un risque de perte dans le processus d'épargne lorsqu'il choisit un plan d'investissement contenant une composante d'épargne investie dans des parts de fonds de placement. Conditions d'assurances CGA 12002 - Edition 01.05.2023 Conditions générales pour l'assurance sur la vie 'VariaInvest' - VI CPA 10507 - Edition 01.05.2023 Conditions particulières applicables aux assurances complémentaires - Catégories DA, LP, RIG, IP et CI 1/ 22858 - 90000094155 - 20.10.2025 08:25:13.820 - v 225.6.1 p 50'000.00 (100%) 8
+--- Fin de page 1 ---</msg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<status status="PASS" start="2025-11-13T09:56:34.031801" elapsed="0.020407"/>
+</kw>
+<msg time="2025-11-13T09:56:34.052318" level="INFO">${status} = True</msg>
+<var>${status}</var>
+<arg>Text Should Be On Page</arg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.031705" elapsed="0.020632"/>
+</kw>
+<if>
+<branch type="IF" condition="not ${status}">
+<kw name="Set Variable" owner="BuiltIn">
+<var>${error_msg}</var>
+<arg>❌ Le texte '${text}' n'a pas été trouvé à la page ${page}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.052615" elapsed="0.000018"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>${error_msg}</arg>
+<arg>level=WARN</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.052707" elapsed="0.000014"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${failures}</arg>
+<arg>${error_msg}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.052778" elapsed="0.000012"/>
+</kw>
+<status status="NOT RUN" start="2025-11-13T09:56:34.052418" elapsed="0.000394"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.053052" level="INFO">✅ Le texte 'Conditions d'assurances' a été trouvé à la page 1</msg>
+<arg>✅ Le texte '${text}' a été trouvé à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.052895" elapsed="0.000194"/>
+</kw>
+<status status="PASS" start="2025-11-13T09:56:34.052834" elapsed="0.000280"/>
+</branch>
+<status status="PASS" start="2025-11-13T09:56:34.052396" elapsed="0.000734"/>
+</if>
+<var name="${text}">Conditions d'assurances</var>
+<var name="${page}">1</var>
+<status status="PASS" start="2025-11-13T09:56:34.031321" elapsed="0.021828"/>
+</iter>
+<iter>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.053461" level="INFO">Vérification du texte "CGA 12002 - Edition 01.05.2023" à la page 1</msg>
+<arg>Vérification du texte "${text}" à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.053354" elapsed="0.000138"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Text Should Be On Page" owner="PDFKeywords">
+<msg time="2025-11-13T09:56:34.072177" level="INFO">--- Contenu extrait de la page 1 ---
+Assureur Groupe Mutuel Vie GMV SAPersonne assurée Madame Fanny Calabro ( 01.01.1984 / 42 ans / PA1) Service commissionnement, Rue des Cèdres 5 Case postale, 1919 Martigny Groupe MutuelConseiller IT PCDA Acquisition Offre établie le Validité 20.11.2025 Date d'effet 01.11.2025 Durée 20 ans Date de fin 31.10.204520.10.2025 VariaInvest - Assurance vie épargne à primes périodiques Prévoyance libre (3b) Offre n° 90000094155 Description de l'assurance principale L'assurance VariaInvest (VI) permet au preneur d'assurance de se constituer une solution de prévoyance mêlant une composante d'épargne garantie et une épargne investie dans des parts de fonds de placement. Ce produit offre des perspectives de rentabilité plus ou moins élevée, selon le plan d'investissement choisi par le preneur d'assurance, sur la base de son profil d'investisseur. Cette assurance prévoit en outre une éventuelle participation aux excédents sur l'épargne garantie, laquelle s'ajoute aux prestations qui seront versées à l'échéance du contrat, respectivement en cas de rachat avant terme, ou si la personne assurée décède prématurément. Assurance sur la vie qualifiée: La composante d'épargne investie de VariaInvest relève de l'assurance vie qualifiée au sens de la loi sur la surveillance des assurances. Il s'agit d'une assurance sur la vie dans laquelle le preneur d'assurance supporte un risque de perte dans le processus d'épargne lorsqu'il choisit un plan d'investissement contenant une composante d'épargne investie dans des parts de fonds de placement. Conditions d'assurances CGA 12002 - Edition 01.05.2023 Conditions générales pour l'assurance sur la vie 'VariaInvest' - VI CPA 10507 - Edition 01.05.2023 Conditions particulières applicables aux assurances complémentaires - Catégories DA, LP, RIG, IP et CI 1/ 22858 - 90000094155 - 20.10.2025 08:25:13.820 - v 225.6.1 p 50'000.00 (100%) 8
+--- Fin de page 1 ---</msg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<status status="PASS" start="2025-11-13T09:56:34.053653" elapsed="0.018610"/>
+</kw>
+<msg time="2025-11-13T09:56:34.072371" level="INFO">${status} = True</msg>
+<var>${status}</var>
+<arg>Text Should Be On Page</arg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.053565" elapsed="0.018825"/>
+</kw>
+<if>
+<branch type="IF" condition="not ${status}">
+<kw name="Set Variable" owner="BuiltIn">
+<var>${error_msg}</var>
+<arg>❌ Le texte '${text}' n'a pas été trouvé à la page ${page}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.072667" elapsed="0.000020"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>${error_msg}</arg>
+<arg>level=WARN</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.072759" elapsed="0.000014"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${failures}</arg>
+<arg>${error_msg}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.072829" elapsed="0.000013"/>
+</kw>
+<status status="NOT RUN" start="2025-11-13T09:56:34.072481" elapsed="0.000383"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.073077" level="INFO">✅ Le texte 'CGA 12002 - Edition 01.05.2023' a été trouvé à la page 1</msg>
+<arg>✅ Le texte '${text}' a été trouvé à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.072940" elapsed="0.000172"/>
+</kw>
+<status status="PASS" start="2025-11-13T09:56:34.072883" elapsed="0.000254"/>
+</branch>
+<status status="PASS" start="2025-11-13T09:56:34.072448" elapsed="0.000714"/>
+</if>
+<var name="${text}">CGA 12002 - Edition 01.05.2023</var>
+<var name="${page}">1</var>
+<status status="PASS" start="2025-11-13T09:56:34.053293" elapsed="0.019887"/>
+</iter>
+<iter>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.073479" level="INFO">Vérification du texte "CPA 10507 - Edition 01.05.2023" à la page 1</msg>
+<arg>Vérification du texte "${text}" à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.073373" elapsed="0.000136"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Text Should Be On Page" owner="PDFKeywords">
+<msg time="2025-11-13T09:56:34.092360" level="INFO">--- Contenu extrait de la page 1 ---
+Assureur Groupe Mutuel Vie GMV SAPersonne assurée Madame Fanny Calabro ( 01.01.1984 / 42 ans / PA1) Service commissionnement, Rue des Cèdres 5 Case postale, 1919 Martigny Groupe MutuelConseiller IT PCDA Acquisition Offre établie le Validité 20.11.2025 Date d'effet 01.11.2025 Durée 20 ans Date de fin 31.10.204520.10.2025 VariaInvest - Assurance vie épargne à primes périodiques Prévoyance libre (3b) Offre n° 90000094155 Description de l'assurance principale L'assurance VariaInvest (VI) permet au preneur d'assurance de se constituer une solution de prévoyance mêlant une composante d'épargne garantie et une épargne investie dans des parts de fonds de placement. Ce produit offre des perspectives de rentabilité plus ou moins élevée, selon le plan d'investissement choisi par le preneur d'assurance, sur la base de son profil d'investisseur. Cette assurance prévoit en outre une éventuelle participation aux excédents sur l'épargne garantie, laquelle s'ajoute aux prestations qui seront versées à l'échéance du contrat, respectivement en cas de rachat avant terme, ou si la personne assurée décède prématurément. Assurance sur la vie qualifiée: La composante d'épargne investie de VariaInvest relève de l'assurance vie qualifiée au sens de la loi sur la surveillance des assurances. Il s'agit d'une assurance sur la vie dans laquelle le preneur d'assurance supporte un risque de perte dans le processus d'épargne lorsqu'il choisit un plan d'investissement contenant une composante d'épargne investie dans des parts de fonds de placement. Conditions d'assurances CGA 12002 - Edition 01.05.2023 Conditions générales pour l'assurance sur la vie 'VariaInvest' - VI CPA 10507 - Edition 01.05.2023 Conditions particulières applicables aux assurances complémentaires - Catégories DA, LP, RIG, IP et CI 1/ 22858 - 90000094155 - 20.10.2025 08:25:13.820 - v 225.6.1 p 50'000.00 (100%) 8
+--- Fin de page 1 ---</msg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<status status="PASS" start="2025-11-13T09:56:34.073666" elapsed="0.018815"/>
+</kw>
+<msg time="2025-11-13T09:56:34.092598" level="INFO">${status} = True</msg>
+<var>${status}</var>
+<arg>Text Should Be On Page</arg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.073580" elapsed="0.019038"/>
+</kw>
+<if>
+<branch type="IF" condition="not ${status}">
+<kw name="Set Variable" owner="BuiltIn">
+<var>${error_msg}</var>
+<arg>❌ Le texte '${text}' n'a pas été trouvé à la page ${page}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.092904" elapsed="0.000018"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>${error_msg}</arg>
+<arg>level=WARN</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.092998" elapsed="0.000014"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${failures}</arg>
+<arg>${error_msg}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.093074" elapsed="0.000013"/>
+</kw>
+<status status="NOT RUN" start="2025-11-13T09:56:34.092705" elapsed="0.000404"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.093340" level="INFO">✅ Le texte 'CPA 10507 - Edition 01.05.2023' a été trouvé à la page 1</msg>
+<arg>✅ Le texte '${text}' a été trouvé à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.093193" elapsed="0.000184"/>
+</kw>
+<status status="PASS" start="2025-11-13T09:56:34.093131" elapsed="0.000273"/>
+</branch>
+<status status="PASS" start="2025-11-13T09:56:34.092680" elapsed="0.000741"/>
+</if>
+<var name="${text}">CPA 10507 - Edition 01.05.2023</var>
+<var name="${page}">1</var>
+<status status="PASS" start="2025-11-13T09:56:34.073317" elapsed="0.020124"/>
+</iter>
+<iter>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.093781" level="INFO">Vérification du texte "Prestations assurées" à la page 2</msg>
+<arg>Vérification du texte "${text}" à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.093669" elapsed="0.000146"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Text Should Be On Page" owner="PDFKeywords">
+<msg time="2025-11-13T09:56:34.114086" level="INFO">--- Contenu extrait de la page 2 ---
+Prestations assurées Prime annuelle Prestation Assurance principale Assurance sur la vie « VariaInvest » - VI Capital en cas de vie le 01.11.2045 correspondant à l'épargne accumulée constituée, selon le plan d'investissement choisi, de : - Epargne garantie S'ajoute la participation aux excédents provenant de l'épargne garantie, laquelle varie selon le scénario de rendement retenu - Epargne investie en parts de fonds de placementProjections selon 3 scénarios de rendement*: CHF 43'732.00 Défavorable : CHF 5'761.00 Moyen : CHF 8'544.00 Favorable : CHF 11'513.00 Défavorable : CHF 0.00 Moyen : CHF 0.00 Favorable : CHF 0.00CHF 2'500.00 Capital en cas de décès avant le 01.11.2045 : 101% de l'épargne accumulée jusqu'au jour du décès, comprenant l'épargne garantie et l'épargne investie en parts de fonds de placement. S'ajoute la participation aux excédents accumulée jusqu'au jour du décès. * Les exemples de calcul indiqués ci-dessus reposent sur des hypothèses et, pour la partie de l'épargne investie en fonds de placement, sur des données historiques de marché. Les performances passées ne sont pas un indicateur des performances futures, de sorte que les valeurs effectives d'épargne investie en parts de fonds de placement peuvent être inférieures ou supérieures aux projections indiquées ci-dessus. Il en va de même du niveau de participation aux excédents finalement atteint. Les montants indiqués ci-dessus sont des exemples de calcul des prestations et ont pour seul but d'illustrer l'offre. Ils ne sont pas garantis et aucune obligation contractuelle ne saurait en être déduite. Les projections détaillées des valeurs se trouvent dans la partie « Evolution des valeurs de l'assurance épargne selon 3 scénarios de rendement » de cette offre. Assurances complémentaires Libération du paiement des primes en cas d'incapacité de gain par suite de maladie ou d'accident après un délai d'attente de 3 mois, jusqu'au 01.11.2045.CHF 117.50Libération du paiement des primes en cas d'incapacité de gain - LP Financement de l'assurance Périodicité choisie : prime mensuelle 218.15 Prime annualisée du 01.11.2025 au 31.10.2045 (montant basé sur la périodicité choisie) 2'617.80 Les primes sont payables d'avance, la 1ère fois le 01.11.2025. 2/ 22858 - 90000094155 - 20.10.2025 08:25:13.820 - v 225.6.1 p 50'000.00 (100%) 8
+--- Fin de page 2 ---</msg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<status status="PASS" start="2025-11-13T09:56:34.093982" elapsed="0.020189"/>
+</kw>
+<msg time="2025-11-13T09:56:34.114272" level="INFO">${status} = True</msg>
+<var>${status}</var>
+<arg>Text Should Be On Page</arg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.093894" elapsed="0.020396"/>
+</kw>
+<if>
+<branch type="IF" condition="not ${status}">
+<kw name="Set Variable" owner="BuiltIn">
+<var>${error_msg}</var>
+<arg>❌ Le texte '${text}' n'a pas été trouvé à la page ${page}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.114541" elapsed="0.000018"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>${error_msg}</arg>
+<arg>level=WARN</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.114637" elapsed="0.000014"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${failures}</arg>
+<arg>${error_msg}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.114709" elapsed="0.000013"/>
+</kw>
+<status status="NOT RUN" start="2025-11-13T09:56:34.114366" elapsed="0.000377"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.114960" level="INFO">✅ Le texte 'Prestations assurées' a été trouvé à la page 2</msg>
+<arg>✅ Le texte '${text}' a été trouvé à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.114823" elapsed="0.000183"/>
+</kw>
+<status status="PASS" start="2025-11-13T09:56:34.114764" elapsed="0.000270"/>
+</branch>
+<status status="PASS" start="2025-11-13T09:56:34.114345" elapsed="0.000704"/>
+</if>
+<var name="${text}">Prestations assurées</var>
+<var name="${page}">2</var>
+<status status="PASS" start="2025-11-13T09:56:34.093602" elapsed="0.021465"/>
+</iter>
+<iter>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.115372" level="INFO">Vérification du texte "Financement de l'assurance" à la page 2</msg>
+<arg>Vérification du texte "${text}" à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.115267" elapsed="0.000137"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Text Should Be On Page" owner="PDFKeywords">
+<msg time="2025-11-13T09:56:34.135102" level="INFO">--- Contenu extrait de la page 2 ---
+Prestations assurées Prime annuelle Prestation Assurance principale Assurance sur la vie « VariaInvest » - VI Capital en cas de vie le 01.11.2045 correspondant à l'épargne accumulée constituée, selon le plan d'investissement choisi, de : - Epargne garantie S'ajoute la participation aux excédents provenant de l'épargne garantie, laquelle varie selon le scénario de rendement retenu - Epargne investie en parts de fonds de placementProjections selon 3 scénarios de rendement*: CHF 43'732.00 Défavorable : CHF 5'761.00 Moyen : CHF 8'544.00 Favorable : CHF 11'513.00 Défavorable : CHF 0.00 Moyen : CHF 0.00 Favorable : CHF 0.00CHF 2'500.00 Capital en cas de décès avant le 01.11.2045 : 101% de l'épargne accumulée jusqu'au jour du décès, comprenant l'épargne garantie et l'épargne investie en parts de fonds de placement. S'ajoute la participation aux excédents accumulée jusqu'au jour du décès. * Les exemples de calcul indiqués ci-dessus reposent sur des hypothèses et, pour la partie de l'épargne investie en fonds de placement, sur des données historiques de marché. Les performances passées ne sont pas un indicateur des performances futures, de sorte que les valeurs effectives d'épargne investie en parts de fonds de placement peuvent être inférieures ou supérieures aux projections indiquées ci-dessus. Il en va de même du niveau de participation aux excédents finalement atteint. Les montants indiqués ci-dessus sont des exemples de calcul des prestations et ont pour seul but d'illustrer l'offre. Ils ne sont pas garantis et aucune obligation contractuelle ne saurait en être déduite. Les projections détaillées des valeurs se trouvent dans la partie « Evolution des valeurs de l'assurance épargne selon 3 scénarios de rendement » de cette offre. Assurances complémentaires Libération du paiement des primes en cas d'incapacité de gain par suite de maladie ou d'accident après un délai d'attente de 3 mois, jusqu'au 01.11.2045.CHF 117.50Libération du paiement des primes en cas d'incapacité de gain - LP Financement de l'assurance Périodicité choisie : prime mensuelle 218.15 Prime annualisée du 01.11.2025 au 31.10.2045 (montant basé sur la périodicité choisie) 2'617.80 Les primes sont payables d'avance, la 1ère fois le 01.11.2025. 2/ 22858 - 90000094155 - 20.10.2025 08:25:13.820 - v 225.6.1 p 50'000.00 (100%) 8
+--- Fin de page 2 ---</msg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<status status="PASS" start="2025-11-13T09:56:34.115564" elapsed="0.019644"/>
+</kw>
+<msg time="2025-11-13T09:56:34.135315" level="INFO">${status} = True</msg>
+<var>${status}</var>
+<arg>Text Should Be On Page</arg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.115477" elapsed="0.019857"/>
+</kw>
+<if>
+<branch type="IF" condition="not ${status}">
+<kw name="Set Variable" owner="BuiltIn">
+<var>${error_msg}</var>
+<arg>❌ Le texte '${text}' n'a pas été trouvé à la page ${page}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.135603" elapsed="0.000020"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>${error_msg}</arg>
+<arg>level=WARN</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.135696" elapsed="0.000013"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${failures}</arg>
+<arg>${error_msg}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.135768" elapsed="0.000014"/>
+</kw>
+<status status="NOT RUN" start="2025-11-13T09:56:34.135414" elapsed="0.000391"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.136037" level="INFO">✅ Le texte 'Financement de l'assurance' a été trouvé à la page 2</msg>
+<arg>✅ Le texte '${text}' a été trouvé à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.135886" elapsed="0.000187"/>
+</kw>
+<status status="PASS" start="2025-11-13T09:56:34.135827" elapsed="0.000272"/>
+</branch>
+<status status="PASS" start="2025-11-13T09:56:34.135392" elapsed="0.000723"/>
+</if>
+<var name="${text}">Financement de l'assurance</var>
+<var name="${page}">2</var>
+<status status="PASS" start="2025-11-13T09:56:34.115209" elapsed="0.020936"/>
+</iter>
+<iter>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.136453" level="INFO">Vérification du texte "218.15" à la page 2</msg>
+<arg>Vérification du texte "${text}" à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.136346" elapsed="0.000137"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Text Should Be On Page" owner="PDFKeywords">
+<msg time="2025-11-13T09:56:34.156363" level="INFO">--- Contenu extrait de la page 2 ---
+Prestations assurées Prime annuelle Prestation Assurance principale Assurance sur la vie « VariaInvest » - VI Capital en cas de vie le 01.11.2045 correspondant à l'épargne accumulée constituée, selon le plan d'investissement choisi, de : - Epargne garantie S'ajoute la participation aux excédents provenant de l'épargne garantie, laquelle varie selon le scénario de rendement retenu - Epargne investie en parts de fonds de placementProjections selon 3 scénarios de rendement*: CHF 43'732.00 Défavorable : CHF 5'761.00 Moyen : CHF 8'544.00 Favorable : CHF 11'513.00 Défavorable : CHF 0.00 Moyen : CHF 0.00 Favorable : CHF 0.00CHF 2'500.00 Capital en cas de décès avant le 01.11.2045 : 101% de l'épargne accumulée jusqu'au jour du décès, comprenant l'épargne garantie et l'épargne investie en parts de fonds de placement. S'ajoute la participation aux excédents accumulée jusqu'au jour du décès. * Les exemples de calcul indiqués ci-dessus reposent sur des hypothèses et, pour la partie de l'épargne investie en fonds de placement, sur des données historiques de marché. Les performances passées ne sont pas un indicateur des performances futures, de sorte que les valeurs effectives d'épargne investie en parts de fonds de placement peuvent être inférieures ou supérieures aux projections indiquées ci-dessus. Il en va de même du niveau de participation aux excédents finalement atteint. Les montants indiqués ci-dessus sont des exemples de calcul des prestations et ont pour seul but d'illustrer l'offre. Ils ne sont pas garantis et aucune obligation contractuelle ne saurait en être déduite. Les projections détaillées des valeurs se trouvent dans la partie « Evolution des valeurs de l'assurance épargne selon 3 scénarios de rendement » de cette offre. Assurances complémentaires Libération du paiement des primes en cas d'incapacité de gain par suite de maladie ou d'accident après un délai d'attente de 3 mois, jusqu'au 01.11.2045.CHF 117.50Libération du paiement des primes en cas d'incapacité de gain - LP Financement de l'assurance Périodicité choisie : prime mensuelle 218.15 Prime annualisée du 01.11.2025 au 31.10.2045 (montant basé sur la périodicité choisie) 2'617.80 Les primes sont payables d'avance, la 1ère fois le 01.11.2025. 2/ 22858 - 90000094155 - 20.10.2025 08:25:13.820 - v 225.6.1 p 50'000.00 (100%) 8
+--- Fin de page 2 ---</msg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<status status="PASS" start="2025-11-13T09:56:34.136640" elapsed="0.019821"/>
+</kw>
+<msg time="2025-11-13T09:56:34.156571" level="INFO">${status} = True</msg>
+<var>${status}</var>
+<arg>Text Should Be On Page</arg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.136555" elapsed="0.020034"/>
+</kw>
+<if>
+<branch type="IF" condition="not ${status}">
+<kw name="Set Variable" owner="BuiltIn">
+<var>${error_msg}</var>
+<arg>❌ Le texte '${text}' n'a pas été trouvé à la page ${page}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.156865" elapsed="0.000020"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>${error_msg}</arg>
+<arg>level=WARN</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.156959" elapsed="0.000024"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${failures}</arg>
+<arg>${error_msg}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.157045" elapsed="0.000014"/>
+</kw>
+<status status="NOT RUN" start="2025-11-13T09:56:34.156671" elapsed="0.000410"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.157316" level="INFO">✅ Le texte '218.15' a été trouvé à la page 2</msg>
+<arg>✅ Le texte '${text}' a été trouvé à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.157167" elapsed="0.000186"/>
+</kw>
+<status status="PASS" start="2025-11-13T09:56:34.157103" elapsed="0.000276"/>
+</branch>
+<status status="PASS" start="2025-11-13T09:56:34.156649" elapsed="0.000747"/>
+</if>
+<var name="${text}">218.15</var>
+<var name="${page}">2</var>
+<status status="PASS" start="2025-11-13T09:56:34.136289" elapsed="0.021125"/>
+</iter>
+<iter>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.157732" level="INFO">Vérification du texte "2'617.80" à la page 2</msg>
+<arg>Vérification du texte "${text}" à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.157622" elapsed="0.000142"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Text Should Be On Page" owner="PDFKeywords">
+<msg time="2025-11-13T09:56:34.177538" level="INFO">--- Contenu extrait de la page 2 ---
+Prestations assurées Prime annuelle Prestation Assurance principale Assurance sur la vie « VariaInvest » - VI Capital en cas de vie le 01.11.2045 correspondant à l'épargne accumulée constituée, selon le plan d'investissement choisi, de : - Epargne garantie S'ajoute la participation aux excédents provenant de l'épargne garantie, laquelle varie selon le scénario de rendement retenu - Epargne investie en parts de fonds de placementProjections selon 3 scénarios de rendement*: CHF 43'732.00 Défavorable : CHF 5'761.00 Moyen : CHF 8'544.00 Favorable : CHF 11'513.00 Défavorable : CHF 0.00 Moyen : CHF 0.00 Favorable : CHF 0.00CHF 2'500.00 Capital en cas de décès avant le 01.11.2045 : 101% de l'épargne accumulée jusqu'au jour du décès, comprenant l'épargne garantie et l'épargne investie en parts de fonds de placement. S'ajoute la participation aux excédents accumulée jusqu'au jour du décès. * Les exemples de calcul indiqués ci-dessus reposent sur des hypothèses et, pour la partie de l'épargne investie en fonds de placement, sur des données historiques de marché. Les performances passées ne sont pas un indicateur des performances futures, de sorte que les valeurs effectives d'épargne investie en parts de fonds de placement peuvent être inférieures ou supérieures aux projections indiquées ci-dessus. Il en va de même du niveau de participation aux excédents finalement atteint. Les montants indiqués ci-dessus sont des exemples de calcul des prestations et ont pour seul but d'illustrer l'offre. Ils ne sont pas garantis et aucune obligation contractuelle ne saurait en être déduite. Les projections détaillées des valeurs se trouvent dans la partie « Evolution des valeurs de l'assurance épargne selon 3 scénarios de rendement » de cette offre. Assurances complémentaires Libération du paiement des primes en cas d'incapacité de gain par suite de maladie ou d'accident après un délai d'attente de 3 mois, jusqu'au 01.11.2045.CHF 117.50Libération du paiement des primes en cas d'incapacité de gain - LP Financement de l'assurance Périodicité choisie : prime mensuelle 218.15 Prime annualisée du 01.11.2025 au 31.10.2045 (montant basé sur la périodicité choisie) 2'617.80 Les primes sont payables d'avance, la 1ère fois le 01.11.2025. 2/ 22858 - 90000094155 - 20.10.2025 08:25:13.820 - v 225.6.1 p 50'000.00 (100%) 8
+--- Fin de page 2 ---</msg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<status status="PASS" start="2025-11-13T09:56:34.157926" elapsed="0.019713"/>
+</kw>
+<msg time="2025-11-13T09:56:34.177737" level="INFO">${status} = True</msg>
+<var>${status}</var>
+<arg>Text Should Be On Page</arg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.157837" elapsed="0.019918"/>
+</kw>
+<if>
+<branch type="IF" condition="not ${status}">
+<kw name="Set Variable" owner="BuiltIn">
+<var>${error_msg}</var>
+<arg>❌ Le texte '${text}' n'a pas été trouvé à la page ${page}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.178015" elapsed="0.000020"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>${error_msg}</arg>
+<arg>level=WARN</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.178111" elapsed="0.000014"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${failures}</arg>
+<arg>${error_msg}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.178184" elapsed="0.000013"/>
+</kw>
+<status status="NOT RUN" start="2025-11-13T09:56:34.177831" elapsed="0.000388"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.178437" level="INFO">✅ Le texte '2'617.80' a été trouvé à la page 2</msg>
+<arg>✅ Le texte '${text}' a été trouvé à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.178298" elapsed="0.000176"/>
+</kw>
+<status status="PASS" start="2025-11-13T09:56:34.178240" elapsed="0.000260"/>
+</branch>
+<status status="PASS" start="2025-11-13T09:56:34.177811" elapsed="0.000706"/>
+</if>
+<var name="${text}">2'617.80</var>
+<var name="${page}">2</var>
+<status status="PASS" start="2025-11-13T09:56:34.157563" elapsed="0.020972"/>
+</iter>
+<iter>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.178842" level="INFO">Vérification du texte "Répartition de la prime d'épargne" à la page 3</msg>
+<arg>Vérification du texte "${text}" à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.178736" elapsed="0.000136"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Text Should Be On Page" owner="PDFKeywords">
+<msg time="2025-11-13T09:56:34.195858" level="INFO">--- Contenu extrait de la page 3 ---
+Répartition de la prime d'épargne Plan d'investissement 1 (Sécurité) :Répartition de la prime d'épargne correspondant au plan d'investissement choisi dans le profil d'investisseur. Epargne garantie 100 % Epargne investie en parts de fonds de placement0 % Participation aux excédents L'épargne garantie donne droit à une éventuelle participation aux excédents, laquelle ne peut pas être garantie contractuellement. Les prestations garanties qui sont mentionnées découlent d'hypothèses de calcul prudentes. Aussi, lorsque les résultats s'avèrent plus favorables que prévu, des excédents sont-ils dégagés par Groupe Mutuel Vie GMV SA (« GMV »). Le niveau de la participation aux excédents est décidé, chaque année, par la Direction de GMV. Le montant de cette participation se base sur les excédents d'intérêts. Aucune participation aux excédents n'est accordée pour la première année d'assurance, excepté sur les éventuels montants supplémentaires versés en complément de la prime fixée dans le contrat. Mode prévu : capitalisation sur un compte portant intérêts. Les excédents sont versés en augmentation des prestations. L'épargne investie en parts de fonds ne donne pas droit à une participation aux excédents.Assurance sur la vie « VariaInvest » - VI Assurances complémentaires Ces assurances ne donnent droit à aucune participation aux excédents. 3/ 22858 - 90000094155 - 20.10.2025 08:25:13.820 - v 225.6.1 p 50'000.00 (100%) 8
+--- Fin de page 3 ---</msg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<status status="PASS" start="2025-11-13T09:56:34.179045" elapsed="0.016901"/>
+</kw>
+<msg time="2025-11-13T09:56:34.196053" level="INFO">${status} = True</msg>
+<var>${status}</var>
+<arg>Text Should Be On Page</arg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.178946" elapsed="0.017125"/>
+</kw>
+<if>
+<branch type="IF" condition="not ${status}">
+<kw name="Set Variable" owner="BuiltIn">
+<var>${error_msg}</var>
+<arg>❌ Le texte '${text}' n'a pas été trouvé à la page ${page}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.196346" elapsed="0.000022"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>${error_msg}</arg>
+<arg>level=WARN</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.196444" elapsed="0.000013"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${failures}</arg>
+<arg>${error_msg}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.196515" elapsed="0.000013"/>
+</kw>
+<status status="NOT RUN" start="2025-11-13T09:56:34.196154" elapsed="0.000395"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.197078" level="INFO">✅ Le texte 'Répartition de la prime d'épargne' a été trouvé à la page 3</msg>
+<arg>✅ Le texte '${text}' a été trouvé à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.196920" elapsed="0.000197"/>
+</kw>
+<status status="PASS" start="2025-11-13T09:56:34.196570" elapsed="0.000622"/>
+</branch>
+<status status="PASS" start="2025-11-13T09:56:34.196131" elapsed="0.001081"/>
+</if>
+<var name="${text}">Répartition de la prime d'épargne</var>
+<var name="${page}">3</var>
+<status status="PASS" start="2025-11-13T09:56:34.178677" elapsed="0.018554"/>
+</iter>
+<iter>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.197570" level="INFO">Vérification du texte "Participation aux excédents" à la page 3</msg>
+<arg>Vérification du texte "${text}" à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.197453" elapsed="0.000150"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Text Should Be On Page" owner="PDFKeywords">
+<msg time="2025-11-13T09:56:34.214557" level="INFO">--- Contenu extrait de la page 3 ---
+Répartition de la prime d'épargne Plan d'investissement 1 (Sécurité) :Répartition de la prime d'épargne correspondant au plan d'investissement choisi dans le profil d'investisseur. Epargne garantie 100 % Epargne investie en parts de fonds de placement0 % Participation aux excédents L'épargne garantie donne droit à une éventuelle participation aux excédents, laquelle ne peut pas être garantie contractuellement. Les prestations garanties qui sont mentionnées découlent d'hypothèses de calcul prudentes. Aussi, lorsque les résultats s'avèrent plus favorables que prévu, des excédents sont-ils dégagés par Groupe Mutuel Vie GMV SA (« GMV »). Le niveau de la participation aux excédents est décidé, chaque année, par la Direction de GMV. Le montant de cette participation se base sur les excédents d'intérêts. Aucune participation aux excédents n'est accordée pour la première année d'assurance, excepté sur les éventuels montants supplémentaires versés en complément de la prime fixée dans le contrat. Mode prévu : capitalisation sur un compte portant intérêts. Les excédents sont versés en augmentation des prestations. L'épargne investie en parts de fonds ne donne pas droit à une participation aux excédents.Assurance sur la vie « VariaInvest » - VI Assurances complémentaires Ces assurances ne donnent droit à aucune participation aux excédents. 3/ 22858 - 90000094155 - 20.10.2025 08:25:13.820 - v 225.6.1 p 50'000.00 (100%) 8
+--- Fin de page 3 ---</msg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<status status="PASS" start="2025-11-13T09:56:34.197764" elapsed="0.016886"/>
+</kw>
+<msg time="2025-11-13T09:56:34.214749" level="INFO">${status} = True</msg>
+<var>${status}</var>
+<arg>Text Should Be On Page</arg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.197677" elapsed="0.017090"/>
+</kw>
+<if>
+<branch type="IF" condition="not ${status}">
+<kw name="Set Variable" owner="BuiltIn">
+<var>${error_msg}</var>
+<arg>❌ Le texte '${text}' n'a pas été trouvé à la page ${page}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.215011" elapsed="0.000020"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>${error_msg}</arg>
+<arg>level=WARN</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.215103" elapsed="0.000013"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${failures}</arg>
+<arg>${error_msg}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.215185" elapsed="0.000014"/>
+</kw>
+<status status="NOT RUN" start="2025-11-13T09:56:34.214841" elapsed="0.000382"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.215436" level="INFO">✅ Le texte 'Participation aux excédents' a été trouvé à la page 3</msg>
+<arg>✅ Le texte '${text}' a été trouvé à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.215301" elapsed="0.000172"/>
+</kw>
+<status status="PASS" start="2025-11-13T09:56:34.215243" elapsed="0.000258"/>
+</branch>
+<status status="PASS" start="2025-11-13T09:56:34.214821" elapsed="0.000696"/>
+</if>
+<var name="${text}">Participation aux excédents</var>
+<var name="${page}">3</var>
+<status status="PASS" start="2025-11-13T09:56:34.197389" elapsed="0.018147"/>
+</iter>
+<iter>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.215851" level="INFO">Vérification du texte "Evolution des valeurs de l'assurance épargne selon 3 scénarios de" à la page 4</msg>
+<arg>Vérification du texte "${text}" à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.215742" elapsed="0.000141"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Text Should Be On Page" owner="PDFKeywords">
+<msg time="2025-11-13T09:56:34.281413" level="INFO">--- Contenu extrait de la page 4 ---
+Evolution des valeurs de l'assurance épargne selon 3 scénarios de rendement Calcul de la prestation à l'échéance, des valeurs de rachat et de la valeur de réduction dans le scénario de rendement défavorable : Epargne garantie Rendement brut tarifaire1) 0.00 %Participation aux excédents Taux 1.15 %Epargne investie en parts de fonds de placement Rendement brut2) - ÉchéanceValeur de rachat de l'épargne garantie CHFParticipation aux excédents projetée a) CHFProjection de la valeur de réduction c) CHFProjection de la valeur de rachat totale c) CHFValeur de rachat projetée de l'épargne investie en parts de fonds de placement b) CHF 01.11.2025 - - - - - 01.11.2026 1'514 26 - 1'540 1'427 01.11.2027 3'022 79 - 3'100 2'885 01.11.2028 4'745 157 - 4'903 4'580 01.11.2029 7'109 263 - 7'372 6'914 01.11.2030 9'464 396 - 9'860 9'284 01.11.2031 11'810 555 - 12'365 11'690 01.11.2032 14'147 742 - 14'889 14'133 01.11.2033 16'475 957 - 17'432 16'613 01.11.2034 18'794 1'199 - 19'993 19'131 01.11.2035 21'104 1'470 - 22'574 21'687 01.11.2036 23'406 1'768 - 25'174 24'282 01.11.2037 25'699 2'095 - 27'794 26'917 01.11.2038 27'983 2'451 - 30'434 29'592 01.11.2039 30'259 2'835 - 33'094 32'307 01.11.2040 32'526 3'248 - 35'774 35'064 01.11.2041 34'784 3'691 - 38'476 37'864 01.11.2042 37'034 4'164 - 41'198 40'705 01.11.2043 39'275 4'666 - 43'941 43'591 01.11.2044 41'508 5'199 - 46'707 46'520 01.11.2045 43'732 5'761 - 49'494 49'494 4/ 22858 - 90000094155 - 20.10.2025 08:25:13.820 - v 225.6.1 p 50'000.00 (100%) 8
+--- Fin de page 4 ---</msg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<status status="PASS" start="2025-11-13T09:56:34.216046" elapsed="0.065462"/>
+</kw>
+<msg time="2025-11-13T09:56:34.281618" level="INFO">${status} = True</msg>
+<var>${status}</var>
+<arg>Text Should Be On Page</arg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.215959" elapsed="0.065677"/>
+</kw>
+<if>
+<branch type="IF" condition="not ${status}">
+<kw name="Set Variable" owner="BuiltIn">
+<var>${error_msg}</var>
+<arg>❌ Le texte '${text}' n'a pas été trouvé à la page ${page}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.281917" elapsed="0.000020"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>${error_msg}</arg>
+<arg>level=WARN</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.282024" elapsed="0.000014"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${failures}</arg>
+<arg>${error_msg}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.282094" elapsed="0.000013"/>
+</kw>
+<status status="NOT RUN" start="2025-11-13T09:56:34.281723" elapsed="0.000406"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.282365" level="INFO">✅ Le texte 'Evolution des valeurs de l'assurance épargne selon 3 scénarios de' a été trouvé à la page 4</msg>
+<arg>✅ Le texte '${text}' a été trouvé à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.282224" elapsed="0.000178"/>
+</kw>
+<status status="PASS" start="2025-11-13T09:56:34.282150" elapsed="0.000278"/>
+</branch>
+<status status="PASS" start="2025-11-13T09:56:34.281699" elapsed="0.000745"/>
+</if>
+<var name="${text}">Evolution des valeurs de l'assurance épargne selon 3 scénarios de</var>
+<var name="${page}">4</var>
+<status status="PASS" start="2025-11-13T09:56:34.215680" elapsed="0.066782"/>
+</iter>
+<iter>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.282775" level="INFO">Vérification du texte "Informations complémentaires" à la page 8</msg>
+<arg>Vérification du texte "${text}" à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.282664" elapsed="0.000144"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Text Should Be On Page" owner="PDFKeywords">
+<msg time="2025-11-13T09:56:34.302117" level="INFO">--- Contenu extrait de la page 8 ---
+Informations complémentaires Obligation d'information de l'entreprise d'assurance (art. 3 LCA) L'entreprise d'assurance doit, avant la conclusion du contrat d'assurance, renseigner le preneur d'assurance sur son identité et sur les principaux éléments du contrat d'assurance. Ces informations se trouvent en préface des conditions générales d'assurance. Il s'agit du montant restitué en cas de résiliation anticipée du contrat. Les valeurs de rachat sont présentées dans l'offre selon 3 scénarios de rendement (défavorable, moyen, favorable).Valeurs de rachat Il s'agit du nouveau capital assuré réduit en cas de cessation anticipée du paiement des primes. Le calcul de la valeur de réduction se base sur la valeur de rachat. Les valeurs de réduction sont présentées dans l'offre selon 3 scénarios de rendement (défavorable, moyen, favorable).Valeurs de réduction L'assureur se réserve le droit de procéder à une adaptation de tarif, notamment si la sinistralité dans le domaine de l'incapacité de gain devait évoluer de manière défavorable. En cas de modification de tarif, les primes relatives aux assurances en cas d'incapacité de gain peuvent, en tout temps et pour le début d'une nouvelle année d'assurance, être adaptées en conséquence. L'assureur informe alors le preneur d'assurance du montant de la nouvelle prime au plus tard 1 mois avant le début d'une nouvelle année d'assurance.Clause d'adaptation des primes pour les assurances en cas d'incapacité de gain Conformité fiscale La loi sur l'échange international automatique de renseignements en matière fiscale (LEAR) ainsi que l'Accord FATCA entre la Suisse et les Etats-Unis obligent les assureurs-vie à identifier les résidences fiscales des clients et, parfois, de communiquer leurs données contractuelles et personnelles, ou celles des bénéficiaires des prestations, aux autorités fiscales compétentes. Le preneur d'assurance et les bénéficiaires sont tenus de communiquer à GMV toutes leurs résidences fiscales et les numéros d'identification fiscale (numéro de contribuable ou NIF) respectifs, via le remplissage d'un formulaire d'autocertification. Si leur résidence fiscale venait à changer, ou si GMV le demande, le preneur d'assurance et les bénéficiaires sont tenus de l'en informer, ou de lui répondre, dans les plus brefs délais. Pour les clients commerciaux, le preneur d'assurance et les bénéficiaires devront parfois fournir ces informations également pour les détenteurs du contrôle de l'entité. Si GMV n'est pas en possession d'une auto-certification vraisemblable et valide, il ne pourra pas accepter la proposition d'assurance, ni procéder au versement de la prestation, dans la prévoyance libre (3b). L'art. 35 LEAR et l'article correspondant, alinéa 1, des CGA précise les possibles conséquences auxquelles le preneur d'assurance et les bénéficiaires s'exposent s'ils ne collaborent pas à la clarification correcte de leurs résidences fiscales. Pour plus d'informations, les personnes concernées sont invitées à consulter le site internet du Groupe Mutuel et les articles correspondants (EAR, FATCA) des conditions générales d'assurance. Renseignements médicaux Fanny Calabro : Renseignements médicaux 8/ 22858 - 90000094155 - 20.10.2025 08:25:13.820 - v 225.6.1 p 50'000.00 (100%) 8
+--- Fin de page 8 ---</msg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<status status="PASS" start="2025-11-13T09:56:34.282976" elapsed="0.019259"/>
+</kw>
+<msg time="2025-11-13T09:56:34.302331" level="INFO">${status} = True</msg>
+<var>${status}</var>
+<arg>Text Should Be On Page</arg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.282889" elapsed="0.019461"/>
+</kw>
+<if>
+<branch type="IF" condition="not ${status}">
+<kw name="Set Variable" owner="BuiltIn">
+<var>${error_msg}</var>
+<arg>❌ Le texte '${text}' n'a pas été trouvé à la page ${page}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.302596" elapsed="0.000019"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>${error_msg}</arg>
+<arg>level=WARN</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.302687" elapsed="0.000014"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${failures}</arg>
+<arg>${error_msg}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.302757" elapsed="0.000012"/>
+</kw>
+<status status="NOT RUN" start="2025-11-13T09:56:34.302423" elapsed="0.000369"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.302998" level="INFO">✅ Le texte 'Informations complémentaires' a été trouvé à la page 8</msg>
+<arg>✅ Le texte '${text}' a été trouvé à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.302870" elapsed="0.000162"/>
+</kw>
+<status status="PASS" start="2025-11-13T09:56:34.302814" elapsed="0.000244"/>
+</branch>
+<status status="PASS" start="2025-11-13T09:56:34.302403" elapsed="0.000670"/>
+</if>
+<var name="${text}">Informations complémentaires</var>
+<var name="${page}">8</var>
+<status status="PASS" start="2025-11-13T09:56:34.282607" elapsed="0.020483"/>
+</iter>
+<iter>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.303389" level="INFO">Vérification du texte "Renseignements médicaux" à la page 8</msg>
+<arg>Vérification du texte "${text}" à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.303283" elapsed="0.000139"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Text Should Be On Page" owner="PDFKeywords">
+<msg time="2025-11-13T09:56:34.322800" level="INFO">--- Contenu extrait de la page 8 ---
+Informations complémentaires Obligation d'information de l'entreprise d'assurance (art. 3 LCA) L'entreprise d'assurance doit, avant la conclusion du contrat d'assurance, renseigner le preneur d'assurance sur son identité et sur les principaux éléments du contrat d'assurance. Ces informations se trouvent en préface des conditions générales d'assurance. Il s'agit du montant restitué en cas de résiliation anticipée du contrat. Les valeurs de rachat sont présentées dans l'offre selon 3 scénarios de rendement (défavorable, moyen, favorable).Valeurs de rachat Il s'agit du nouveau capital assuré réduit en cas de cessation anticipée du paiement des primes. Le calcul de la valeur de réduction se base sur la valeur de rachat. Les valeurs de réduction sont présentées dans l'offre selon 3 scénarios de rendement (défavorable, moyen, favorable).Valeurs de réduction L'assureur se réserve le droit de procéder à une adaptation de tarif, notamment si la sinistralité dans le domaine de l'incapacité de gain devait évoluer de manière défavorable. En cas de modification de tarif, les primes relatives aux assurances en cas d'incapacité de gain peuvent, en tout temps et pour le début d'une nouvelle année d'assurance, être adaptées en conséquence. L'assureur informe alors le preneur d'assurance du montant de la nouvelle prime au plus tard 1 mois avant le début d'une nouvelle année d'assurance.Clause d'adaptation des primes pour les assurances en cas d'incapacité de gain Conformité fiscale La loi sur l'échange international automatique de renseignements en matière fiscale (LEAR) ainsi que l'Accord FATCA entre la Suisse et les Etats-Unis obligent les assureurs-vie à identifier les résidences fiscales des clients et, parfois, de communiquer leurs données contractuelles et personnelles, ou celles des bénéficiaires des prestations, aux autorités fiscales compétentes. Le preneur d'assurance et les bénéficiaires sont tenus de communiquer à GMV toutes leurs résidences fiscales et les numéros d'identification fiscale (numéro de contribuable ou NIF) respectifs, via le remplissage d'un formulaire d'autocertification. Si leur résidence fiscale venait à changer, ou si GMV le demande, le preneur d'assurance et les bénéficiaires sont tenus de l'en informer, ou de lui répondre, dans les plus brefs délais. Pour les clients commerciaux, le preneur d'assurance et les bénéficiaires devront parfois fournir ces informations également pour les détenteurs du contrôle de l'entité. Si GMV n'est pas en possession d'une auto-certification vraisemblable et valide, il ne pourra pas accepter la proposition d'assurance, ni procéder au versement de la prestation, dans la prévoyance libre (3b). L'art. 35 LEAR et l'article correspondant, alinéa 1, des CGA précise les possibles conséquences auxquelles le preneur d'assurance et les bénéficiaires s'exposent s'ils ne collaborent pas à la clarification correcte de leurs résidences fiscales. Pour plus d'informations, les personnes concernées sont invitées à consulter le site internet du Groupe Mutuel et les articles correspondants (EAR, FATCA) des conditions générales d'assurance. Renseignements médicaux Fanny Calabro : Renseignements médicaux 8/ 22858 - 90000094155 - 20.10.2025 08:25:13.820 - v 225.6.1 p 50'000.00 (100%) 8
+--- Fin de page 8 ---</msg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<status status="PASS" start="2025-11-13T09:56:34.303577" elapsed="0.019315"/>
+</kw>
+<msg time="2025-11-13T09:56:34.322991" level="INFO">${status} = True</msg>
+<var>${status}</var>
+<arg>Text Should Be On Page</arg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.303494" elapsed="0.019515"/>
+</kw>
+<if>
+<branch type="IF" condition="not ${status}">
+<kw name="Set Variable" owner="BuiltIn">
+<var>${error_msg}</var>
+<arg>❌ Le texte '${text}' n'a pas été trouvé à la page ${page}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.323260" elapsed="0.000019"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>${error_msg}</arg>
+<arg>level=WARN</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.323354" elapsed="0.000013"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${failures}</arg>
+<arg>${error_msg}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.323424" elapsed="0.000013"/>
+</kw>
+<status status="NOT RUN" start="2025-11-13T09:56:34.323084" elapsed="0.000375"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.323672" level="INFO">✅ Le texte 'Renseignements médicaux' a été trouvé à la page 8</msg>
+<arg>✅ Le texte '${text}' a été trouvé à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.323535" elapsed="0.000171"/>
+</kw>
+<status status="PASS" start="2025-11-13T09:56:34.323478" elapsed="0.000254"/>
+</branch>
+<status status="PASS" start="2025-11-13T09:56:34.323063" elapsed="0.000684"/>
+</if>
+<var name="${text}">Renseignements médicaux</var>
+<var name="${page}">8</var>
+<status status="PASS" start="2025-11-13T09:56:34.303227" elapsed="0.020551"/>
+</iter>
+<iter>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.324103" level="INFO">Vérification du texte "Conformité fiscale" à la page 11</msg>
+<arg>Vérification du texte "${text}" à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.323992" elapsed="0.000143"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Text Should Be On Page" owner="PDFKeywords">
+<msg time="2025-11-13T09:56:34.364132" level="INFO">--- Contenu extrait de la page 11 ---
+Une société de Groupe Mutuel Holding SA - Groupe Mutuel Vie GMV SA / Rue des Cèdres 5 - CH-1919 Martigny Votre contact : Service clientèle Vie / T. 0848 803 999 / vie@groupemutuel.ch Conformité fiscale Exemplaire pour le proposant 1. Devoir d'information du preneur d'assurance Le preneur d'assurance est tenu d'informer le Groupe Mutuel Vie GMV SA (ci-après GMV), à tout moment, de ses résidences fiscales hors de Suisse et, dans ce cas, également de ses numéros d'identification fiscale (numéro de contribuable étranger ou NIF), lors de la conclusion d'un contrat, sur demande de l'Assureur ou en cas de création d'une résidence fiscale à l'étranger. Cette mesure s'applique qu'il s'agisse d'une personne physique ou morale (entité). Les personnes morales doivent également indiquer les résidences fiscales des personnes exerçant le contrôle sur elles ou les résidences fiscales des bénéficiaires, de même que leur statut de contribuable à titre individuel. Dans le cas où les informations relatives aux résidences fiscales viendraient à changer, p. ex. changement d'une résidence fiscale du preneur d'assurance, ce changement doit être communiqué immédiatement à GMV, au plus tard dans les 30 jours à compter dudit changement. La déclaration du contribuable doit être retournée à GMV dûment complétée, datée et signée également dans les 30 jours à partir de son envoi par GMV. Au besoin, le preneur d'assurance doit fournir d'autres documents ou déclarations demandés par GMV en vue de clarifier ses résidences fiscales. 2. Conséquences en cas d'omission/informations erronées Tant que GMV n'est pas en possession d'une déclaration plausible et complète du preneur d'assurance, il ne peut pas accepter une proposition d'assurance. Si vous ne mettez pas à disposition de GMV les informations et documents nécessaires portant sur la résidence fiscale ou si vous ne le faites pas à temps après la conclusion d'un contrat, vous devez savoir que GMV communiquera vos données personnelles et contractuelles à l'Administration fédérale des contributions (AFC) qui les transférera aux autorités fiscales étrangères potentiellement concernées, indépendamment de l'existence ou non d'un assujettissement fiscal à l'étranger. Une déclaration à l'AFC peut également intervenir sur la base d'indices d'un assujettissement dans un Etat soumis à l'obligation de déclaration. Conformément à l'art. 35 de la LEAR, est passible d'amende quiconque fournit intentionnellement une déclaration erronée à un établissement financier suisse, omet d'indiquer un changement de situation ou fournit des informations erronées sur des changements de situation. 3. Transmission des données Si GMV est soumis à une obligation de déclaration, il doit transférer à l'AFC ou à toute autre institution suisse ou étrangère chargée du contrôle fiscal, vos données personnelles et contractuelles ainsi que, le cas échéant, les données des personnes exerçant le contrôle ou celles des bénéficiaires. La transmission des données de la part de GMV se fait, en principe, par voie électronique.
+--- Fin de page 11 ---</msg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<status status="PASS" start="2025-11-13T09:56:34.324293" elapsed="0.039956"/>
+</kw>
+<msg time="2025-11-13T09:56:34.364432" level="INFO">${status} = True</msg>
+<var>${status}</var>
+<arg>Text Should Be On Page</arg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.324208" elapsed="0.040253"/>
+</kw>
+<if>
+<branch type="IF" condition="not ${status}">
+<kw name="Set Variable" owner="BuiltIn">
+<var>${error_msg}</var>
+<arg>❌ Le texte '${text}' n'a pas été trouvé à la page ${page}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.364794" elapsed="0.000020"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>${error_msg}</arg>
+<arg>level=WARN</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.364888" elapsed="0.000013"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${failures}</arg>
+<arg>${error_msg}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.364962" elapsed="0.000012"/>
+</kw>
+<status status="NOT RUN" start="2025-11-13T09:56:34.364590" elapsed="0.000406"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.365220" level="INFO">✅ Le texte 'Conformité fiscale' a été trouvé à la page 11</msg>
+<arg>✅ Le texte '${text}' a été trouvé à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.365075" elapsed="0.000195"/>
+</kw>
+<status status="PASS" start="2025-11-13T09:56:34.365016" elapsed="0.000281"/>
+</branch>
+<status status="PASS" start="2025-11-13T09:56:34.364565" elapsed="0.000749"/>
+</if>
+<var name="${text}">Conformité fiscale</var>
+<var name="${page}">11</var>
+<status status="PASS" start="2025-11-13T09:56:34.323934" elapsed="0.041398"/>
+</iter>
+<iter>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.365653" level="INFO">Vérification du texte "Compte-rendu de l'entretien de conseil dans le domaine de l'assurance vie" à la page 12</msg>
+<arg>Vérification du texte "${text}" à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.365544" elapsed="0.000140"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Text Should Be On Page" owner="PDFKeywords">
+<msg time="2025-11-13T09:56:34.434297" level="INFO">--- Contenu extrait de la page 12 ---
+Une société de Groupe Mutuel Holding SA - Groupe Mutuel Vie GMV SA / Rue des Cèdres 5 - CH-1919 Martigny Votre contact : Service clientèle Vie / T. 0848 803 999 / vie@groupemutuel.ch Preneur d'assurance ___________________________________________________________________________ (Nom, Prénom, Date naissance, Localité) Conseiller clientèle ____________________________________________________________________________ (N°, Raison sociale, Nom, Prénom) N° offre / proposition d'assurance ________________________________________________________________ Obligation d'information de l'entreprise d'assurance (art. 3 de la loi sur le contrat d'assurance (LCA)) Le conseiller a renseigné sur les principaux éléments du contrat d'assurance : օ l'identité de l'assureur; օ les risques assurés; օ l'étendue des couvertures d'assurance et de leur nature (assurances de sommes ou assurances de dommages); օ les primes dues et les autres obligations du preneur d'assurance; օ la durée et la fin du contrat; օ les méthodes, les principes et les bases de calcul régissant la distribution des excédents et la participation aux excédents; օ les valeurs de rachat et de transformation, ainsi que les principaux types de frais liés à une assurance sur la vie susceptible de rachat en cas de rachat; օ le droit de révocation, ainsi que la forme et le délai; օ le délai de remise de l'avis de sinistre; օ la validité dans le temps de la couverture d'assurance, en particulier lorsque le sinistre se produit pendant la durée du contrat, mais que le dommage n'intervient qu'après la fin du contrat; օ le traitement des données personnelles, y compris le but et le genre de banque de données, ainsi que sur les destinataires et la conservation des données; օ le fait que l'assurance sur la vie, dès lors qu'elle comprend une composante d'épargne investie, est une assurance sur la vie qualifiée au sens de l'article 39a de la loi sur la surveillance des assurances (LSA). Points importants abordés durant l'entretien de conseil Le conseiller : օ a expliqué les différences entre le pilier 3a (prévoyance liée) et le pilier 3b (prévoyance libre), en particulier sous l'angle du traitement fiscal et des possibilités d'utilisation; օ a rendu attentif le client au fait qu'un contrat d'assurance vie constitue un investissement sur le long terme; օ a évalué les besoins du client et expliqué le(s) produit(s) susceptible(s) d'y répondre et le montant de la prime a été fixé en tenant compte des disponibilités financières actuelles du client; օ a attiré l'attention du client sur les conséquences d'une fausse déclaration (réticence), en particulier du droit conféré dans ce cas-là à l'assureur de résilier le contrat et, sous certaines conditions, de refuser l'octroi de ses prestations; օ a expliqué au client les caractéristiques et les risques des différents plans d'investissement proposés dans le cadre de l'assurance épargne; օ a informé le client qu'en cas de résiliation anticipée du contrat : - la première prime annuelle est dans tous les cas intégralement due quel que soit le mode de paiement choisi ; - en fonction du moment auquel intervient la résiliation, la valeur de rachat peut être largement inférieure au montant des primes versées ; le client a pris connaissance de la projection des valeurs (tableaux « Evolution des valeurs de l'assurance épargne selon 3 scénarios de rendement »). Confirmation par le conseiller clientèle Confirmation par le preneur d'assurance Lieu : ________________________________________ ______ Lieu : _____________________________ ____________ Date : ______________________________________________ Date : _________________________________________ Signature : Signature : IntLié_01.2025 (épargne)Compte-rendu de l'entretien de conseil dans le domaine de l'assurance vie individuelle 22858, IT PCDA ACQUISITION 1920 MARTIGNYCALABRO FANNY, 01.01.1984, 1920 MARTIGNY 20.10.2025 08:24:26 20.10.2025 08:24:24 1920 MARTIGNY90000094155
+--- Fin de page 12 ---</msg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<status status="PASS" start="2025-11-13T09:56:34.365850" elapsed="0.068584"/>
+</kw>
+<msg time="2025-11-13T09:56:34.434584" level="INFO">${status} = True</msg>
+<var>${status}</var>
+<arg>Text Should Be On Page</arg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.365761" elapsed="0.068846"/>
+</kw>
+<if>
+<branch type="IF" condition="not ${status}">
+<kw name="Set Variable" owner="BuiltIn">
+<var>${error_msg}</var>
+<arg>❌ Le texte '${text}' n'a pas été trouvé à la page ${page}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.434912" elapsed="0.000019"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>${error_msg}</arg>
+<arg>level=WARN</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.435005" elapsed="0.000014"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${failures}</arg>
+<arg>${error_msg}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.435077" elapsed="0.000012"/>
+</kw>
+<status status="NOT RUN" start="2025-11-13T09:56:34.434699" elapsed="0.000412"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.435325" level="INFO">✅ Le texte 'Compte-rendu de l'entretien de conseil dans le domaine de l'assurance vie' a été trouvé à la page 12</msg>
+<arg>✅ Le texte '${text}' a été trouvé à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.435187" elapsed="0.000173"/>
+</kw>
+<status status="PASS" start="2025-11-13T09:56:34.435131" elapsed="0.000255"/>
+</branch>
+<status status="PASS" start="2025-11-13T09:56:34.434676" elapsed="0.000725"/>
+</if>
+<var name="${text}">Compte-rendu de l'entretien de conseil dans le domaine de l'assurance vie</var>
+<var name="${page}">12</var>
+<status status="PASS" start="2025-11-13T09:56:34.365480" elapsed="0.069940"/>
+</iter>
+<iter>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.435757" level="INFO">Vérification du texte "Déclaration de contribuable (auto-certification EAR)" à la page 13</msg>
+<arg>Vérification du texte "${text}" à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.435646" elapsed="0.000144"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Text Should Be On Page" owner="PDFKeywords">
+<msg time="2025-11-13T09:56:34.495318" level="INFO">--- Contenu extrait de la page 13 ---
+Déclaration de contribuable (auto-certification EAR) Nouvelle affaire:propositiondatéedu / / Police n ° La loi fédérale sur l'échange international automatique de renseignements en matière fiscale (LEAR) prévoit un échange automatique de renseignements (EAR) entre la Suisse etses Etatspartenaires. En vertu de cette loi, leGroupeMutuelVieGMV SA (ci-après GMV) est tenudeclarifier, lors detoute conclusion ou modification de contrat, la résidence fiscale du preneur d'assurance ainsi que, en cas de versement de prestations, la résidence fiscale des bénéficiaires des prestations. C'est pourquoi nous vous prions de bien vouloir compléter le présent formulaire de manière lisible et de nous le retourner dans les plus brefs délais à l'adresse indiquée au fond du présent document. Personne concernée Proposant/Preneur d'assurance Déposant (dépôt de primes) Bénéficiaire Madame Monsieur Nom Prénom Adresse (Rue et N°)1) NPA/Localité1)Date de naissance 1)Doivent correspondre au domicile légal, dont la définition est donnée dans les conditions générales d'assurance. Veuillez impérativement vérifier que toutes les informations ont bien été reportées dans les champs prévus ci-dessus. Veuillez indiquer dans le tableau suivant toutes vos résidences fiscales, ainsi que vos numéros d'identification fiscale (NIF ou n° de contribuable). Si vous êtes domicilié(e) en Suisse, votre résidence fiscale sera (vraisemblablement) elle aussi en Suisse. La notion de résidence fiscale est dépendante des réglementations nationales spécifiques relatives à l'assujettissement illimité à l'impôt. Au surplus, les points de référence pour un assujettissement illimité à l'impôt diffèrent selon les Etats. A-Résidence fiscale (pays) B-Numéro de contribuable (ou NIF)2C -Si aucun n° de contribuable ou NIF ne peut être indiqué pour une résidence fiscale, veuillez mentionner ici la raison2 2)Pour les personnes avec domicile fiscal exclusivement en Suisse, les champs des colonnes B et C ne doivent pas être remplis. Obligation de déclaration Dans le cas où votre résidence fiscale viendrait à changer, vous êtes tenu(e) d'en informer GMV dans les 30 jours à partir du changement de résidence fiscale. Conformément à l'art. 35 de la LEAR, est passible de contravention quiconque fournit intentionnellement une déclaration de contribuable ou une auto-certification erronée à un établissement financier suisse, omet d'indiquer un changement de situation ou fournit des informations erronées sur des changements de situation. Transmission des données Si l'une de vos résidences fiscales se trouve dans un Etat avec lequel la Suisse a convenu un échange automatique de renseignements (EAR), GMV est tenu de déclarer à l'administration fiscale des contributions (AFC) les informations contenues dans le présent formulaire ainsi que d'autres données concernant votre/vos contrat(s) d'assurance-vie et/ou vos comptes de dépôt de primes, en particulier les informations liées à vos valeurs patrimoniales et aux versements effectués. L'AFC échangera ensuite ces informations avec les autorités fiscales de l'(des) Etat(s) partenaire(s) concerné(s). Vous trouverez plus d'informations à propos de l'EAR sous le lien suivant: https://www.sif.admin.ch, «Relations multilatérales» &gt; «Échange de renseignements fiscaux» &gt; «Echange automatique de renseignements». GMV n'est pas autorisé à vous conseiller en matière fiscale. En cas de questions spécifiques dans ce domaine, veuillez vous adresser à un conseiller fiscal. Signatures (veuillez mentionner le lieu, la date et signer pour valider votre déclaration) Je certifie que la présente déclaration de statut est conforme à la vérité. Je m'engage à informer immédiatement GMV de tout changement des éléments contenus dans la présente déclaration. Lieu : _______________________________________________________ Signature de la personne concernée : Date : _______________________________________________________ Une société de Groupe Mutuel Holding SA - Groupe Mutuel Vie GMV SA / Rue des Cèdres 5 - CH-1919 Martigny Votre contact : Service clientèle Vie / T. 0848 803 999 / vie@groupemutuel.ch1 2 3 20.10.2025 08:24:32 1920 MARTIGNYX 20 10 2025 X X CALABRO FANNY RUE DES CÈDRES 4 1920 MARTIGNY 01.01.1984 SUISSE 123456
+--- Fin de page 13 ---</msg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<status status="PASS" start="2025-11-13T09:56:34.435949" elapsed="0.059473"/>
+</kw>
+<msg time="2025-11-13T09:56:34.495542" level="INFO">${status} = True</msg>
+<var>${status}</var>
+<arg>Text Should Be On Page</arg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.435864" elapsed="0.059697"/>
+</kw>
+<if>
+<branch type="IF" condition="not ${status}">
+<kw name="Set Variable" owner="BuiltIn">
+<var>${error_msg}</var>
+<arg>❌ Le texte '${text}' n'a pas été trouvé à la page ${page}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.495889" elapsed="0.000020"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>${error_msg}</arg>
+<arg>level=WARN</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.495994" elapsed="0.000014"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${failures}</arg>
+<arg>${error_msg}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.496066" elapsed="0.000013"/>
+</kw>
+<status status="NOT RUN" start="2025-11-13T09:56:34.495646" elapsed="0.000456"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.496320" level="INFO">✅ Le texte 'Déclaration de contribuable (auto-certification EAR)' a été trouvé à la page 13</msg>
+<arg>✅ Le texte '${text}' a été trouvé à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.496178" elapsed="0.000177"/>
+</kw>
+<status status="PASS" start="2025-11-13T09:56:34.496121" elapsed="0.000258"/>
+</branch>
+<status status="PASS" start="2025-11-13T09:56:34.495624" elapsed="0.000771"/>
+</if>
+<var name="${text}">Déclaration de contribuable (auto-certification EAR)</var>
+<var name="${page}">13</var>
+<status status="PASS" start="2025-11-13T09:56:34.435581" elapsed="0.060831"/>
+</iter>
+<iter>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.496713" level="INFO">Vérification du texte "Proposition pour une assurance sur la vie" à la page 14</msg>
+<arg>Vérification du texte "${text}" à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.496607" elapsed="0.000138"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Text Should Be On Page" owner="PDFKeywords">
+<msg time="2025-11-13T09:56:34.526197" level="INFO">--- Contenu extrait de la page 14 ---
+Proposition pour une assurance sur la vie 22858 IT PCDA Acquisition Modification de la police n° Prévoyance libre (3b)N° d'agent Société, nom et prénom de l'agent Reçu au Siège le N° Police Nouvelle propositionX Personnes participant au contrat Personne assurée 1 / Preneur d'assurance / Payeur de prime Titre: Madame Age d'entrée: 42 Etat civil: Célibataire Nom: Calabro Prénom: Fanny Rue [1]: Rue des Cèdres 4 NPA/Localité [1]: CH - 1920 Martigny Date de naissance: 01.01.1984 Pays de naissance: CH Nationalité(s) [2]: CH Permis: Validité: Secteur d'activité: employé Ventes aux enchères Statut:smboda@groupemutuel.ch E-mail: Profession actuelle: AccessoiristeTéléphone: Employeur:0794562525 Groupe Mutuelfr Langue(s) parlée(s): fr Langue pour la correspondance: [1] Doit correspondre au domicile légal, dont la définition est donnée dans les conditions générales d'assurance. [2] S'il y en a plusieurs, toutes les nationalités doivent être indiquées. 1/ 22858 - 90000094155 - 20.10.2025 08:25:13.820 - v 225.6.1 p 50'000.00 (100%) 12
+--- Fin de page 14 ---</msg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<status status="PASS" start="2025-11-13T09:56:34.496905" elapsed="0.029378"/>
+</kw>
+<msg time="2025-11-13T09:56:34.526380" level="INFO">${status} = True</msg>
+<var>${status}</var>
+<arg>Text Should Be On Page</arg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.496817" elapsed="0.029582"/>
+</kw>
+<if>
+<branch type="IF" condition="not ${status}">
+<kw name="Set Variable" owner="BuiltIn">
+<var>${error_msg}</var>
+<arg>❌ Le texte '${text}' n'a pas été trouvé à la page ${page}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.526643" elapsed="0.000018"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>${error_msg}</arg>
+<arg>level=WARN</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.526732" elapsed="0.000013"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${failures}</arg>
+<arg>${error_msg}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.526802" elapsed="0.000013"/>
+</kw>
+<status status="NOT RUN" start="2025-11-13T09:56:34.526472" elapsed="0.000365"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.527043" level="INFO">✅ Le texte 'Proposition pour une assurance sur la vie' a été trouvé à la page 14</msg>
+<arg>✅ Le texte '${text}' a été trouvé à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.526913" elapsed="0.000164"/>
+</kw>
+<status status="PASS" start="2025-11-13T09:56:34.526856" elapsed="0.000245"/>
+</branch>
+<status status="PASS" start="2025-11-13T09:56:34.526453" elapsed="0.000663"/>
+</if>
+<var name="${text}">Proposition pour une assurance sur la vie</var>
+<var name="${page}">14</var>
+<status status="PASS" start="2025-11-13T09:56:34.496552" elapsed="0.030582"/>
+</iter>
+<iter>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.527424" level="INFO">Vérification du texte "Personnes participant au contrat" à la page 14</msg>
+<arg>Vérification du texte "${text}" à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.527322" elapsed="0.000134"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Text Should Be On Page" owner="PDFKeywords">
+<msg time="2025-11-13T09:56:34.559152" level="INFO">--- Contenu extrait de la page 14 ---
+Proposition pour une assurance sur la vie 22858 IT PCDA Acquisition Modification de la police n° Prévoyance libre (3b)N° d'agent Société, nom et prénom de l'agent Reçu au Siège le N° Police Nouvelle propositionX Personnes participant au contrat Personne assurée 1 / Preneur d'assurance / Payeur de prime Titre: Madame Age d'entrée: 42 Etat civil: Célibataire Nom: Calabro Prénom: Fanny Rue [1]: Rue des Cèdres 4 NPA/Localité [1]: CH - 1920 Martigny Date de naissance: 01.01.1984 Pays de naissance: CH Nationalité(s) [2]: CH Permis: Validité: Secteur d'activité: employé Ventes aux enchères Statut:smboda@groupemutuel.ch E-mail: Profession actuelle: AccessoiristeTéléphone: Employeur:0794562525 Groupe Mutuelfr Langue(s) parlée(s): fr Langue pour la correspondance: [1] Doit correspondre au domicile légal, dont la définition est donnée dans les conditions générales d'assurance. [2] S'il y en a plusieurs, toutes les nationalités doivent être indiquées. 1/ 22858 - 90000094155 - 20.10.2025 08:25:13.820 - v 225.6.1 p 50'000.00 (100%) 12
+--- Fin de page 14 ---</msg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<status status="PASS" start="2025-11-13T09:56:34.527610" elapsed="0.031626"/>
+</kw>
+<msg time="2025-11-13T09:56:34.559342" level="INFO">${status} = True</msg>
+<var>${status}</var>
+<arg>Text Should Be On Page</arg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.527528" elapsed="0.031833"/>
+</kw>
+<if>
+<branch type="IF" condition="not ${status}">
+<kw name="Set Variable" owner="BuiltIn">
+<var>${error_msg}</var>
+<arg>❌ Le texte '${text}' n'a pas été trouvé à la page ${page}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.559628" elapsed="0.000019"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>${error_msg}</arg>
+<arg>level=WARN</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.559719" elapsed="0.000015"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${failures}</arg>
+<arg>${error_msg}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.559795" elapsed="0.000012"/>
+</kw>
+<status status="NOT RUN" start="2025-11-13T09:56:34.559442" elapsed="0.000406"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.560093" level="INFO">✅ Le texte 'Personnes participant au contrat' a été trouvé à la page 14</msg>
+<arg>✅ Le texte '${text}' a été trouvé à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.559951" elapsed="0.000178"/>
+</kw>
+<status status="PASS" start="2025-11-13T09:56:34.559869" elapsed="0.000286"/>
+</branch>
+<status status="PASS" start="2025-11-13T09:56:34.559419" elapsed="0.000752"/>
+</if>
+<var name="${text}">Personnes participant au contrat</var>
+<var name="${page}">14</var>
+<status status="PASS" start="2025-11-13T09:56:34.527270" elapsed="0.032919"/>
+</iter>
+<iter>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.560484" level="INFO">Vérification du texte "Prestations et Primes" à la page 15</msg>
+<arg>Vérification du texte "${text}" à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.560381" elapsed="0.000133"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Text Should Be On Page" owner="PDFKeywords">
+<msg time="2025-11-13T09:56:34.592427" level="INFO">--- Contenu extrait de la page 15 ---
+Transferts droits et obligations Titre: Age d'entrée: Etat civil: Nom: Prénom: Rue [1]: NPA/Localité [1]: Date de naissance: Pays de naissance: Nationalité(s) [2]: Permis: Validité: Secteur d'activité: Statut:E-mail: Profession actuelle:Téléphone: Employeur:Langue(s) parlée(s): Langue pour la correspondance: [1] Doit correspondre au domicile légal, dont la définition est donnée dans les conditions générales d'assurance. [2] S'il y en a plusieurs, toutes les nationalités doivent être indiquées. Envoi de la police au preneur d'assurance Prestations et Primes Début du contrat : 01.11.2025 Personne(s) assurée(s)Délai d'attenteDurée (années)Prestations CHFPrime tarifaire VariaInvest - Assurance sur la vie à épargne hybride (VI) 1 20 43'732.00 2'500.00 Libération des primes en cas d'incapacité de gain (LP) 1 3 mois 20 117.50 218.15 Prime mensuelle2'617.80 Prime annuelle Participation aux excédents en augmentation du capital Mode de paiement Par bulletin de versement (BVR) : la facture est adressée au payeur de primes ; sans mention de celui-ci, au preneur d'assurance 2/ 22858 - 90000094155 - 20.10.2025 08:25:13.820 - v 225.6.1 p 50'000.00 (100%) 12
+--- Fin de page 15 ---</msg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<status status="PASS" start="2025-11-13T09:56:34.560676" elapsed="0.031835"/>
+</kw>
+<msg time="2025-11-13T09:56:34.592614" level="INFO">${status} = True</msg>
+<var>${status}</var>
+<arg>Text Should Be On Page</arg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.560588" elapsed="0.032044"/>
+</kw>
+<if>
+<branch type="IF" condition="not ${status}">
+<kw name="Set Variable" owner="BuiltIn">
+<var>${error_msg}</var>
+<arg>❌ Le texte '${text}' n'a pas été trouvé à la page ${page}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.592903" elapsed="0.000026"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>${error_msg}</arg>
+<arg>level=WARN</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.593005" elapsed="0.000014"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${failures}</arg>
+<arg>${error_msg}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.593077" elapsed="0.000013"/>
+</kw>
+<status status="NOT RUN" start="2025-11-13T09:56:34.592711" elapsed="0.000401"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.593324" level="INFO">✅ Le texte 'Prestations et Primes' a été trouvé à la page 15</msg>
+<arg>✅ Le texte '${text}' a été trouvé à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.593189" elapsed="0.000171"/>
+</kw>
+<status status="PASS" start="2025-11-13T09:56:34.593132" elapsed="0.000254"/>
+</branch>
+<status status="PASS" start="2025-11-13T09:56:34.592689" elapsed="0.000712"/>
+</if>
+<var name="${text}">Prestations et Primes</var>
+<var name="${page}">15</var>
+<status status="PASS" start="2025-11-13T09:56:34.560327" elapsed="0.033092"/>
+</iter>
+<iter>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.593726" level="INFO">Vérification du texte "Bénéficiaires" à la page 16</msg>
+<arg>Vérification du texte "${text}" à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.593619" elapsed="0.000138"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Text Should Be On Page" owner="PDFKeywords">
+<msg time="2025-11-13T09:56:34.612689" level="INFO">--- Contenu extrait de la page 16 ---
+Bénéficiaires En cas de vie, l'assurance est souscrite en faveur du preneur d'assurance. En cas de décès de la personne assurée, l'assurance est souscrite en faveur de son conjoint, à défaut en faveur des enfants de la personne assurée à parts égales, à défaut en faveur de ses parents à parts égales, à défaut en faveur de ses frères et soeurs à parts égales, à défaut en faveur des héritiers légaux du preneur d'assurance, à parts égales. 3/ 22858 - 90000094155 - 20.10.2025 08:25:13.820 - v 225.6.1 p 50'000.00 (100%) 12
+--- Fin de page 16 ---</msg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<status status="PASS" start="2025-11-13T09:56:34.593916" elapsed="0.018869"/>
+</kw>
+<msg time="2025-11-13T09:56:34.612911" level="INFO">${status} = True</msg>
+<var>${status}</var>
+<arg>Text Should Be On Page</arg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.593832" elapsed="0.019103"/>
+</kw>
+<if>
+<branch type="IF" condition="not ${status}">
+<kw name="Set Variable" owner="BuiltIn">
+<var>${error_msg}</var>
+<arg>❌ Le texte '${text}' n'a pas été trouvé à la page ${page}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.613295" elapsed="0.000024"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>${error_msg}</arg>
+<arg>level=WARN</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.613418" elapsed="0.000018"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${failures}</arg>
+<arg>${error_msg}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.613513" elapsed="0.000018"/>
+</kw>
+<status status="NOT RUN" start="2025-11-13T09:56:34.613051" elapsed="0.000536"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.613875" level="INFO">✅ Le texte 'Bénéficiaires' a été trouvé à la page 16</msg>
+<arg>✅ Le texte '${text}' a été trouvé à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.613695" elapsed="0.000225"/>
+</kw>
+<status status="PASS" start="2025-11-13T09:56:34.613615" elapsed="0.000337"/>
+</branch>
+<status status="PASS" start="2025-11-13T09:56:34.613007" elapsed="0.000965"/>
+</if>
+<var name="${text}">Bénéficiaires</var>
+<var name="${page}">16</var>
+<status status="PASS" start="2025-11-13T09:56:34.593558" elapsed="0.020438"/>
+</iter>
+<iter>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.614406" level="INFO">Vérification du texte "Déclarations de Fanny Calabro" à la page 17</msg>
+<arg>Vérification du texte "${text}" à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.614272" elapsed="0.000175"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Text Should Be On Page" owner="PDFKeywords">
+<msg time="2025-11-13T09:56:34.643721" level="INFO">--- Contenu extrait de la page 17 ---
+Déclarations de Fanny Calabro Activités sportives et relations avec l'étranger Oui Non Pratiquez-vous régulièrement un ou plusieurs sports? X Si oui, le(s)quel(s):1. Pratiquez-vous un sport tel que alpinisme, aviation, aile delta, courses automobiles, hippisme, moto, voile, parachutisme, parapente, plongée sous-marine, sport de combat, spéléologie ou autre activité présentant un risque particulier? (remplir dans ce cas le questionnaire y relatif)X Si oui, le(s)quel(s):2. Envisagez-vous, dans les 12 mois à venir, un séjour de plus de 4 semaines à l'étranger? X Pour quelles raisons?Où? Quand? Combien de temps?3. X Avez-vous séjourné plus de 6 mois (183 j.), en continu ou non, à l'étranger, durant ces 3 dernières années? Si oui, dans quel(s) pays et pour quelle(s) durée(s)?4. X Bénéficiez-vous d'une autorisation de séjour permanente dans un pays étranger ou d'un titre de séjour similaire? Si oui, de quel type d'autorisation/de titre de séjour s'agit-il et dans quel(s) pays?5. X Disposez-vous d'un/de domicile(s) autre(s) que le domicile légal indiqué dans la présente proposition d'assurance? Si oui, le(s)quel(s):6. X Etes-vous directement ou indirectement imposable (soumis à l'impôt) dans un pays étranger, de quelque manière et pour quelque raison que ce soit? Si oui, dans quel(s) pays et pour quel(s) motif(s)?7. 4/ 22858 - 90000094155 - 20.10.2025 08:25:13.820 - v 225.6.1 p 50'000.00 (100%) 12
+--- Fin de page 17 ---</msg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<status status="PASS" start="2025-11-13T09:56:34.614678" elapsed="0.029158"/>
+</kw>
+<msg time="2025-11-13T09:56:34.643977" level="INFO">${status} = True</msg>
+<var>${status}</var>
+<arg>Text Should Be On Page</arg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.614563" elapsed="0.029435"/>
+</kw>
+<if>
+<branch type="IF" condition="not ${status}">
+<kw name="Set Variable" owner="BuiltIn">
+<var>${error_msg}</var>
+<arg>❌ Le texte '${text}' n'a pas été trouvé à la page ${page}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.644312" elapsed="0.000025"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>${error_msg}</arg>
+<arg>level=WARN</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.644422" elapsed="0.000017"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${failures}</arg>
+<arg>${error_msg}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.644551" elapsed="0.000017"/>
+</kw>
+<status status="NOT RUN" start="2025-11-13T09:56:34.644090" elapsed="0.000508"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.644865" level="INFO">✅ Le texte 'Déclarations de Fanny Calabro' a été trouvé à la page 17</msg>
+<arg>✅ Le texte '${text}' a été trouvé à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.644696" elapsed="0.000213"/>
+</kw>
+<status status="PASS" start="2025-11-13T09:56:34.644625" elapsed="0.000316"/>
+</branch>
+<status status="PASS" start="2025-11-13T09:56:34.644066" elapsed="0.000894"/>
+</if>
+<var name="${text}">Déclarations de Fanny Calabro</var>
+<var name="${page}">17</var>
+<status status="PASS" start="2025-11-13T09:56:34.614198" elapsed="0.030784"/>
+</iter>
+<iter>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.645364" level="INFO">Vérification du texte "Activités sportives et relations avec l'étranger" à la page 17</msg>
+<arg>Vérification du texte "${text}" à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.645232" elapsed="0.000173"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Text Should Be On Page" owner="PDFKeywords">
+<msg time="2025-11-13T09:56:34.673748" level="INFO">--- Contenu extrait de la page 17 ---
+Déclarations de Fanny Calabro Activités sportives et relations avec l'étranger Oui Non Pratiquez-vous régulièrement un ou plusieurs sports? X Si oui, le(s)quel(s):1. Pratiquez-vous un sport tel que alpinisme, aviation, aile delta, courses automobiles, hippisme, moto, voile, parachutisme, parapente, plongée sous-marine, sport de combat, spéléologie ou autre activité présentant un risque particulier? (remplir dans ce cas le questionnaire y relatif)X Si oui, le(s)quel(s):2. Envisagez-vous, dans les 12 mois à venir, un séjour de plus de 4 semaines à l'étranger? X Pour quelles raisons?Où? Quand? Combien de temps?3. X Avez-vous séjourné plus de 6 mois (183 j.), en continu ou non, à l'étranger, durant ces 3 dernières années? Si oui, dans quel(s) pays et pour quelle(s) durée(s)?4. X Bénéficiez-vous d'une autorisation de séjour permanente dans un pays étranger ou d'un titre de séjour similaire? Si oui, de quel type d'autorisation/de titre de séjour s'agit-il et dans quel(s) pays?5. X Disposez-vous d'un/de domicile(s) autre(s) que le domicile légal indiqué dans la présente proposition d'assurance? Si oui, le(s)quel(s):6. X Etes-vous directement ou indirectement imposable (soumis à l'impôt) dans un pays étranger, de quelque manière et pour quelque raison que ce soit? Si oui, dans quel(s) pays et pour quel(s) motif(s)?7. 4/ 22858 - 90000094155 - 20.10.2025 08:25:13.820 - v 225.6.1 p 50'000.00 (100%) 12
+--- Fin de page 17 ---</msg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<status status="PASS" start="2025-11-13T09:56:34.645629" elapsed="0.028219"/>
+</kw>
+<msg time="2025-11-13T09:56:34.673967" level="INFO">${status} = True</msg>
+<var>${status}</var>
+<arg>Text Should Be On Page</arg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.645514" elapsed="0.028472"/>
+</kw>
+<if>
+<branch type="IF" condition="not ${status}">
+<kw name="Set Variable" owner="BuiltIn">
+<var>${error_msg}</var>
+<arg>❌ Le texte '${text}' n'a pas été trouvé à la page ${page}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.674252" elapsed="0.000019"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>${error_msg}</arg>
+<arg>level=WARN</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.674346" elapsed="0.000014"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${failures}</arg>
+<arg>${error_msg}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.674416" elapsed="0.000012"/>
+</kw>
+<status status="NOT RUN" start="2025-11-13T09:56:34.674081" elapsed="0.000370"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.674699" level="INFO">✅ Le texte 'Activités sportives et relations avec l'étranger' a été trouvé à la page 17</msg>
+<arg>✅ Le texte '${text}' a été trouvé à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.674564" elapsed="0.000169"/>
+</kw>
+<status status="PASS" start="2025-11-13T09:56:34.674470" elapsed="0.000302"/>
+</branch>
+<status status="PASS" start="2025-11-13T09:56:34.674048" elapsed="0.000741"/>
+</if>
+<var name="${text}">Activités sportives et relations avec l'étranger</var>
+<var name="${page}">17</var>
+<status status="PASS" start="2025-11-13T09:56:34.645163" elapsed="0.029644"/>
+</iter>
+<iter>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.675112" level="INFO">Vérification du texte "Généralités" à la page 18</msg>
+<arg>Vérification du texte "${text}" à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.675007" elapsed="0.000135"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Text Should Be On Page" owner="PDFKeywords">
+<msg time="2025-11-13T09:56:34.702471" level="INFO">--- Contenu extrait de la page 18 ---
+Généralités Oui Non Auprès de quelle caisse maladie êtes-vous assuré(e)? Assura1. Avez-vous déjà soumis des propositions pour des contrats d'assurances sur la vie auprès du Groupe Mutuel Vie GMV SA?X 2. Etes-vous ou avez-vous été au bénéfice d'une prestation ou d'une autre mesure? X A. militaire LAA AI Laquelle Indemnité journalière ou rente d'incapacité de gain A. chômage Pour quel motif? De quand à quand?3. Etes-vous titulaire d'autres contrats d'assurances sur la vie auprès de compagnies privées ou avez- vous pris contact, au cours des 12 derniers mois, avec d'autres compagnies dans le but de conclure une assurance vie?X 4. Avec quelles compagnies? CHF CHF CHF Pour quels capitaux décès? CHF CHF CHF Pour quelles rentes d'invalidité? Comment ont-ils/elles été accepté(e)s? 5/ 22858 - 90000094155 - 20.10.2025 08:25:13.820 - v 225.6.1 p 50'000.00 (100%) 12
+--- Fin de page 18 ---</msg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<status status="PASS" start="2025-11-13T09:56:34.675302" elapsed="0.027267"/>
+</kw>
+<msg time="2025-11-13T09:56:34.702677" level="INFO">${status} = True</msg>
+<var>${status}</var>
+<arg>Text Should Be On Page</arg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.675212" elapsed="0.027483"/>
+</kw>
+<if>
+<branch type="IF" condition="not ${status}">
+<kw name="Set Variable" owner="BuiltIn">
+<var>${error_msg}</var>
+<arg>❌ Le texte '${text}' n'a pas été trouvé à la page ${page}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.702972" elapsed="0.000019"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>${error_msg}</arg>
+<arg>level=WARN</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.703060" elapsed="0.000013"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${failures}</arg>
+<arg>${error_msg}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.703127" elapsed="0.000012"/>
+</kw>
+<status status="NOT RUN" start="2025-11-13T09:56:34.702777" elapsed="0.000384"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.703369" level="INFO">✅ Le texte 'Généralités' a été trouvé à la page 18</msg>
+<arg>✅ Le texte '${text}' a été trouvé à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.703236" elapsed="0.000167"/>
+</kw>
+<status status="PASS" start="2025-11-13T09:56:34.703181" elapsed="0.000246"/>
+</branch>
+<status status="PASS" start="2025-11-13T09:56:34.702755" elapsed="0.000687"/>
+</if>
+<var name="${text}">Généralités</var>
+<var name="${page}">18</var>
+<status status="PASS" start="2025-11-13T09:56:34.674951" elapsed="0.028508"/>
+</iter>
+<iter>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.703755" level="INFO">Vérification du texte "Renseignements médicaux" à la page 19</msg>
+<arg>Vérification du texte "${text}" à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.703652" elapsed="0.000134"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Text Should Be On Page" owner="PDFKeywords">
+<msg time="2025-11-13T09:56:34.734606" level="INFO">--- Contenu extrait de la page 19 ---
+Renseignements médicaux Non Oui Corpulence: Votre taille en cm: 170 Votre poids en kg: 55 1. Etes-vous actuellement ou avez-vous été, au cours des 5 dernières années, en incapacité de travail durant plus de 4 semaines?X 2. a. Présentez-vous des troubles de la santé ou des séquelles d'un accident, d'une maladie ou d'une infirmité congénitale?X b. Prenez-vous régulièrement des médicaments? (hormis contraception, antihistaminique) X 3. Etes-vous en traitement ou sous observation médicale? X 4. Une hospitalisation ou des examens ambulatoires sont-ils prévus dans les 12 prochains mois ou êtes- vous dans l'attente de résultats d'examens médicaux?X 5. Au cours de ces 5 dernières années, avez-vous consulté un psychothérapeute, psychiatre ou psychologue? X6. a. consulté un professionnel de la santé pour des problèmes ostéoarticulaires ou musculaires? X b. Consommez-vous de la nicotine (par exemple: cigarette, cigare, e-cigarette, vape, etc)? X Quoi? Nbre/j.7. Consommez-vous des drogues ou des stupéfiants ou en avez-vous déjà consommés dans les 10 dernières années ?X 8. Quand avez-vous effectué votre dernière consultation médicale? Date et raison: 01.12.2023 - Visite medicale Auprès de quel médecin?Bourhis Stephane Résultat:ApteNom, prénom et adresse du médecin que vous consultez habituellement? Bourhis Stephane - Rue de la dixence 45, 1950 Sion9. a. b. Au cours de ces 10 dernières années, avez-vous souffert ou souffrez-vous d'un cancer, d'une maladie du système cardiovasculaire, de diabète, d'une maladie congénitale, d'une maladie du système nerveux, d'une maladie de l'appareil digestif, d'une maladie infectieuse, d'une maladie pulmonaire ou de toute autre maladie (merci de préciser)?X 10.été soigné(e) ou examiné(e) dans un hôpital ou une clinique (à l'exception d'investigations pour des tests génétiques)?X c. 6/ 22858 - 90000094155 - 20.10.2025 08:25:13.820 - v 225.6.1 p 50'000.00 (100%) 12
+--- Fin de page 19 ---</msg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<status status="PASS" start="2025-11-13T09:56:34.703941" elapsed="0.030787"/>
+</kw>
+<msg time="2025-11-13T09:56:34.734864" level="INFO">${status} = True</msg>
+<var>${status}</var>
+<arg>Text Should Be On Page</arg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.703857" elapsed="0.031026"/>
+</kw>
+<if>
+<branch type="IF" condition="not ${status}">
+<kw name="Set Variable" owner="BuiltIn">
+<var>${error_msg}</var>
+<arg>❌ Le texte '${text}' n'a pas été trouvé à la page ${page}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.735202" elapsed="0.000021"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>${error_msg}</arg>
+<arg>level=WARN</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.735298" elapsed="0.000013"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${failures}</arg>
+<arg>${error_msg}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.735370" elapsed="0.000012"/>
+</kw>
+<status status="NOT RUN" start="2025-11-13T09:56:34.734961" elapsed="0.000443"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.735650" level="INFO">✅ Le texte 'Renseignements médicaux' a été trouvé à la page 19</msg>
+<arg>✅ Le texte '${text}' a été trouvé à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.735501" elapsed="0.000186"/>
+</kw>
+<status status="PASS" start="2025-11-13T09:56:34.735442" elapsed="0.000270"/>
+</branch>
+<status status="PASS" start="2025-11-13T09:56:34.734940" elapsed="0.000788"/>
+</if>
+<var name="${text}">Renseignements médicaux</var>
+<var name="${page}">19</var>
+<status status="PASS" start="2025-11-13T09:56:34.703598" elapsed="0.032148"/>
+</iter>
+<iter>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.736079" level="INFO">Vérification du texte "Origine/Provenance des fonds" à la page 21</msg>
+<arg>Vérification du texte "${text}" à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.735947" elapsed="0.000165"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Text Should Be On Page" owner="PDFKeywords">
+<msg time="2025-11-13T09:56:34.758822" level="INFO">--- Contenu extrait de la page 21 ---
+Origine/Provenance des fonds Oui Non D'où proviennent les fonds qui vont servir à payer les primes? (cocher/compléter ce qui convient): X Autre (préciser):Revenus de l'activité professionnelle Epargne personnelle X Revenus/fortune du conjoint X Gains de loterie X Produit d'une vente immobilière X Dons/Héritage X 8/ 22858 - 90000094155 - 20.10.2025 08:25:13.820 - v 225.6.1 p 50'000.00 (100%) 12
+--- Fin de page 21 ---</msg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<status status="PASS" start="2025-11-13T09:56:34.736277" elapsed="0.022630"/>
+</kw>
+<msg time="2025-11-13T09:56:34.759026" level="INFO">${status} = True</msg>
+<var>${status}</var>
+<arg>Text Should Be On Page</arg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.736188" elapsed="0.022858"/>
+</kw>
+<if>
+<branch type="IF" condition="not ${status}">
+<kw name="Set Variable" owner="BuiltIn">
+<var>${error_msg}</var>
+<arg>❌ Le texte '${text}' n'a pas été trouvé à la page ${page}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.759322" elapsed="0.000021"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>${error_msg}</arg>
+<arg>level=WARN</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.759423" elapsed="0.000014"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${failures}</arg>
+<arg>${error_msg}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.759495" elapsed="0.000012"/>
+</kw>
+<status status="NOT RUN" start="2025-11-13T09:56:34.759130" elapsed="0.000399"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.759756" level="INFO">✅ Le texte 'Origine/Provenance des fonds' a été trouvé à la page 21</msg>
+<arg>✅ Le texte '${text}' a été trouvé à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.759612" elapsed="0.000181"/>
+</kw>
+<status status="PASS" start="2025-11-13T09:56:34.759550" elapsed="0.000269"/>
+</branch>
+<status status="PASS" start="2025-11-13T09:56:34.759107" elapsed="0.000729"/>
+</if>
+<var name="${text}">Origine/Provenance des fonds</var>
+<var name="${page}">21</var>
+<status status="PASS" start="2025-11-13T09:56:34.735891" elapsed="0.023964"/>
+</iter>
+<iter>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.760186" level="INFO">Vérification du texte "Identification du proposant et déclaration de l'ayant droit économique" à la page 22</msg>
+<arg>Vérification du texte "${text}" à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.760075" elapsed="0.000144"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Text Should Be On Page" owner="PDFKeywords">
+<msg time="2025-11-13T09:56:34.784080" level="INFO">--- Contenu extrait de la page 22 ---
+Identification du proposant et déclaration de l'ayant droit économique A remplir impérativement si la prime unique ou la somme des primes de cinq années consécutives (y compris les frais de fractionnement) est supérieure à CHF 15 000.- (pilier 3b) ou en cas d'ouverture d'un compte de dépôt de primes (indépendamment du type de prévoyance et du montant versé). Identification du proposant Déclaration de l'ayant droit économique qu'il/elle est l'ayant droit économique, c'est-à-dire la personne à laquelle appartiennent les fonds qui doivent être versés au Groupe Mutuel Vie GMV SAque l'ayant droit économique des fonds est la personne/société suivante: Nom, prénom ou raison sociale: Date de naissance/de fondation: Nationalité(s): Adresse: NPA, localité, pays de domicile:XPar sa signature à la fin du présent document, l'agent soussigné déclare avoir rencontré personnellement le cocontractant (proposant et/ou titulaire du futur compte de dépôt de primes) et avoir vérifié son/leur identité sur la base d'une pièce d'identité officielle valable, munie d'une photographie et signée par son titulaire, soit: une carte d'identité, un passeport, un permis de séjour, une carte de légitimation ou un permis de conduire suisse (Joindre copie du/des documents utilisé(s) pour l'identification). - si le proposant est une personne physique ou une société individuelle: date, signature originale de l'agent qui a procédé à l'identification, au bas de la photocopie de la pièce d'identité - si le proposant est une personne morale ou une société de personnes: extrait du registre du commerce (datant de 12 mois au maximum) ou autre document équivalent, ainsi que (si l'assurance est à composante épargne) "questionnaire complémentaire lorsque le proposant est une société" et copie des pièces d'identité des personnes physiques qui peuvent représenter la société à l'égard du Groupe Mutuel Vie GMV SA (date et signature originale de l'agent ayant procédé à l'identification, au bas des photocopies). La personne soussignée déclare, en qualité de proposant(e) et preneur d'assurance (cochez ce qui convient), Lieu: Date:1920 Martigny 20.10.2025 08:24:32Signature du proposant: 9/ 22858 - 90000094155 - 20.10.2025 08:25:13.820 - v 225.6.1 p 50'000.00 (100%) 12
+--- Fin de page 22 ---</msg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<status status="PASS" start="2025-11-13T09:56:34.760380" elapsed="0.023792"/>
+</kw>
+<msg time="2025-11-13T09:56:34.784277" level="INFO">${status} = True</msg>
+<var>${status}</var>
+<arg>Text Should Be On Page</arg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.760296" elapsed="0.023999"/>
+</kw>
+<if>
+<branch type="IF" condition="not ${status}">
+<kw name="Set Variable" owner="BuiltIn">
+<var>${error_msg}</var>
+<arg>❌ Le texte '${text}' n'a pas été trouvé à la page ${page}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.784561" elapsed="0.000020"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>${error_msg}</arg>
+<arg>level=WARN</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.784653" elapsed="0.000014"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${failures}</arg>
+<arg>${error_msg}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.784725" elapsed="0.000013"/>
+</kw>
+<status status="NOT RUN" start="2025-11-13T09:56:34.784375" elapsed="0.000613"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.785284" level="INFO">✅ Le texte 'Identification du proposant et déclaration de l'ayant droit économique' a été trouvé à la page 22</msg>
+<arg>✅ Le texte '${text}' a été trouvé à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.785125" elapsed="0.000200"/>
+</kw>
+<status status="PASS" start="2025-11-13T09:56:34.785029" elapsed="0.000321"/>
+</branch>
+<status status="PASS" start="2025-11-13T09:56:34.784353" elapsed="0.001014"/>
+</if>
+<var name="${text}">Identification du proposant et déclaration de l'ayant droit économique</var>
+<var name="${page}">22</var>
+<status status="PASS" start="2025-11-13T09:56:34.760012" elapsed="0.025373"/>
+</iter>
+<iter>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.785703" level="INFO">Vérification du texte "Observations / remarques" à la page 23</msg>
+<arg>Vérification du texte "${text}" à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.785591" elapsed="0.000144"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Text Should Be On Page" owner="PDFKeywords">
+<msg time="2025-11-13T09:56:34.804268" level="INFO">--- Contenu extrait de la page 23 ---
+Observations / remarques 10/ 22858 - 90000094155 - 20.10.2025 08:25:13.820 - v 225.6.1 p 50'000.00 (100%) 12
+--- Fin de page 23 ---</msg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<status status="PASS" start="2025-11-13T09:56:34.785896" elapsed="0.018496"/>
+</kw>
+<msg time="2025-11-13T09:56:34.804589" level="INFO">${status} = True</msg>
+<var>${status}</var>
+<arg>Text Should Be On Page</arg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.785810" elapsed="0.018815"/>
+</kw>
+<if>
+<branch type="IF" condition="not ${status}">
+<kw name="Set Variable" owner="BuiltIn">
+<var>${error_msg}</var>
+<arg>❌ Le texte '${text}' n'a pas été trouvé à la page ${page}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.804993" elapsed="0.000024"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>${error_msg}</arg>
+<arg>level=WARN</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.805107" elapsed="0.000016"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${failures}</arg>
+<arg>${error_msg}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.805192" elapsed="0.000015"/>
+</kw>
+<status status="NOT RUN" start="2025-11-13T09:56:34.804770" elapsed="0.000464"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.805498" level="INFO">✅ Le texte 'Observations / remarques' a été trouvé à la page 23</msg>
+<arg>✅ Le texte '${text}' a été trouvé à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.805328" elapsed="0.000226"/>
+</kw>
+<status status="PASS" start="2025-11-13T09:56:34.805260" elapsed="0.000330"/>
+</branch>
+<status status="PASS" start="2025-11-13T09:56:34.804734" elapsed="0.000876"/>
+</if>
+<var name="${text}">Observations / remarques</var>
+<var name="${page}">23</var>
+<status status="PASS" start="2025-11-13T09:56:34.785532" elapsed="0.020100"/>
+</iter>
+<iter>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.806019" level="INFO">Vérification du texte "Protection des données et dispositions finales" à la page 24</msg>
+<arg>Vérification du texte "${text}" à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.805887" elapsed="0.000172"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Text Should Be On Page" owner="PDFKeywords">
+<msg time="2025-11-13T09:56:34.837403" level="INFO">--- Contenu extrait de la page 24 ---
+Protection des données et dispositions finales Protection des données Dispositions finales Le proposant, preneur d'assurance ou personne assurée (ci- après désigné par « personne concernée ») autorise Groupe Mutuel Vie GMV SA (ci-après GMV) à traiter les données collectées (p. ex. nom, date de naissance, etc.) en vue de l'examen de la proposition. Les personnes concernées autorisent GMV à transmettre au réassureur les informations contenues dans les documents de la proposition, en vue de l'examen des conditions d'acceptation. Elles libèrent également les médecins, les hôpitaux, les thérapeutes et autres personnes interrogées par GMV, du secret professionnel et les autorisent à donner à celle-ci ou à son service médical les renseignements demandés en relation avec la conclusion du contrat d'assurance. La personne concernée s'engage à payer la prime afférente à la première année d'assurance ainsi que les frais accessoires. La personne concernée déclare avoir lu et accepté pleinement les dispositions de la Politique de confidentialité du Groupe Mutuel (https://www.groupemutuel.ch/fr/clients- prives/Conditions-Generales-d-utilisation.html) et elle consent aux traitements de ses données pour les finalités et dans les conditions ainsi décrites. La personne concernée est informée que le Groupe Mutuel (Groupe Mutuel Services SA) traitera et transmettra aux autres sociétés du Groupe Mutuel, les données renseignées ci-dessus pour la conclusion, la gestion et l'exécution de son contrat d'assurance, ce notamment afin de la conseiller, de lui proposer des services et des produits susceptibles de l'intéresser. Ses données seront traitées dans les conditions décrites dans ladite Politique de confidentialité du Groupe Mutuel. La personne concernée peut à tout moment modifier ses préférences de contact par téléphone. Pour plus de détails : www.groupemutuel.ch/fr/preferencesLes signataires de la proposition sont responsables de l'exactitude de leurs déclarations alors même que la proposition aurait été remplie par une autre personne et seulement signée par eux. Les signataires certifient avoir répondu conformément à la vérité aux questions posées par écrit sans avoir omis ou inexactement déclaré un fait qu'ils connaissaient ou devaient connaitre. A défaut, GMV peut résilier le contrat en application de l'art. 6 de la loi fédéral sur le contrat d'assurance. La personne concernée confirme avoir vu et pris connaissance de la carte d'accréditation de l'agent d'assurance (mentionnant son identité, son adresse, les branches d'assurances proposées et le nom des assureurs représentés) et d'autre part avoir été informé par ce même agent du traitement de ses données personnelles (notamment le but et le destinataire). Elle prend note enfin que toute convention entre elle-même et l'agent n'engage GMV que si elle est passée par écrit avec le Siège. Recherches - parcours de soins et système de santé La personne concernée autorise les sociétés du Groupe Mutuel et ses partenaires à utiliser ses données à des fins de recherches, notamment afin de contribuer à une optimisation du système de santé suisse. Ses données personnelles seront traitées dans les conditions décrites dans la Politique de confidentialité du Groupe Mutuel (https://www.groupemutuel.ch/fr/clients-prives/Conditions-Generales-d-utilisation.html). Oui Non X Le preneur d'assurance, Madame Fanny Calabro 11/ 22858 - 90000094155 - 20.10.2025 08:25:13.820 - v 225.6.1 p 50'000.00 (100%) 12
+--- Fin de page 24 ---</msg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<status status="PASS" start="2025-11-13T09:56:34.806248" elapsed="0.031258"/>
+</kw>
+<msg time="2025-11-13T09:56:34.837643" level="INFO">${status} = True</msg>
+<var>${status}</var>
+<arg>Text Should Be On Page</arg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.806149" elapsed="0.031513"/>
+</kw>
+<if>
+<branch type="IF" condition="not ${status}">
+<kw name="Set Variable" owner="BuiltIn">
+<var>${error_msg}</var>
+<arg>❌ Le texte '${text}' n'a pas été trouvé à la page ${page}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.837925" elapsed="0.000018"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>${error_msg}</arg>
+<arg>level=WARN</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.838014" elapsed="0.000014"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${failures}</arg>
+<arg>${error_msg}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.838083" elapsed="0.000014"/>
+</kw>
+<status status="NOT RUN" start="2025-11-13T09:56:34.837742" elapsed="0.000377"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.838337" level="INFO">✅ Le texte 'Protection des données et dispositions finales' a été trouvé à la page 24</msg>
+<arg>✅ Le texte '${text}' a été trouvé à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.838196" elapsed="0.000176"/>
+</kw>
+<status status="PASS" start="2025-11-13T09:56:34.838139" elapsed="0.000258"/>
+</branch>
+<status status="PASS" start="2025-11-13T09:56:34.837721" elapsed="0.000692"/>
+</if>
+<var name="${text}">Protection des données et dispositions finales</var>
+<var name="${page}">24</var>
+<status status="PASS" start="2025-11-13T09:56:34.805812" elapsed="0.032618"/>
+</iter>
+<iter>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.838750" level="INFO">Vérification du texte "Conditions d'assurances" à la page 25</msg>
+<arg>Vérification du texte "${text}" à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.838639" elapsed="0.000144"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Text Should Be On Page" owner="PDFKeywords">
+<msg time="2025-11-13T09:56:34.863512" level="INFO">--- Contenu extrait de la page 25 ---
+Conditions d'assurances CGA 12002 - Edition 01.05.2023 Conditions générales pour l'assurance sur la vie 'VariaInvest' - VI CPA 10507 - Edition 01.05.2023 Conditions particulières applicables aux assurances complémentaires - Catégories DA, LP, RIG, IP et CI Signatures Je certifie avoir compris le sens des questions qui m'ont été posées, avoir répondu de manière conforme à la vérité et déclare avoir reçu un exemplaire des conditions générales, complémentaires et particulières d'assurance. Le preneur d'assurance et la personne à assurer 1, Madame Fanny Calabro Date: 20.10.2025 08:24:19Lieu: 1920 Martigny Déclaration et signature de l'agent Je confirme m'être identifié auprès du proposant et avoir rempli le devoir d'information qui m'incombe en vertu de l'article 45 de la Loi fédérale sur la surveillance des entreprises d'assurance (LSA). J'atteste également que les renseignements requis ont été fournis au proposant sur un support durable et accessible. Les conditions applicables à l'assurance proposée ont été remises au proposant en mains propres. En qualité d'intermédiaire d'assurance oeuvrant pour IT PCDA Acquisition, je confirme avoir vérifié l'identité du proposant conformément aux obligations découlant de la loi sur le blanchiment d'argent (LBA) et avoir vu la pièce d'identité originale dont une copie est jointe au dossier. Oui – 20.10.2025 07:50:13 1920 Martigny Lieu: Date: 20.10.2025 08:24:21Signature de l'agent, IT PCDA Acquisition Nom et prénom de l'agent ayant signé: 12/ 22858 - 90000094155 - 20.10.2025 08:25:13.820 - v 225.6.1 p 50'000.00 (100%) 12
+--- Fin de page 25 ---</msg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<status status="PASS" start="2025-11-13T09:56:34.838942" elapsed="0.024668"/>
+</kw>
+<msg time="2025-11-13T09:56:34.863715" level="INFO">${status} = True</msg>
+<var>${status}</var>
+<arg>Text Should Be On Page</arg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.838857" elapsed="0.024876"/>
+</kw>
+<if>
+<branch type="IF" condition="not ${status}">
+<kw name="Set Variable" owner="BuiltIn">
+<var>${error_msg}</var>
+<arg>❌ Le texte '${text}' n'a pas été trouvé à la page ${page}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.863992" elapsed="0.000018"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>${error_msg}</arg>
+<arg>level=WARN</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.864081" elapsed="0.000012"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${failures}</arg>
+<arg>${error_msg}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.864149" elapsed="0.000012"/>
+</kw>
+<status status="NOT RUN" start="2025-11-13T09:56:34.863812" elapsed="0.000370"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.864394" level="INFO">✅ Le texte 'Conditions d'assurances' a été trouvé à la page 25</msg>
+<arg>✅ Le texte '${text}' a été trouvé à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.864258" elapsed="0.000172"/>
+</kw>
+<status status="PASS" start="2025-11-13T09:56:34.864202" elapsed="0.000252"/>
+</branch>
+<status status="PASS" start="2025-11-13T09:56:34.863791" elapsed="0.000679"/>
+</if>
+<var name="${text}">Conditions d'assurances</var>
+<var name="${page}">25</var>
+<status status="PASS" start="2025-11-13T09:56:34.838580" elapsed="0.025908"/>
+</iter>
+<iter>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.864819" level="INFO">Vérification du texte "Signatures" à la page 25</msg>
+<arg>Vérification du texte "${text}" à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.864709" elapsed="0.000141"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Text Should Be On Page" owner="PDFKeywords">
+<msg time="2025-11-13T09:56:34.890519" level="INFO">--- Contenu extrait de la page 25 ---
+Conditions d'assurances CGA 12002 - Edition 01.05.2023 Conditions générales pour l'assurance sur la vie 'VariaInvest' - VI CPA 10507 - Edition 01.05.2023 Conditions particulières applicables aux assurances complémentaires - Catégories DA, LP, RIG, IP et CI Signatures Je certifie avoir compris le sens des questions qui m'ont été posées, avoir répondu de manière conforme à la vérité et déclare avoir reçu un exemplaire des conditions générales, complémentaires et particulières d'assurance. Le preneur d'assurance et la personne à assurer 1, Madame Fanny Calabro Date: 20.10.2025 08:24:19Lieu: 1920 Martigny Déclaration et signature de l'agent Je confirme m'être identifié auprès du proposant et avoir rempli le devoir d'information qui m'incombe en vertu de l'article 45 de la Loi fédérale sur la surveillance des entreprises d'assurance (LSA). J'atteste également que les renseignements requis ont été fournis au proposant sur un support durable et accessible. Les conditions applicables à l'assurance proposée ont été remises au proposant en mains propres. En qualité d'intermédiaire d'assurance oeuvrant pour IT PCDA Acquisition, je confirme avoir vérifié l'identité du proposant conformément aux obligations découlant de la loi sur le blanchiment d'argent (LBA) et avoir vu la pièce d'identité originale dont une copie est jointe au dossier. Oui – 20.10.2025 07:50:13 1920 Martigny Lieu: Date: 20.10.2025 08:24:21Signature de l'agent, IT PCDA Acquisition Nom et prénom de l'agent ayant signé: 12/ 22858 - 90000094155 - 20.10.2025 08:25:13.820 - v 225.6.1 p 50'000.00 (100%) 12
+--- Fin de page 25 ---</msg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<status status="PASS" start="2025-11-13T09:56:34.865012" elapsed="0.025609"/>
+</kw>
+<msg time="2025-11-13T09:56:34.890726" level="INFO">${status} = True</msg>
+<var>${status}</var>
+<arg>Text Should Be On Page</arg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.864923" elapsed="0.025821"/>
+</kw>
+<if>
+<branch type="IF" condition="not ${status}">
+<kw name="Set Variable" owner="BuiltIn">
+<var>${error_msg}</var>
+<arg>❌ Le texte '${text}' n'a pas été trouvé à la page ${page}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.891022" elapsed="0.000019"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>${error_msg}</arg>
+<arg>level=WARN</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.891115" elapsed="0.000012"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${failures}</arg>
+<arg>${error_msg}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.891185" elapsed="0.000011"/>
+</kw>
+<status status="NOT RUN" start="2025-11-13T09:56:34.890825" elapsed="0.000394"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.891437" level="INFO">✅ Le texte 'Signatures' a été trouvé à la page 25</msg>
+<arg>✅ Le texte '${text}' a été trouvé à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.891296" elapsed="0.000177"/>
+</kw>
+<status status="PASS" start="2025-11-13T09:56:34.891241" elapsed="0.000256"/>
+</branch>
+<status status="PASS" start="2025-11-13T09:56:34.890804" elapsed="0.000708"/>
+</if>
+<var name="${text}">Signatures</var>
+<var name="${page}">25</var>
+<status status="PASS" start="2025-11-13T09:56:34.864649" elapsed="0.026882"/>
+</iter>
+<iter>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.891829" level="INFO">Vérification du texte "Déclaration et signature de l'agent" à la page 25</msg>
+<arg>Vérification du texte "${text}" à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.891725" elapsed="0.000135"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Text Should Be On Page" owner="PDFKeywords">
+<msg time="2025-11-13T09:56:34.918435" level="INFO">--- Contenu extrait de la page 25 ---
+Conditions d'assurances CGA 12002 - Edition 01.05.2023 Conditions générales pour l'assurance sur la vie 'VariaInvest' - VI CPA 10507 - Edition 01.05.2023 Conditions particulières applicables aux assurances complémentaires - Catégories DA, LP, RIG, IP et CI Signatures Je certifie avoir compris le sens des questions qui m'ont été posées, avoir répondu de manière conforme à la vérité et déclare avoir reçu un exemplaire des conditions générales, complémentaires et particulières d'assurance. Le preneur d'assurance et la personne à assurer 1, Madame Fanny Calabro Date: 20.10.2025 08:24:19Lieu: 1920 Martigny Déclaration et signature de l'agent Je confirme m'être identifié auprès du proposant et avoir rempli le devoir d'information qui m'incombe en vertu de l'article 45 de la Loi fédérale sur la surveillance des entreprises d'assurance (LSA). J'atteste également que les renseignements requis ont été fournis au proposant sur un support durable et accessible. Les conditions applicables à l'assurance proposée ont été remises au proposant en mains propres. En qualité d'intermédiaire d'assurance oeuvrant pour IT PCDA Acquisition, je confirme avoir vérifié l'identité du proposant conformément aux obligations découlant de la loi sur le blanchiment d'argent (LBA) et avoir vu la pièce d'identité originale dont une copie est jointe au dossier. Oui – 20.10.2025 07:50:13 1920 Martigny Lieu: Date: 20.10.2025 08:24:21Signature de l'agent, IT PCDA Acquisition Nom et prénom de l'agent ayant signé: 12/ 22858 - 90000094155 - 20.10.2025 08:25:13.820 - v 225.6.1 p 50'000.00 (100%) 12
+--- Fin de page 25 ---</msg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<status status="PASS" start="2025-11-13T09:56:34.892014" elapsed="0.026512"/>
+</kw>
+<msg time="2025-11-13T09:56:34.918632" level="INFO">${status} = True</msg>
+<var>${status}</var>
+<arg>Text Should Be On Page</arg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.891930" elapsed="0.026721"/>
+</kw>
+<if>
+<branch type="IF" condition="not ${status}">
+<kw name="Set Variable" owner="BuiltIn">
+<var>${error_msg}</var>
+<arg>❌ Le texte '${text}' n'a pas été trouvé à la page ${page}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.918919" elapsed="0.000019"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>${error_msg}</arg>
+<arg>level=WARN</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.919008" elapsed="0.000014"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${failures}</arg>
+<arg>${error_msg}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.919077" elapsed="0.000022"/>
+</kw>
+<status status="NOT RUN" start="2025-11-13T09:56:34.918733" elapsed="0.000388"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.919339" level="INFO">✅ Le texte 'Déclaration et signature de l'agent' a été trouvé à la page 25</msg>
+<arg>✅ Le texte '${text}' a été trouvé à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.919199" elapsed="0.000176"/>
+</kw>
+<status status="PASS" start="2025-11-13T09:56:34.919142" elapsed="0.000258"/>
+</branch>
+<status status="PASS" start="2025-11-13T09:56:34.918710" elapsed="0.000705"/>
+</if>
+<var name="${text}">Déclaration et signature de l'agent</var>
+<var name="${page}">25</var>
+<status status="PASS" start="2025-11-13T09:56:34.891671" elapsed="0.027761"/>
+</iter>
+<iter>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.919734" level="INFO">Vérification du texte "Choix du plan d'investissement" à la page 26</msg>
+<arg>Vérification du texte "${text}" à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.919629" elapsed="0.000138"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Text Should Be On Page" owner="PDFKeywords">
+<msg time="2025-11-13T09:56:34.979121" level="INFO">--- Contenu extrait de la page 26 ---
+Une société de Groupe Mutuel Holding SA - Groupe Mutuel Vie GMV SA / Rue des Cèdres 5 - CH-1919 Martigny Votre contact : Service clientèle Vie / T. 0848 803 999 / vie@groupemutuel.ch Page 1/4 Preneur d'assurance ___________________________________________________________________________ (Nom, prénom, date naissance) L'assurance VariaInvest propose plusieurs plans d'investissement avec différentes répartitions possibles entre une épargne garantie et une épargne investie en fonds de placement. Trois différents fonds de placement sont proposés pour la partie d'épargne investie. Votre choix de plan d'investissement (étape 3 ci-après) doit être effectué en fonction de votre profil d'investisseur (étape 2 ci-après), lequel est déterminé sur la base du questionnaire que vous êtes invité à remplir (étape 1 ci-après). Ce questionnaire a pour but de vérifier le caractère approprié d'une assurance vie liée à des parts de placement collectif et de permettre ainsi la recommandation d'un plan d'investissement adapté à vos besoins, vos caractéristiques d'investisseur et votre situation financière. Si Groupe Mutuel Vie GMV SA ("GMV") ne dispose pas du questionnaire dûment rempli, elle ne pourra pas vous recommander un plan d'investissement approprié selon son obligation légale. Etape 1 : Questionnaire sur le profil d'investisseur (à remplir par le preneur d'assurance) Les questions suivantes nous aideront à comprendre vos objectifs de placement, votre situation financière, votre tolérance au risque, ainsi que votre expérience et votre connaissance des placements collectifs. Les réponses faisant l'objet de points permettent d'évaluer votre profil d'investisseur. A) Objectif d'épargne et horizon de placement 1 Quel est l'objectif principal de votre investissement ?  Préparer ma retraite  Economiser des impôts  Constituer des fonds propres pour l'acquisition d'un logement  Amortir une hypothèque  Epargner pour un enfant  Réaliser un projet personnel ou autres raisons 2 Combien de temps pensez-vous investir sans avoir besoin de toucher à votre épargne accumulée / capital ?  moins de 5 ans  entre 5 et 10 ans  plus de 10 ans B) Capacité à prendre des risques 3 Quel est votre revenu annuel brut ?  moins de CHF 75'000  entre CHF 75'000 et CHF 100'000  entre CHF 100'001 et CHF 150'000  plus de CHF 150'000 4 Quelles sont vos liquidités (réserve à court terme) ?  jusqu'à 1 salaire mensuel  jusqu'à 2 salaires mensuels  jusqu'à 4 salaires mensuels  plus de 4 salaires mensuels Choix du plan d'investissement Calabro Fanny - 01.01.1984 X X X X
+--- Fin de page 26 ---</msg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<status status="PASS" start="2025-11-13T09:56:34.919926" elapsed="0.059337"/>
+</kw>
+<msg time="2025-11-13T09:56:34.979383" level="INFO">${status} = True</msg>
+<var>${status}</var>
+<arg>Text Should Be On Page</arg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.919840" elapsed="0.059563"/>
+</kw>
+<if>
+<branch type="IF" condition="not ${status}">
+<kw name="Set Variable" owner="BuiltIn">
+<var>${error_msg}</var>
+<arg>❌ Le texte '${text}' n'a pas été trouvé à la page ${page}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.979706" elapsed="0.000018"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>${error_msg}</arg>
+<arg>level=WARN</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.979795" elapsed="0.000012"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${failures}</arg>
+<arg>${error_msg}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:34.979865" elapsed="0.000012"/>
+</kw>
+<status status="NOT RUN" start="2025-11-13T09:56:34.979490" elapsed="0.000411"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.980125" level="INFO">✅ Le texte 'Choix du plan d'investissement' a été trouvé à la page 26</msg>
+<arg>✅ Le texte '${text}' a été trouvé à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.979977" elapsed="0.000184"/>
+</kw>
+<status status="PASS" start="2025-11-13T09:56:34.979921" elapsed="0.000267"/>
+</branch>
+<status status="PASS" start="2025-11-13T09:56:34.979466" elapsed="0.000738"/>
+</if>
+<var name="${text}">Choix du plan d'investissement</var>
+<var name="${page}">26</var>
+<status status="PASS" start="2025-11-13T09:56:34.919572" elapsed="0.060650"/>
+</iter>
+<iter>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:34.980537" level="INFO">Vérification du texte "Principales caractéristiques et principaux risques de placement collectifs de capitaux" à la page 30</msg>
+<arg>Vérification du texte "${text}" à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.980428" elapsed="0.000143"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Text Should Be On Page" owner="PDFKeywords">
+<msg time="2025-11-13T09:56:35.027783" level="INFO">--- Contenu extrait de la page 30 ---
+Une société de Groupe Mutuel Holding SA - Groupe Mutuel Vie GMV SA / Rue des Cèdres 5 - CH-1919 Martigny Votre contact : Service clientèle Vie / T. 0848 803 999 / vie@groupemutuel.ch Page 1/3 A propos de ce document de synthèse Ce document de synthèse a pour but de vous informer sur les caractéristiques et les risques propres à un investissement de votre épargne dans un placement collectif, de manière à vous permettre de disposer des connaissances suffisantes de cet instrument financier avant de faire le choix de votre plan d'investissement dans le cadre de l'assurance VariaInvest. Les termes « placements collectifs » et « fonds de placement » sont synonymes. Ce document de synthèse ne présente pas de manière exhaustive toutes les caractéristiques et les risques inhérents à un fonds de placement. Il en résume les éléments principaux, votre conseiller à la clientèle se tenant à votre disposition pour toute question ou clarification complémentaire souhaitée. Les placements collectifs de capitaux, qu'est-ce que c'est ? Les placements collectifs de capitaux sont des apports constitués par des investisseurs pour être administrés en commun pour le compte de ces derniers. Ils permettent aux investisseurs de bénéficier, au travers du placement collectif, de placements largement diversifiés tout en investissant de faibles sommes. Les placements collectifs de capitaux permettent de mettre en œuvre diverses stratégies de placement : fonds du marché monétaire, fonds en actions, fonds obligataires, fonds stratégiques, fonds immobiliers, fonds de matières premières ou fonds appliquant des stratégies de placement alternatives. Le prospectus du fonds (qui intègre le contrat de fonds) ou le règlement de placement, selon la nature juridique du fonds, définissent les objectifs et la politique de placement du fonds, y compris les placements autorisés. Les placements collectifs de capitaux peuvent prendre diverses formes, dont la principale est, en Suisse, le fonds de placement contractuel. Il s'agit d'un contrat entre l'investisseur, la direction de fonds et la banque dépositaire. Le fonds de placement plus en détail Le schéma ci-dessous illustre les flux de fonds et d'informations entre les différents acteurs d'un fonds de placement ; il est basé sur la structure juridique d'un fonds contractuel de droit suisse. Principales caractéristiques et principaux risques de placement collectifs de capitaux Document de synthèse
+--- Fin de page 30 ---</msg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<status status="PASS" start="2025-11-13T09:56:34.980743" elapsed="0.047150"/>
+</kw>
+<msg time="2025-11-13T09:56:35.028011" level="INFO">${status} = True</msg>
+<var>${status}</var>
+<arg>Text Should Be On Page</arg>
+<arg>${PDF_PATH}</arg>
+<arg>${page}</arg>
+<arg>${text}</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2025-11-13T09:56:34.980652" elapsed="0.047379"/>
+</kw>
+<if>
+<branch type="IF" condition="not ${status}">
+<kw name="Set Variable" owner="BuiltIn">
+<var>${error_msg}</var>
+<arg>❌ Le texte '${text}' n'a pas été trouvé à la page ${page}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:35.028348" elapsed="0.000020"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>${error_msg}</arg>
+<arg>level=WARN</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:35.028441" elapsed="0.000014"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${failures}</arg>
+<arg>${error_msg}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:35.028516" elapsed="0.000013"/>
+</kw>
+<status status="NOT RUN" start="2025-11-13T09:56:35.028122" elapsed="0.000430"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-13T09:56:35.028793" level="INFO">✅ Le texte 'Principales caractéristiques et principaux risques de placement collectifs de capitaux' a été trouvé à la page 30</msg>
+<arg>✅ Le texte '${text}' a été trouvé à la page ${page}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-13T09:56:35.028648" elapsed="0.000184"/>
+</kw>
+<status status="PASS" start="2025-11-13T09:56:35.028572" elapsed="0.000287"/>
+</branch>
+<status status="PASS" start="2025-11-13T09:56:35.028097" elapsed="0.000778"/>
+</if>
+<var name="${text}">Principales caractéristiques et principaux risques de placement collectifs de capitaux</var>
+<var name="${page}">30</var>
+<status status="PASS" start="2025-11-13T09:56:34.980367" elapsed="0.048526"/>
+</iter>
+<var>${text}</var>
+<var>${page}</var>
+<value>@{TEXTS_AND_PAGES}</value>
+<status status="PASS" start="2025-11-13T09:56:33.947444" elapsed="1.081477"/>
+</for>
+<kw name="Get Length" owner="BuiltIn">
+<msg time="2025-11-13T09:56:35.029450" level="INFO">Length is 0.</msg>
+<msg time="2025-11-13T09:56:35.029515" level="INFO">${nb_failures} = 0</msg>
+<var>${nb_failures}</var>
+<arg>${failures}</arg>
+<doc>Returns and logs the length of the given item as an integer.</doc>
+<status status="PASS" start="2025-11-13T09:56:35.029312" elapsed="0.000222"/>
+</kw>
+<if>
+<branch type="IF" condition="${nb_failures} &gt; 0">
+<kw name="Catenate" owner="BuiltIn">
+<var>${failure_summary}</var>
+<arg>SEPARATOR=\n</arg>
+<arg>@{failures}</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:35.029893" elapsed="0.000016"/>
+</kw>
+<kw name="Fail" owner="BuiltIn">
+<arg>${nb_failures} contrôle(s) en échec:\n${failure_summary}</arg>
+<doc>Fails the test with the given message and optionally alters its tags.</doc>
+<status status="NOT RUN" start="2025-11-13T09:56:35.029974" elapsed="0.000013"/>
+</kw>
+<status status="NOT RUN" start="2025-11-13T09:56:35.029731" elapsed="0.000278"/>
+</branch>
+<status status="PASS" start="2025-11-13T09:56:35.029710" elapsed="0.000316"/>
+</if>
+<doc>Vérifie que chaque texte attendu est présent à la page indiquée du PDF</doc>
+<status status="PASS" start="2025-11-13T09:56:33.943204" elapsed="1.087090"/>
+</test>
+<status status="PASS" start="2025-11-13T09:56:33.808701" elapsed="1.222292"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Check Pdf Text" id="s1" pass="1" fail="0" skip="0">Check Pdf Text</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
