@@ -5,60 +5,16 @@
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="-1">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta content="Robot Framework 7.3.2 (Python 3.14.0 on win32)" name="Generator">
+<meta content="Robot Framework 5.0.1 (Python 3.10.12 on win32)" name="Generator">
 <link rel="icon" type="image/x-icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKcAAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAAqAAAAAAAAAAAAAAAAAAAALIAAAD/AAAA4AAAANwAAADcAAAA3AAAANwAAADcAAAA3AAAANwAAADcAAAA4AAAAP8AAACxAAAAAAAAAKYAAAD/AAAAuwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAC/AAAA/wAAAKkAAAD6AAAAzAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAN8AAAD/AAAA+gAAAMMAAAAAAAAAAgAAAGsAAABrAAAAawAAAGsAAABrAAAAawAAAGsAAABrAAAADAAAAAAAAADaAAAA/wAAAPoAAADDAAAAAAAAAIsAAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAANEAAAAAAAAA2gAAAP8AAAD6AAAAwwAAAAAAAAAAAAAAMgAAADIAAAAyAAAAMgAAADIAAAAyAAAAMgAAADIAAAAFAAAAAAAAANoAAAD/AAAA+gAAAMMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADaAAAA/wAAAPoAAADDAAAAAAAAADwAAAB8AAAAAAAAAGAAAABcAAAAAAAAAH8AAABKAAAAAAAAAAAAAAAAAAAA2gAAAP8AAAD6AAAAwwAAAAAAAADCAAAA/wAAACkAAADqAAAA4QAAAAAAAAD7AAAA/wAAALAAAAAGAAAAAAAAANoAAAD/AAAA+gAAAMMAAAAAAAAAIwAAAP4AAAD/AAAA/wAAAGAAAAAAAAAAAAAAAMkAAAD/AAAAigAAAAAAAADaAAAA/wAAAPoAAADDAAAAAAAAAAAAAAAIAAAAcAAAABkAAAAAAAAAAAAAAAAAAAAAAAAAEgAAAAAAAAAAAAAA2gAAAP8AAAD7AAAAywAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAN4AAAD/AAAAqwAAAP8AAACvAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAALIAAAD/AAAAsgAAAAAAAAC5AAAA/wAAAMoAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMkAAAD/AAAAvAAAAAAAAAAAAAAAAAAAAKwAAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAArQAAAAAAAAAAwAMAAIABAAAf+AAAP/wAAD/8AAAgBAAAP/wAAD/8AAA//AAAJIwAADHEAAA//AAAP/wAAB/4AACAAQAAwAMAAA==">
-<style media="all">
-:root {
-    --text-color: black;
-    --background-color: white;
-    --primary-color: #ddd;
-    --secondary-color: #ccc;
-    --link-color: #15c;
-    --link-hover-color: #61c;
-    --highlight-color: #eee;
-    --target-color: #f9f9f9;
-    --pass-color: #97bd61;
-    --fail-color: #ce3e01;
-    --warn-color: #fed84f;
-    --pass-link-color: #098a09;
-    --warn-link-color: #927201;
-    --fail-link-color: #ce3e01;
-    --ascending-icon: url(data:image/gif;base64,R0lGODlhCwAJAKEAAAAAAH9/fwAAAAAAACH5BAEAAAIALAAAAAALAAkAAAIUlBWnFr3cnIr0WQOyBmvzp13CpxQAOw==);
-    --descending-icon: url(data:image/gif;base64,R0lGODlhCwAJAKEAAAAAAH9/fwAAAAAAACH5BAEAAAIALAAAAAALAAkAAAIUlAWnBr3cnIr0WROyDmvzp13CpxQAOw==);
-}
-@media (prefers-color-scheme: dark) {
-    :root {
-        color-scheme: dark;
-    }
-}
-[data-theme="dark"] {
-    --text-color: #e2e1d7;
-    --background-color: #1c2227;
-    --primary-color: #26373b;
-    --secondary-color: #424f5a;
-    --link-color: #8cc4ff;
-    --link-hover-color: #bb86fc;
-    --highlight-color: #002b36;
-    --target-color: #1a252e;
-    --pass-link-color: #97bd61;
-    --warn-link-color: #fed84f;
-    --fail-link-color: #ff9b8f;
-    --ascending-icon: url(data:image/gif;base64,iVBORw0KGgoAAAANSUhEUgAAAAsAAAAJAgMAAACZCj6+AAAAAXNSR0IB2cksfwAAAAlwSFlzAAALEwAACxMBAJqcGAAAAAlQTFRFAAAAfn5+////f/cqYgAAAAN0Uk5TAP//RFDWIQAAACdJREFUeJxjYHBgYGAMYGBgDWFgEA1lAAOtVQwMXCsYGJgWADkNDAA78QP9oKr7vwAAAABJRU5ErkJggg==);
-    --descending-icon: url(data:image/gif;base64,iVBORw0KGgoAAAANSUhEUgAAAAsAAAAJAgMAAACZCj6+AAAAAXNSR0IB2cksfwAAAAlwSFlzAAALEwAACxMBAJqcGAAAAAlQTFRFAAAA////fn5+K6jOaAAAAAN0Uk5TAP//RFDWIQAAACdJREFUeJxjYHBgYGAMYGBgDWFgEA1lAAOtVQwMXCsYGJgWADkNDAA78QP9oKr7vwAAAABJRU5ErkJggg==);
-}
+<style media="all" type="text/css">
 /* Generic and misc styles */
 body {
     font-family: Helvetica, sans-serif;
     font-size: 0.8em;
-    color: black; /* Fallback value */
-    color: var(--text-color);
+    color: black;
     padding: 6px;
-    background: white; /* Fallback value */
-    background: var(--background-color);
-    margin-left: 15px;
-}
-body[theme-toggled] {
-    transition: background 0.3s, background-color 0.3s, color 0.3s, border-color 0.3s;
+    background: white;
 }
 table {
     table-layout: fixed;
@@ -73,37 +29,20 @@ br {
     mso-data-placement: same-cell; /* maintain line breaks in Excel */
 }
 hr {
-    background: #ccc; /* Fallback value */
-    background: var(--secondary-color);
+    background: #ccc;
     height: 1px;
     border: 0;
 }
 a, a:link, a:visited {
     text-decoration: none;
-    color: #15c; /* Fallback value */
-    color: var(--link-color);
+    color: #15c;
 }
 a > img {
-    border-width: 1px !important;
-    border-style: solid !important;
-    border-color: #15c !important; /* Fallback value */
-    border-color: var(--link-color) !important;
+    border: 1px solid #15c !important;
 }
 a:hover, a:active {
     text-decoration: underline;
-    color: #61c; /* Fallback value */
-    color: var(--link-hover-color);
-}
-select {
-    background-color: white; /* Fallback value */
-    background-color: var(--background-color);
-    color: black; /* Fallback value */
-    color: var(--text-color);
-    border-width: 2px;
-    border-style: solid;
-    border-color: #ccc; /* Fallback value */
-    border-color: var(--secondary-color);
-    border-radius: 4px;
+    color: #61c;
 }
 .parent-name {
     font-size: 0.7em;
@@ -116,7 +55,7 @@ select {
 #header {
     width: 65em;
     height: 3em;
-    margin: 20px 0 6px 0;
+    margin: 6px 0;
 }
 h1 {
     float: left;
@@ -144,17 +83,14 @@ h2 {
 }
 /* Status text colors -- !important allows using them in links */
 .fail {
-    color: #ce3e01 !important; /* Fallback value */
-    color: var(--fail-link-color) !important;
+    color: #ce3e01 !important;
     font-weight: bold;
 }
 .pass {
-    color: #098a09 !important; /* Fallback value */
-    color: var(--pass-link-color) !important;
+    color: #098a09 !important;
 }
 .skip {
-    color: #927201 !important; /* Fallback value */
-    color: var(--warn-link-color) !important;
+    color: #927201 !important;
     font-weight: bold;
 }
 .label {
@@ -162,10 +98,8 @@ h2 {
     font-size: 0.75em;
     letter-spacing: 1px;
     white-space: nowrap;
-    color: black; /* Fallback value */
-    color: var(--text-color);
-    background-color: #ddd; /* Fallback value */
-    background-color: var(--primary-color);
+    color: black;
+    background-color: #ddd;
     border-radius: 3px;
 }
 .label.debug, .label.trace, .label.error, .label.keyword {
@@ -175,18 +109,15 @@ h2 {
     font-weight: bold;
 }
 .label.pass {
-    background-color: #97bd61; /* Fallback value */
-    background-color: var(--pass-color);
+    background-color: #97bd61;
     color: #000 !important;
 }
 .label.fail, .label.error {
-    background-color: #ce3e01; /* Fallback value */
-    background-color: var(--fail-color);
+    background-color: #ce3e01;
     color: #fff !important;
 }
 .label.skip, .label.warn {
-    background-color: #fed84f; /* Fallback value */
-    background-color: var(--warn-color);
+    background-color: #fed84f;
     color: #000 !important;
 }
 /* Top right header */
@@ -215,8 +146,7 @@ h2 {
     padding: 0.3em 0;
     font-size: 0.9em;
     border-bottom-left-radius: 4px;
-    background: #ddd; /* Fallback value */
-    background: var(--primary-color);
+    background: #ddd;
 }
 /* Statistics table */
 .statistics {
@@ -226,20 +156,15 @@ h2 {
     margin-bottom: 1em;
 }
 .statistics tr:hover {
-    background: #eee; /* Fallback value */
-    background: var(--highlight-color);
+    background: #f4f4f4;
     cursor: pointer;
 }
 .statistics th, .statistics td {
-    border-width: 1px;
-    border-style: solid;
-    border-color: #ccc; /* Fallback value */
-    border-color: var(--secondary-color);
+    border: 1px solid #ccc;
     padding: 0.1em 0.3em;
 }
 .statistics th {
-    background-color: #ddd; /* Fallback value */
-    background-color: var(--primary-color);
+    background-color: #ddd;
     padding: 0.2em 0.3em;
 }
 .statistics td {
@@ -275,33 +200,27 @@ th.stats-col-graph:hover {
 }
 /* Statistics graph */
 .graph, .empty-graph {
-    border-width: 1px;
-    border-style: solid;
-    border-color: #ccc; /* Fallback value */
-    border-color: var(--secondary-color);
+    border: 1px solid #ccc;
     width: auto;
     height: 7px;
     padding: 0;
+    background: #aaa;
 }
 .empty-graph {
-    background: #eee; /* Fallback value */
-    background: var(--highlight-color);
+    background: #eee;
 }
 .pass-bar, .fail-bar, .skip-bar {
     float: left;
     height: 100%;
 }
 .fail-bar {
-    background: #ce3e01; /* Fallback value */
-    background: var(--fail-color);
+    background: #ce3e01;
 }
 .pass-bar {
-    background: #97bd61; /* Fallback value */
-    background: var(--pass-color);
+    background: #97bd61;
 }
 .skip-bar {
-    background: #fed84f; /* Fallback value */
-    background: var(--warn-color);
+    background: #fed84f;
 }
 /* Tablesorter - adapted from provided Blue Skin */
 .tablesorter-header {
@@ -311,84 +230,30 @@ th.stats-col-graph:hover {
     cursor: pointer;
 }
 .tablesorter-header:hover {
-    background-color: #ccc; /* Fallback value */
-    background-color: var(--secondary-color);
+    background-color: #ccc;
 }
 .tablesorter-headerAsc {
-    background-image: url(data:image/gif;base64,R0lGODlhCwAJAKEAAAAAAH9/fwAAAAAAACH5BAEAAAIALAAAAAALAAkAAAIUlBWnFr3cnIr0WQOyBmvzp13CpxQAOw==); /* Fallback value */
-    background-image: var(--ascending-icon);
-    background-color: #ccc !important; /* Fallback value */
-    background-color: var(--secondary-color) !important;
+    background-image: url(data:image/gif;base64,R0lGODlhCwAJAKEAAAAAAH9/fwAAAAAAACH5BAEAAAIALAAAAAALAAkAAAIUlBWnFr3cnIr0WQOyBmvzp13CpxQAOw==);
+    background-color: #ccc !important;
 }
 .tablesorter-headerDesc {
-    background-image: url(data:image/gif;base64,R0lGODlhCwAJAKEAAAAAAH9/fwAAAAAAACH5BAEAAAIALAAAAAALAAkAAAIUlAWnBr3cnIr0WROyDmvzp13CpxQAOw==); /* Fallback value */
-    background-image: var(--descending-icon);
-    background-color: #ccc !important; /* Fallback value */
-    background-color: var(--secondary-color) !important;
+    background-image: url(data:image/gif;base64,R0lGODlhCwAJAKEAAAAAAH9/fwAAAAAAACH5BAEAAAIALAAAAAALAAkAAAIUlAWnBr3cnIr0WROyDmvzp13CpxQAOw==);
+    background-color: #ccc !important;
 }
 .sorter-false {
     background-image: none;
     cursor: default;
 }
 .sorter-false:hover {
-    background-color: #ddd; /* Fallback value */
-    background-color: var(--primary-color);
-}
-#theme-toggle {
-    position: fixed;
-    right: 0;
-    bottom: 0;
-    width: 28px;
-    height: 28px;
-    border: none;
-    padding: 4px;
-    z-index: 1000;
-    border-top-left-radius: 3px;
-    border-top-right-radius: 3px;
-    background: var(--highlight-color);
-}
-[data-theme="dark"] .dark-mode-icon,
-[data-theme="light"] .light-mode-icon {
-    display: none;
-}
-[data-theme="dark"] .light-mode-icon,
-[data-theme="light"] .dark-mode-icon {
-    display: block;
-}
-@keyframes highlight {
-    0% {
-        background: var(--primary-color)
-    }
-    100% {
-        background: var(--target-color);
-    }
-}
-:target {
-    background: var(--target-color);
-    transition: background 0.3s;
-    animation: highlight 4s;
+    background-color: #ddd;
 }
 </style>
-<style media="all">
+<style media="all" type="text/css">
 /* Icons are from Open Iconic <https://useiconic.com/open/>.
    Licensed under the MIT License. */
-:root {
-    --icon-filter: invert(0);
-    --icon-highlight: var(--secondary-color);
-    --elapsed-color: #666;
-}
-/* @media (prefers-color-scheme: dark) { */
-[data-theme="dark"] {
-    --icon-filter: invert(1);
-    --icon-highlight: #a39990;
-    --elapsed-color: #999;
-}
 /* Containers */
 .suite, .test, #errors {
-    border-color: #ccc; /* Fallback value */
-    border-color: var(--secondary-color);
-    border-width: 1px;
-    border-style: solid;
+    border: 1px solid #ccc;
     padding: 0.3em 0.2em;
     margin: 0.2em 0;
 }
@@ -417,10 +282,8 @@ th.stats-col-graph:hover {
 }
 .element-header:hover {
     cursor: pointer;
-    background-color: #eee; /* Fallback value */
-    background-color: var(--highlight-color);
-    border-color: #ccc; /* Fallback value */
-    border-color: var(--secondary-color);
+    background-color: #eee;
+    border-color: #ccc;
 }
 .element-header-toggle {
     position: absolute;
@@ -430,14 +293,10 @@ th.stats-col-graph:hover {
     background-position: center;
     background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAYAAAAGCAQAAABKxSfDAAAAAmJLR0QA/4ePzL8AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQfeCR0JChSkZz20AAAAGklEQVQI12NgQAKMDKzInP8IDhOqMk4G7AAANQwBE427PYUAAAAASUVORK5CYII=);
     background-image: url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4IiBoZWlnaHQ9IjgiIHZpZXdCb3g9IjAgMCA4IDgiPgogIDxwYXRoIGQ9Ik0wIDB2Mmg4di0yaC04eiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMCAzKSIgLz4KPC9zdmc+), none;
-    filter: var(--icon-filter);
     height: 10px;
     width: 10px;
     background-size: 6px 6px;
-    border-color: #ccc; /* Fallback value */
-    border-color: var(--icon-highlight);
-    border-width: 1px;
-    border-style: solid;
+    border: 1px solid #ccc;
     border-radius: 2px;
 }
 .closed > .element-header-toggle {
@@ -445,8 +304,7 @@ th.stats-col-graph:hover {
     background-image: url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4IiBoZWlnaHQ9IjgiIHZpZXdCb3g9IjAgMCA4IDgiPgogIDxwYXRoIGQ9Ik0zIDB2M2gtM3YyaDN2M2gydi0zaDN2LTJoLTN2LTNoLTJ6IiAvPgo8L3N2Zz4=), none;
 }
 .element-header:hover > .element-header-toggle {
-    background-color: #ccc; /* Fallback value */
-    background-color: var(--icon-highlight);
+    background-color: #ccc;
 }
 .element-header-right:hover ~ .element-header-toggle {
     background-color: transparent;
@@ -466,31 +324,23 @@ th.stats-col-graph:hover {
 }
 .name {
     font-weight: bold;
-    white-space: pre-wrap;
-}
-.arg, .assign {
-    white-space: pre-wrap;
 }
 .elapsed {
     float: right;
-    color: #666; /* Fallback value */
-    color: var(--elapsed-color);
+    color: #666;
     padding-left: 1em;
 }
 .link {
     background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAABHNCSVQICAgIfAhkiAAAAAlwSFlzAAALEwAACxMBAJqcGAAAAHlJREFUGJVtzrEJwmAQBtCn6ASuIKTIBhY2gmghBiJYB1udwk10B8FJbKMBcQFbtbkfJHrVwfu+4/idJR64Y9H7E3higj5O3S8Y44ApLnjhnXCNGhV2yNGggDJwiC02gavUbpDFvscRo4QdXOMKDHBufz3HLYKzNn4AbSkV3fncGQYAAAAASUVORK5CYII=);
     background-image: url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4IiBoZWlnaHQ9IjgiIHZpZXdCb3g9IjAgMCA4IDgiPgogIDxwYXRoIGQ9Ik01Ljg4LjAzYy0uMTguMDEtLjM2LjAzLS41My4wOS0uMjcuMS0uNTMuMjUtLjc1LjQ3YS41LjUgMCAxIDAgLjY5LjY5Yy4xMS0uMTEuMjQtLjE3LjM4LS4yMi4zNS0uMTIuNzgtLjA3IDEuMDYuMjIuMzkuMzkuMzkgMS4wNCAwIDEuNDRsLTEuNSAxLjVjLS40NC40NC0uOC40OC0xLjA2LjQ3LS4yNi0uMDEtLjQxLS4xMy0uNDEtLjEzYS41LjUgMCAxIDAtLjUuODhzLjM0LjIyLjg0LjI1Yy41LjAzIDEuMi0uMTYgMS44MS0uNzhsMS41LTEuNWMuNzgtLjc4Ljc4LTIuMDQgMC0yLjgxLS4yOC0uMjgtLjYxLS40NS0uOTctLjUzLS4xOC0uMDQtLjM4LS4wNC0uNTYtLjAzem0tMiAyLjMxYy0uNS0uMDItMS4xOS4xNS0xLjc4Ljc1bC0xLjUgMS41Yy0uNzguNzgtLjc4IDIuMDQgMCAyLjgxLjU2LjU2IDEuMzYuNzIgMi4wNi40Ny4yNy0uMS41My0uMjUuNzUtLjQ3YS41LjUgMCAxIDAtLjY5LS42OWMtLjExLjExLS4yNC4xNy0uMzguMjItLjM1LjEyLS43OC4wNy0xLjA2LS4yMi0uMzktLjM5LS4zOS0xLjA0IDAtMS40NGwxLjUtMS41Yy40LS40Ljc1LS40NSAxLjAzLS40NC4yOC4wMS40Ny4wOS40Ny4wOWEuNS41IDAgMSAwIC40NC0uODhzLS4zNC0uMi0uODQtLjIyeiIKICAvPgo8L3N2Zz4=), none;
-    filter: var(--icon-filter);
 }
 .expand {
     background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAABHNCSVQICAgIfAhkiAAAAAlwSFlzAAALEwAACxMBAJqcGAAAADtJREFUGJVjYCACKDAwMByA0ljFDjAwMPxnYGB4ABVQgLL/Q+VQBB6gseGmIivCkERXhFUSWRFOSawAAEl7E3uv1iMcAAAAAElFTkSuQmCC);
     background-image: url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4IiBoZWlnaHQ9IjgiIHZpZXdCb3g9IjAgMCA4IDgiPgogIDxwYXRoIGQ9Ik0xLjUgMGwtMS41IDEuNSA0IDQgNC00LTEuNS0xLjUtMi41IDIuNS0yLjUtMi41eiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMCAxKSIgLz4KPC9zdmc+), none;
-    filter: var(--icon-filter);
 }
 .collapse {
     background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAABHNCSVQICAgIfAhkiAAAAAlwSFlzAAALEwAACxMBAJqcGAAAAC5JREFUGJVjYCARNEAxTsn/UIyhCFkSQxG6ThQ+C5IpjWhG1yNb4YDFTdjEMAEACi8Q++9Y9TAAAAAASUVORK5CYII=);
     background-image: url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4IiBoZWlnaHQ9IjgiIHZpZXdCb3g9IjAgMCA4IDgiPgogIDxwYXRoIGQ9Ik00IDBsLTQgNCAxLjUgMS41IDIuNS0yLjUgMi41IDIuNSAxLjUtMS41LTQtNHoiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAgMSkiIC8+Cjwvc3ZnPg==), none;
-    filter: var(--icon-filter);
 }
 .expand, .collapse, .link {
     float: left;
@@ -502,10 +352,7 @@ th.stats-col-graph:hover {
     background-size: 8px 8px;
     background-repeat: no-repeat;
     background-position: center;
-    border-color: #ccc; /* Fallback value */
-    border-color: var(--icon-highlight);
-    border-width: 1px;
-    border-style: solid;
+    border: 1px solid #ccc;
     border-radius: 2px;
 }
 .link {
@@ -515,8 +362,7 @@ th.stats-col-graph:hover {
     visibility: visible;
 }
 .expand:hover, .collapse:hover, .link:hover {
-    background-color: #ccc; /* Fallback value */
-    background-color: var(--icon-highlight);
+    background-color: #ccc;
 }
 /* Messages and errors */
 .messages .time, .messages .message {
@@ -557,16 +403,11 @@ th.stats-col-graph:hover {
 .message-row:hover .select-message div {
     background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAwAAAAMCAQAAAD8fJRsAAAAAmJLR0QA/4ePzL8AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQfeCR0MOzhWKZQOAAAASUlEQVQY032PsRHAIAwDX9BkicD+W8UMEqegAQJWKZ/+3sLZJhFGQEZzNaIa4ibh66En867VNaIeoP5WppNuIGoAlOm3g5VC1AdYeQv1BZPRSgAAAABJRU5ErkJggg==);
     background-image: url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4IiBoZWlnaHQ9IjgiIHZpZXdCb3g9IjAgMCA4IDgiPgogIDxwYXRoIGQ9Ik0wIDB2MWg4di0xaC04em0wIDJ2MWg2di0xaC02em0wIDJ2MWg4di0xaC04em0wIDJ2MWg2di0xaC02eiIgLz4KPC9zdmc+), none;
-    filter: var(--icon-filter);
-    border-color: #ccc; /* Fallback value */
-    border-color: var(--icon-highlight);
-    border-width: 1px;
-    border-style: solid;
+    border: 1px solid #ccc;
     border-radius: 2px;
 }
 .select-message:hover div {
-    background-color: #ccc; /* Fallback value */
-    background-color: var(--icon-highlight);
+    background-color: #ccc;
     cursor: pointer;
 }
 /* Message tables - these MUST NOT be combined together because otherwise
@@ -598,7 +439,7 @@ th.stats-col-graph:hover {
     cursor: default;
 }
 </style>
-<style media="print">
+<style media="print" type="text/css">
 body {
     background: white !important;
     padding: 0;
@@ -638,7 +479,7 @@ a:link, a:visited {
     background: #ddd !important;
 }
 </style>
-<style media="all">
+<style media="all" type="text/css">
 #javascript-disabled {
     width: 600px;
     margin: 100px auto 0 auto;
@@ -661,7 +502,7 @@ a:link, a:visited {
     font-style: italic;
 }
 </style>
-<style media="all">
+<style media="all" type="text/css">
 .doc > * {
     margin: 0.7em 1em 0.1em 1em;
     padding: 0;
@@ -673,12 +514,14 @@ a:link, a:visited {
     margin-top: 0.1em;
 }
 .doc table {
+    border: 1px solid #ccc;
     background: transparent;
     border-collapse: collapse;
     empty-cells: show;
     font-size: 0.9em;
 }
 .doc table th, .doc table td {
+    border: 1px solid #ccc;
     background: transparent;
     padding: 0.1em 0.3em;
     height: 1.2em;
@@ -688,32 +531,24 @@ a:link, a:visited {
     letter-spacing: 0.1em;
 }
 .doc pre {
-    border-radius: 2px;
     font-size: 1.1em;
     letter-spacing: 0.05em;
-    background: #eee; /* Fallback value */
-    background: var(--highlight-color);
+    background: #f4f4f4;
 }
 .doc code {
-    border-radius: 2px;
     padding: 0 0.2em;
     letter-spacing: 0.05em;
-    background: #eee; /* Fallback value */
-    background: var(--highlight-color);
+    background: #eee;
 }
 .doc li {
     list-style-position: inside;
     list-style-type: square;
 }
-.doc img, .doc table, .doc table th, .doc table td {
-    border-width: 1px;
-    border-style: solid;
-    border-color: #ccc; /* Fallback value */
-    border-color: var(--secondary-color);
+.doc img {
+    border: 1px solid #ccc;
 }
 .doc hr {
-    background: #ccc; /* Fallback value */
-    background: var(--secondary-color);
+    background: #ccc;
     height: 1px;
     border: 0;
 }
@@ -724,13 +559,7 @@ function toggleSuite(suiteId) {
     toggleElement(suiteId, ['keyword', 'suite', 'test']);
 }
 function toggleTest(testId) {
-    var test = window.testdata.findLoaded(testId);
-    var autoExpand = test.status == "FAIL" || test.status == "SKIP";
-    var closed = $('#' + testId).children('.element-header').hasClass('closed');
-    if (autoExpand && closed)
-        expandFailed(test);
-    else
-        toggleElement(testId, ['keyword']);
+    toggleElement(testId, ['keyword']);
 }
 function toggleKeyword(kwId) {
     toggleElement(kwId, ['keyword']);
@@ -794,7 +623,7 @@ function loadAndExpandElementIds(ids) {
     }
 }
 function expandFailed(element) {
-    if (element.status == "FAIL" || (element.type == "test" && element.status == "SKIP")) {
+    if (element.status == "FAIL") {
         window.elementsToExpand = [element];
         window.expandDecider = function (e) {
             return e.status == "FAIL";
@@ -1018,6 +847,7 @@ window.model = (function () {
         suite.populateSuites = createIterablePopulator('Suite');
         suite.childrenNames = ['keyword', 'suite', 'test'];
         suite.callWhenChildrenReady = function (callable) { callable(); };
+        suite.message = data.message;
         suite.children = function () {
             return suite.keywords().concat(suite.tests()).concat(suite.suites());
         };
@@ -1108,7 +938,6 @@ window.model = (function () {
             name: data.name,
             doc: data.doc,
             status: data.status,
-            message: data.message,
             times: data.times,
             id: data.parent ? data.parent.id + '-' + data.id : data.id
         };
@@ -1129,6 +958,7 @@ window.model = (function () {
                 return test.keywords();
         };
         test.tags = data.tags;
+        test.message = data.message;
         test.matchesTagPattern = function (pattern) {
             return containsTagPattern(test.tags, pattern);
         };
@@ -1139,12 +969,13 @@ window.model = (function () {
     }
     function Keyword(data) {
         var kw = createModelObject(data);
+        var flatTypes = ['RETURN', 'BREAK', 'CONTINUE'];
         kw.libname = data.libname;
         kw.fullName = (kw.libname ? kw.libname + '.' : '') + kw.name;
         kw.type = data.type;
         kw.template = 'keywordTemplate';
         kw.arguments = data.args;
-        kw.assign = data.assign + (data.assign ? ' =  ' : '');
+        kw.assign = data.assign + (data.assign ? ' =' : '');
         kw.tags = data.tags;
         kw.timeout = data.timeout;
         kw.populateKeywords = createIterablePopulator('Keyword');
@@ -1255,48 +1086,58 @@ window.stats = (function () {
             });
     }
     function calculatePercents(total, passed, failed, skipped) {
-        if (total == 0)
+        if (total == 0) {
             return [0.0, 0.0, 0.0];
+        }
         var pass = 100.0 * passed / total;
         var skip = 100.0 * skipped / total;
         var fail = 100.0 * failed / total;
         if (pass > 0 && pass < 0.1)
-            pass = 0.1;
+            pass = 0.1
         if (fail > 0 && fail < 0.1)
-            fail = 0.1;
+            fail = 0.1
         if (skip > 0 && skip < 0.1)
-            skip = 0.1;
+            skip = 0.1
         if (pass > 99.95 && pass < 100)
-            pass = 99.9;
+            pass = 99.9
         if (fail > 99.95 && fail < 100)
-            fail = 99.9;
+            fail = 99.9
         if (skip > 99.95 && skip < 100)
-            skip = 99.9;
-        return [round1(pass), round1(skip), round1(fail)];
+            skip = 99.9
+        return [Math.round(pass*10)/10, Math.round(skip*10)/10, Math.round(fail*10)/10];
     }
     function calculateWidths(num1, num2, num3) {
         if (num1 + num2 + num3 === 0)
             return [0.0, 0.0, 0.0];
         // Make small percentages better visible
         if (num1 > 0 && num1 < 1)
-            num1 = 1.0;
+            num1 = 1
         if (num2 > 0 && num2 < 1)
-            num2 = 1.0;
+            num2 = 1
         if (num3 > 0 && num3 < 1)
-            num3 = 1.0;
+            num3 = 1
         // Handle situation where some are rounded up
         while (num1 + num2 + num3 > 100) {
-            if (num1 >= num2 && num1 >= num3)
-                num1 = round1(num1 - 0.1);
-            else if (num2 >= num1 && num2 >= num3)
-                num2 = round1(num2 - 0.1);
-            else
-                num3 = round1(num3 - 0.1);
+            if (num1 > num2 && num1 > num3)
+                num1 -= 0.1;
+            else if (num2 > num1 && num2 > num3)
+                num2 -= 0.1;
+            else if (num3 > num1 && num3 > num2)
+                num3 -= 0.1;
+            else if (num1 > num3 && num1 == num2) {
+                num1 -= 0.1;
+                num2 -= 0.1;
+            }
+            else if (num1 > num2 && num1 == num3) {
+                num1 -= 0.1;
+                num3 -= 0.1;
+            }
+            else if (num2 > num1 && num2 == num3) {
+                num2 -= 0.1;
+                num3 -= 0.1;
+            }
         }
-        return [num1, num2, num3];
-    }
-    function round1(num) {
-        return Math.round(num*10) / 10;
+        return [Math.ceil(num1*10)/10, Math.ceil(num2*10)/10, Math.ceil(num3*10)/10];
     }
     return {
         Statistics: Statistics
@@ -1513,9 +1354,8 @@ window.testdata = function () {
     var _statistics = null;
     var LEVELS = ['TRACE', 'DEBUG', 'INFO', 'WARN', 'ERROR', 'FAIL', 'SKIP'];
     var STATUSES = ['FAIL', 'PASS', 'SKIP', 'NOT RUN'];
-    var KEYWORD_TYPES = ['KEYWORD', 'SETUP', 'TEARDOWN', 'FOR', 'ITERATION', 'IF',
-                         'ELSE IF', 'ELSE', 'RETURN', 'VAR', 'TRY', 'EXCEPT', 'FINALLY',
-                         'WHILE', 'GROUP', 'CONTINUE', 'BREAK', 'ERROR'];
+    var KEYWORD_TYPES = ['KEYWORD', 'SETUP', 'TEARDOWN', 'FOR', 'ITERATION', 'IF', 'ELSE IF', 'ELSE', 'RETURN',
+                         'TRY', 'EXCEPT', 'FINALLY', 'WHILE', 'CONTINUE', 'BREAK'];
     function addElement(elem) {
         if (!elem.id)
             elem.id = uniqueId();
@@ -1558,7 +1398,6 @@ window.testdata = function () {
         return createKeyword(parent, element, strings, index - messages.length);
     }
     function createKeyword(parent, element, strings, index) {
-        var status = element[8];
         var kw = model.Keyword({
             parent: parent,
             type: KEYWORD_TYPES[element[0]],
@@ -1574,12 +1413,7 @@ window.testdata = function () {
                 this.doc = function () { return doc; };
                 return doc;
             },
-            status: parseStatus(status),
-            message: function () {
-                var msg = status.length == 4 ? strings.get(status[3]) : '';
-                this.message = function () { return msg; };
-                return msg;
-            },
+            status: parseStatus(element[8], strings),
             times: model.Times(times(element[8])),
             isChildrenLoaded: typeof(element[9]) !== 'number'
         });
@@ -1790,20 +1624,6 @@ window.testdata = function () {
 }();
 </script>
 <script type="text/javascript">
-const lightModeIcon = `
-<svg class="light-mode-icon" xmlns="http://www.w3.org/2000/svg" enable-background="new 0 0 24 24"
-    viewBox="0 0 24 24" fill="var(--text-color)">
-    <rect fill="none" height="24" width="24" />
-    <path
-        d="M12,7c-2.76,0-5,2.24-5,5s2.24,5,5,5s5-2.24,5-5S14.76,7,12,7L12,7z M2,13l2,0c0.55,0,1-0.45,1-1s-0.45-1-1-1l-2,0 c-0.55,0-1,0.45-1,1S1.45,13,2,13z M20,13l2,0c0.55,0,1-0.45,1-1s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S19.45,13,20,13z M11,2v2 c0,0.55,0.45,1,1,1s1-0.45,1-1V2c0-0.55-0.45-1-1-1S11,1.45,11,2z M11,20v2c0,0.55,0.45,1,1,1s1-0.45,1-1v-2c0-0.55-0.45-1-1-1 C11.45,19,11,19.45,11,20z M5.99,4.58c-0.39-0.39-1.03-0.39-1.41,0c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06 c0.39,0.39,1.03,0.39,1.41,0s0.39-1.03,0-1.41L5.99,4.58z M18.36,16.95c-0.39-0.39-1.03-0.39-1.41,0c-0.39,0.39-0.39,1.03,0,1.41 l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0c0.39-0.39,0.39-1.03,0-1.41L18.36,16.95z M19.42,5.99c0.39-0.39,0.39-1.03,0-1.41 c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06c-0.39,0.39-0.39,1.03,0,1.41s1.03,0.39,1.41,0L19.42,5.99z M7.05,18.36 c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06c-0.39,0.39-0.39,1.03,0,1.41s1.03,0.39,1.41,0L7.05,18.36z" />
-</svg>`
-const darkModeIcon = `
-<svg class="dark-mode-icon" xmlns="http://www.w3.org/2000/svg" enable-background="new 0 0 24 24"
-    viewBox="0 0 24 24" fill="var(--text-color)">
-    <rect fill="none" height="24" width="24" />
-    <path
-        d="M11.01,3.05C6.51,3.54,3,7.36,3,12c0,4.97,4.03,9,9,9c4.63,0,8.45-3.5,8.95-8c0.09-0.79-0.78-1.42-1.54-0.95 c-0.84,0.54-1.84,0.85-2.91,0.85c-2.98,0-5.4-2.42-5.4-5.4c0-1.06,0.31-2.06,0.84-2.89C12.39,3.94,11.9,2.98,11.01,3.05z" />
-</svg>`
 function removeJavaScriptDisabledWarning() {
     // Not using jQuery here for maximum speed
     document.getElementById('javascript-disabled').style.display = 'none';
@@ -1839,10 +1659,6 @@ function setTitle(suiteName, type) {
 function addHeader() {
     var generated = util.timestamp(window.output.generated);
     $.tmpl('<h1>${title}</h1>' +
-           '<button id=theme-toggle>' +
-             lightModeIcon +
-             darkModeIcon +
-           '</button>' +
            '<div id="generated">' +
              '<span>Generated<br>${generated}</span><br>' +
              '<span id="generated-ago">${ago} ago</span>' +
@@ -1854,7 +1670,6 @@ function addHeader() {
         ago: util.createGeneratedAgoString(generated),
         title: document.title
     }).appendTo($('#header'));
-    document.getElementById('theme-toggle')?.addEventListener('click', theme.onClick);
 }
 function addReportOrLogLink(myType) {
     var url;
@@ -1983,116 +1798,30 @@ function stopPropagation(event) {
     if (event.stopPropagation)
         event.stopPropagation();
 }
-const theme = function () {
-    const storageKey = 'theme-preference';
-    const urlParams = new URLSearchParams(window.location.search);
-    var storage;
-    var theme;
-    function init(givenStorage) {
-        storage = givenStorage;
-        theme = { value: getPreference() };
-        document.body.setAttribute('data-theme', theme.value);
-        reflectPreference();
-        window.matchMedia('(prefers-color-scheme: dark)')
-            .addEventListener('change', ({matches:isDark}) => {
-                theme.value = isDark ? 'dark' : 'light';
-                setPreference();
-            });
-        window.addEventListener('storage', ({key, newValue}) => {
-            if (key === storage.fullKey(storageKey)) {
-                theme.value = newValue === 'dark' ? 'dark' : 'light';
-                setPreference();
-            }
-        });
-    }
-    function getPreference() {
-        if (urlParams.has('theme')) {
-            var urlTheme = urlParams.get('theme') === 'dark' ? 'dark' : 'light';
-            storage.set(storageKey, urlTheme);
-            urlParams.delete('theme');
-            return urlTheme;
-        }
-        if (storage.get(storageKey))
-            return storage.get(storageKey) === 'dark' ? 'dark' : 'light';
-        return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-    }
-    function setPreference() {
-        storage.set(storageKey, theme.value);
-        reflectPreference();
-    }
-    function reflectPreference() {
-        document.body.setAttribute('data-theme', theme.value);
-        document.querySelector('#theme-toggle')?.setAttribute('aria-label', theme.value);
-        const event = new Event('theme-change', {value: theme.value});
-        document.dispatchEvent(event);
-    }
-    function onClick() {
-        theme.value = theme.value === 'light' ? 'dark' : 'light';
-        document.body.setAttribute('theme-toggled', "");
-        setPreference();
-    }
-    return {init: init, getPreference: getPreference, setPreference: setPreference,
-        reflectPreference: reflectPreference, onClick: onClick};
-}();
-</script>
-<script type="text/javascript">
-storage = function () {
-    var prefix = 'robot-framework-';
-    var storage;
-    function init(user) {
-        if (user)
-            prefix += user + '-';
-        storage = getStorage();
-    }
-    function getStorage() {
-        // Use localStorage if it's accessible, normal object otherwise.
-        // Inspired by https://stackoverflow.com/questions/11214404
-        try {
-            localStorage.setItem(prefix, prefix);
-            localStorage.removeItem(prefix);
-            return localStorage;
-        } catch (exception) {
-            return {};
-        }
-    }
-    function get(key, defaultValue) {
-        var value = storage[fullKey(key)];
-        if (typeof value === 'undefined')
-            return defaultValue;
-        return value;
-    }
-    function set(key, value) {
-        storage[fullKey(key)] = value;
-    }
-    function fullKey(key) {
-        return prefix + key;
-    }
-    return {init: init, get: get, set: set, fullKey: fullKey};
-}();
 </script>
 <script type="text/javascript">
 window.output = {};
 </script>
 <script type="text/javascript">
-window.output["suite"] = [1,2,3,0,[],[1,0,1222],[],[[4,0,5,[],[1,134,1087],[[0,6,7,0,8,0,9,0,[1,137,1],[[138,2,10]]],[3,11,0,0,0,0,0,0,[1,138,1081],[[4,12,0,0,0,0,0,0,[1,139,37],[[0,13,7,0,14,15,0,0,[1,139,1],[[140,2,16]]],[0,17,7,0,18,19,20,0,[1,140,35],[[0,21,22,0,0,23,0,0,[1,140,34],[[174,2,24]]],[175,2,25]]],[5,26,0,0,0,0,0,0,[3,175,1],[[0,27,7,0,28,29,30,0,[3,175,0],[]],[0,13,7,0,14,31,0,0,[3,176,0],[]],[0,32,33,0,34,35,0,0,[3,176,0],[]]]],[7,0,0,0,0,0,0,0,[1,176,1],[[0,13,7,0,14,36,0,0,[1,176,1],[[176,2,37]]]]]]],[4,38,0,0,0,0,0,0,[1,177,24],[[0,13,7,0,14,15,0,0,[1,177,1],[[178,2,39]]],[0,17,7,0,18,19,20,0,[1,179,21],[[0,21,22,0,0,23,0,0,[1,179,21],[[200,2,24]]],[200,2,25]]],[5,26,0,0,0,0,0,0,[3,200,0],[[0,27,7,0,28,29,30,0,[3,200,0],[]],[0,13,7,0,14,31,0,0,[3,200,0],[]],[0,32,33,0,34,35,0,0,[3,201,0],[]]]],[7,0,0,0,0,0,0,0,[1,201,0],[[0,13,7,0,14,36,0,0,[1,201,0],[[201,2,40]]]]]]],[4,41,0,0,0,0,0,0,[1,201,21],[[0,13,7,0,14,15,0,0,[1,201,0],[[201,2,42]]],[0,17,7,0,18,19,20,0,[1,201,20],[[0,21,22,0,0,23,0,0,[1,201,20],[[221,2,24]]],[221,2,25]]],[5,26,0,0,0,0,0,0,[3,221,0],[[0,27,7,0,28,29,30,0,[3,221,0],[]],[0,13,7,0,14,31,0,0,[3,222,0],[]],[0,32,33,0,34,35,0,0,[3,222,0],[]]]],[7,0,0,0,0,0,0,0,[1,222,0],[[0,13,7,0,14,36,0,0,[1,222,0],[[222,2,43]]]]]]],[4,44,0,0,0,0,0,0,[1,222,22],[[0,13,7,0,14,15,0,0,[1,222,0],[[223,2,45]]],[0,17,7,0,18,19,20,0,[1,223,21],[[0,21,22,0,0,23,0,0,[1,223,20],[[243,2,24]]],[243,2,25]]],[5,26,0,0,0,0,0,0,[3,243,0],[[0,27,7,0,28,29,30,0,[3,244,0],[]],[0,13,7,0,14,31,0,0,[3,244,0],[]],[0,32,33,0,34,35,0,0,[3,244,0],[]]]],[7,0,0,0,0,0,0,0,[1,244,0],[[0,13,7,0,14,36,0,0,[1,244,0],[[244,2,46]]]]]]],[4,47,0,0,0,0,0,0,[1,244,20],[[0,13,7,0,14,15,0,0,[1,244,0],[[244,2,48]]],[0,17,7,0,18,19,20,0,[1,245,19],[[0,21,22,0,0,23,0,0,[1,245,19],[[263,2,24]]],[263,2,25]]],[5,26,0,0,0,0,0,0,[3,263,0],[[0,27,7,0,28,29,30,0,[3,264,0],[]],[0,13,7,0,14,31,0,0,[3,264,0],[]],[0,32,33,0,34,35,0,0,[3,264,0],[]]]],[7,0,0,0,0,0,0,0,[1,264,0],[[0,13,7,0,14,36,0,0,[1,264,0],[[264,2,49]]]]]]],[4,50,0,0,0,0,0,0,[1,264,20],[[0,13,7,0,14,15,0,0,[1,264,0],[[264,2,51]]],[0,17,7,0,18,19,20,0,[1,265,19],[[0,21,22,0,0,23,0,0,[1,265,19],[[283,2,24]]],[284,2,25]]],[5,26,0,0,0,0,0,0,[3,284,0],[[0,27,7,0,28,29,30,0,[3,284,0],[]],[0,13,7,0,14,31,0,0,[3,284,0],[]],[0,32,33,0,34,35,0,0,[3,284,0],[]]]],[7,0,0,0,0,0,0,0,[1,284,0],[[0,13,7,0,14,36,0,0,[1,284,0],[[284,2,52]]]]]]],[4,53,0,0,0,0,0,0,[1,285,21],[[0,13,7,0,14,15,0,0,[1,285,0],[[285,2,54]]],[0,17,7,0,18,19,20,0,[1,285,20],[[0,21,22,0,0,23,0,0,[1,285,20],[[305,2,55]]],[305,2,25]]],[5,26,0,0,0,0,0,0,[3,305,0],[[0,27,7,0,28,29,30,0,[3,306,0],[]],[0,13,7,0,14,31,0,0,[3,306,0],[]],[0,32,33,0,34,35,0,0,[3,306,0],[]]]],[7,0,0,0,0,0,0,0,[1,306,0],[[0,13,7,0,14,36,0,0,[1,306,0],[[306,2,56]]]]]]],[4,57,0,0,0,0,0,0,[1,306,21],[[0,13,7,0,14,15,0,0,[1,306,0],[[306,2,58]]],[0,17,7,0,18,19,20,0,[1,306,20],[[0,21,22,0,0,23,0,0,[1,307,20],[[326,2,55]]],[326,2,25]]],[5,26,0,0,0,0,0,0,[3,326,0],[[0,27,7,0,28,29,30,0,[3,327,0],[]],[0,13,7,0,14,31,0,0,[3,327,0],[]],[0,32,33,0,34,35,0,0,[3,327,0],[]]]],[7,0,0,0,0,0,0,0,[1,327,0],[[0,13,7,0,14,36,0,0,[1,327,0],[[327,2,59]]]]]]],[4,60,0,0,0,0,0,0,[1,327,21],[[0,13,7,0,14,15,0,0,[1,327,0],[[327,2,61]]],[0,17,7,0,18,19,20,0,[1,328,20],[[0,21,22,0,0,23,0,0,[1,328,20],[[347,2,55]]],[348,2,25]]],[5,26,0,0,0,0,0,0,[3,348,0],[[0,27,7,0,28,29,30,0,[3,348,0],[]],[0,13,7,0,14,31,0,0,[3,348,0],[]],[0,32,33,0,34,35,0,0,[3,348,0],[]]]],[7,0,0,0,0,0,0,0,[1,348,0],[[0,13,7,0,14,36,0,0,[1,348,0],[[348,2,62]]]]]]],[4,63,0,0,0,0,0,0,[1,349,21],[[0,13,7,0,14,15,0,0,[1,349,0],[[349,2,64]]],[0,17,7,0,18,19,20,0,[1,349,20],[[0,21,22,0,0,23,0,0,[1,349,20],[[369,2,55]]],[369,2,25]]],[5,26,0,0,0,0,0,0,[3,369,0],[[0,27,7,0,28,29,30,0,[3,369,0],[]],[0,13,7,0,14,31,0,0,[3,369,0],[]],[0,32,33,0,34,35,0,0,[3,369,0],[]]]],[7,0,0,0,0,0,0,0,[1,369,0],[[0,13,7,0,14,36,0,0,[1,369,0],[[369,2,65]]]]]]],[4,66,0,0,0,0,0,0,[1,370,19],[[0,13,7,0,14,15,0,0,[1,370,0],[[370,2,67]]],[0,17,7,0,18,19,20,0,[1,370,17],[[0,21,22,0,0,23,0,0,[1,370,17],[[387,2,68]]],[387,2,25]]],[5,26,0,0,0,0,0,0,[3,387,0],[[0,27,7,0,28,29,30,0,[3,387,0],[]],[0,13,7,0,14,31,0,0,[3,387,0],[]],[0,32,33,0,34,35,0,0,[3,388,0],[]]]],[7,0,0,0,0,0,0,0,[1,388,1],[[0,13,7,0,14,36,0,0,[1,388,0],[[388,2,69]]]]]]],[4,70,0,0,0,0,0,0,[1,388,18],[[0,13,7,0,14,15,0,0,[1,388,0],[[389,2,71]]],[0,17,7,0,18,19,20,0,[1,389,17],[[0,21,22,0,0,23,0,0,[1,389,17],[[406,2,68]]],[406,2,25]]],[5,26,0,0,0,0,0,0,[3,406,0],[[0,27,7,0,28,29,30,0,[3,406,0],[]],[0,13,7,0,14,31,0,0,[3,406,0],[]],[0,32,33,0,34,35,0,0,[3,406,0],[]]]],[7,0,0,0,0,0,0,0,[1,406,0],[[0,13,7,0,14,36,0,0,[1,406,0],[[406,2,72]]]]]]],[4,73,0,0,0,0,0,0,[1,407,67],[[0,13,7,0,14,15,0,0,[1,407,0],[[407,2,74]]],[0,17,7,0,18,19,20,0,[1,407,66],[[0,21,22,0,0,23,0,0,[1,407,65],[[472,2,75]]],[473,2,25]]],[5,26,0,0,0,0,0,0,[3,473,0],[[0,27,7,0,28,29,30,0,[3,473,0],[]],[0,13,7,0,14,31,0,0,[3,473,0],[]],[0,32,33,0,34,35,0,0,[3,473,0],[]]]],[7,0,0,0,0,0,0,0,[1,473,0],[[0,13,7,0,14,36,0,0,[1,473,0],[[473,2,76]]]]]]],[4,77,0,0,0,0,0,0,[1,474,20],[[0,13,7,0,14,15,0,0,[1,474,0],[[474,2,78]]],[0,17,7,0,18,19,20,0,[1,474,19],[[0,21,22,0,0,23,0,0,[1,474,19],[[493,2,79]]],[493,2,25]]],[5,26,0,0,0,0,0,0,[3,493,0],[[0,27,7,0,28,29,30,0,[3,494,0],[]],[0,13,7,0,14,31,0,0,[3,494,0],[]],[0,32,33,0,34,35,0,0,[3,494,0],[]]]],[7,0,0,0,0,0,0,0,[1,494,0],[[0,13,7,0,14,36,0,0,[1,494,0],[[494,2,80]]]]]]],[4,81,0,0,0,0,0,0,[1,494,21],[[0,13,7,0,14,15,0,0,[1,494,0],[[494,2,82]]],[0,17,7,0,18,19,20,0,[1,494,20],[[0,21,22,0,0,23,0,0,[1,495,19],[[514,2,79]]],[514,2,25]]],[5,26,0,0,0,0,0,0,[3,514,0],[[0,27,7,0,28,29,30,0,[3,514,0],[]],[0,13,7,0,14,31,0,0,[3,514,0],[]],[0,32,33,0,34,35,0,0,[3,514,0],[]]]],[7,0,0,0,0,0,0,0,[1,514,0],[[0,13,7,0,14,36,0,0,[1,515,0],[[515,2,83]]]]]]],[4,84,0,0,0,0,0,0,[1,515,41],[[0,13,7,0,14,15,0,0,[1,515,0],[[515,2,85]]],[0,17,7,0,18,19,20,0,[1,515,40],[[0,21,22,0,0,23,0,0,[1,515,40],[[555,2,86]]],[555,2,25]]],[5,26,0,0,0,0,0,0,[3,556,0],[[0,27,7,0,28,29,30,0,[3,556,0],[]],[0,13,7,0,14,31,0,0,[3,556,0],[]],[0,32,33,0,34,35,0,0,[3,556,0],[]]]],[7,0,0,0,0,0,0,0,[1,556,0],[[0,13,7,0,14,36,0,0,[1,556,0],[[556,2,87]]]]]]],[4,88,0,0,0,0,0,0,[1,556,70],[[0,13,7,0,14,15,0,0,[1,557,0],[[557,2,89]]],[0,17,7,0,18,19,20,0,[1,557,69],[[0,21,22,0,0,23,0,0,[1,557,69],[[625,2,90]]],[626,2,25]]],[5,26,0,0,0,0,0,0,[3,626,0],[[0,27,7,0,28,29,30,0,[3,626,0],[]],[0,13,7,0,14,31,0,0,[3,626,0],[]],[0,32,33,0,34,35,0,0,[3,626,0],[]]]],[7,0,0,0,0,0,0,0,[1,626,0],[[0,13,7,0,14,36,0,0,[1,626,0],[[626,2,91]]]]]]],[4,92,0,0,0,0,0,0,[1,627,61],[[0,13,7,0,14,15,0,0,[1,627,0],[[627,2,93]]],[0,17,7,0,18,19,20,0,[1,627,60],[[0,21,22,0,0,23,0,0,[1,627,59],[[686,2,94]]],[687,2,25]]],[5,26,0,0,0,0,0,0,[3,687,0],[[0,27,7,0,28,29,30,0,[3,687,0],[]],[0,13,7,0,14,31,0,0,[3,687,0],[]],[0,32,33,0,34,35,0,0,[3,687,0],[]]]],[7,0,0,0,0,0,0,0,[1,687,0],[[0,13,7,0,14,36,0,0,[1,687,0],[[687,2,95]]]]]]],[4,96,0,0,0,0,0,0,[1,688,31],[[0,13,7,0,14,15,0,0,[1,688,0],[[688,2,97]]],[0,17,7,0,18,19,20,0,[1,688,30],[[0,21,22,0,0,23,0,0,[1,688,29],[[717,2,98]]],[717,2,25]]],[5,26,0,0,0,0,0,0,[3,717,0],[[0,27,7,0,28,29,30,0,[3,718,0],[]],[0,13,7,0,14,31,0,0,[3,718,0],[]],[0,32,33,0,34,35,0,0,[3,718,0],[]]]],[7,0,0,0,0,0,0,0,[1,718,0],[[0,13,7,0,14,36,0,0,[1,718,0],[[718,2,99]]]]]]],[4,100,0,0,0,0,0,0,[1,718,33],[[0,13,7,0,14,15,0,0,[1,718,0],[[718,2,101]]],[0,17,7,0,18,19,20,0,[1,719,32],[[0,21,22,0,0,23,0,0,[1,719,32],[[750,2,98]]],[750,2,25]]],[5,26,0,0,0,0,0,0,[3,750,0],[[0,27,7,0,28,29,30,0,[3,751,0],[]],[0,13,7,0,14,31,0,0,[3,751,0],[]],[0,32,33,0,34,35,0,0,[3,751,0],[]]]],[7,0,0,0,0,0,0,0,[1,751,0],[[0,13,7,0,14,36,0,0,[1,751,0],[[751,2,102]]]]]]],[4,103,0,0,0,0,0,0,[1,751,33],[[0,13,7,0,14,15,0,0,[1,751,0],[[751,2,104]]],[0,17,7,0,18,19,20,0,[1,752,32],[[0,21,22,0,0,23,0,0,[1,752,32],[[783,2,105]]],[784,2,25]]],[5,26,0,0,0,0,0,0,[3,784,0],[[0,27,7,0,28,29,30,0,[3,784,0],[]],[0,13,7,0,14,31,0,0,[3,784,0],[]],[0,32,33,0,34,35,0,0,[3,784,0],[]]]],[7,0,0,0,0,0,0,0,[1,784,0],[[0,13,7,0,14,36,0,0,[1,784,0],[[784,2,106]]]]]]],[4,107,0,0,0,0,0,0,[1,785,20],[[0,13,7,0,14,15,0,0,[1,785,0],[[785,2,108]]],[0,17,7,0,18,19,20,0,[1,785,19],[[0,21,22,0,0,23,0,0,[1,785,19],[[804,2,109]]],[804,2,25]]],[5,26,0,0,0,0,0,0,[3,804,1],[[0,27,7,0,28,29,30,0,[3,804,0],[]],[0,13,7,0,14,31,0,0,[3,804,0],[]],[0,32,33,0,34,35,0,0,[3,805,0],[]]]],[7,0,0,0,0,0,0,0,[1,805,0],[[0,13,7,0,14,36,0,0,[1,805,0],[[805,2,110]]]]]]],[4,111,0,0,0,0,0,0,[1,805,31],[[0,13,7,0,14,15,0,0,[1,805,0],[[805,2,112]]],[0,17,7,0,18,19,20,0,[1,806,29],[[0,21,22,0,0,23,0,0,[1,806,29],[[835,2,113]]],[835,2,25]]],[5,26,0,0,0,0,0,0,[3,835,1],[[0,27,7,0,28,29,30,0,[3,835,0],[]],[0,13,7,0,14,31,0,0,[3,835,0],[]],[0,32,33,0,34,35,0,0,[3,836,0],[]]]],[7,0,0,0,0,0,0,0,[1,836,0],[[0,13,7,0,14,36,0,0,[1,836,0],[[836,2,114]]]]]]],[4,115,0,0,0,0,0,0,[1,836,30],[[0,13,7,0,14,15,0,0,[1,836,0],[[836,2,116]]],[0,17,7,0,18,19,20,0,[1,837,28],[[0,21,22,0,0,23,0,0,[1,837,28],[[865,2,113]]],[865,2,25]]],[5,26,0,0,0,0,0,0,[3,865,0],[[0,27,7,0,28,29,30,0,[3,865,0],[]],[0,13,7,0,14,31,0,0,[3,865,0],[]],[0,32,33,0,34,35,0,0,[3,865,0],[]]]],[7,0,0,0,0,0,0,0,[1,865,0],[[0,13,7,0,14,36,0,0,[1,866,0],[[866,2,117]]]]]]],[4,118,0,0,0,0,0,0,[1,866,29],[[0,13,7,0,14,15,0,0,[1,866,0],[[866,2,119]]],[0,17,7,0,18,19,20,0,[1,866,27],[[0,21,22,0,0,23,0,0,[1,866,27],[[893,2,120]]],[894,2,25]]],[5,26,0,0,0,0,0,0,[3,894,0],[[0,27,7,0,28,29,30,0,[3,894,0],[]],[0,13,7,0,14,31,0,0,[3,894,0],[]],[0,32,33,0,34,35,0,0,[3,894,0],[]]]],[7,0,0,0,0,0,0,0,[1,894,0],[[0,13,7,0,14,36,0,0,[1,894,0],[[894,2,121]]]]]]],[4,122,0,0,0,0,0,0,[1,895,32],[[0,13,7,0,14,15,0,0,[1,895,0],[[895,2,123]]],[0,17,7,0,18,19,20,0,[1,895,31],[[0,21,22,0,0,23,0,0,[1,895,31],[[926,2,124]]],[926,2,25]]],[5,26,0,0,0,0,0,0,[3,926,0],[[0,27,7,0,28,29,30,0,[3,926,0],[]],[0,13,7,0,14,31,0,0,[3,926,0],[]],[0,32,33,0,34,35,0,0,[3,926,0],[]]]],[7,0,0,0,0,0,0,0,[1,926,0],[[0,13,7,0,14,36,0,0,[1,927,0],[[927,2,125]]]]]]],[4,126,0,0,0,0,0,0,[1,927,24],[[0,13,7,0,14,15,0,0,[1,927,0],[[927,2,127]]],[0,17,7,0,18,19,20,0,[1,927,23],[[0,21,22,0,0,23,0,0,[1,927,23],[[950,2,128]]],[950,2,25]]],[5,26,0,0,0,0,0,0,[3,950,0],[[0,27,7,0,28,29,30,0,[3,950,0],[]],[0,13,7,0,14,31,0,0,[3,950,0],[]],[0,32,33,0,34,35,0,0,[3,950,0],[]]]],[7,0,0,0,0,0,0,0,[1,951,0],[[0,13,7,0,14,36,0,0,[1,951,0],[[951,2,129]]]]]]],[4,130,0,0,0,0,0,0,[1,951,25],[[0,13,7,0,14,15,0,0,[1,951,0],[[951,2,131]]],[0,17,7,0,18,19,20,0,[1,951,24],[[0,21,22,0,0,23,0,0,[1,951,24],[[975,2,132]]],[975,2,25]]],[5,26,0,0,0,0,0,0,[3,975,1],[[0,27,7,0,28,29,30,0,[3,976,0],[]],[0,13,7,0,14,31,0,0,[3,976,0],[]],[0,32,33,0,34,35,0,0,[3,976,0],[]]]],[7,0,0,0,0,0,0,0,[1,976,0],[[0,13,7,0,14,36,0,0,[1,976,0],[[976,2,133]]]]]]],[4,134,0,0,0,0,0,0,[1,977,20],[[0,13,7,0,14,15,0,0,[1,977,0],[[977,2,135]]],[0,17,7,0,18,19,20,0,[1,977,19],[[0,21,22,0,0,23,0,0,[1,977,18],[[995,2,136]]],[996,2,25]]],[5,26,0,0,0,0,0,0,[3,996,0],[[0,27,7,0,28,29,30,0,[3,996,0],[]],[0,13,7,0,14,31,0,0,[3,996,0],[]],[0,32,33,0,34,35,0,0,[3,996,0],[]]]],[7,0,0,0,0,0,0,0,[1,996,0],[[0,13,7,0,14,36,0,0,[1,996,0],[[996,2,137]]]]]]],[4,138,0,0,0,0,0,0,[1,997,33],[[0,13,7,0,14,15,0,0,[1,997,0],[[997,2,139]]],[0,17,7,0,18,19,20,0,[1,997,32],[[0,21,22,0,0,23,0,0,[1,997,31],[[1028,2,140]]],[1029,2,25]]],[5,26,0,0,0,0,0,0,[3,1029,0],[[0,27,7,0,28,29,30,0,[3,1029,0],[]],[0,13,7,0,14,31,0,0,[3,1029,0],[]],[0,32,33,0,34,35,0,0,[3,1029,0],[]]]],[7,0,0,0,0,0,0,0,[1,1029,0],[[0,13,7,0,14,36,0,0,[1,1029,0],[[1029,2,141]]]]]]],[4,142,0,0,0,0,0,0,[1,1030,26],[[0,13,7,0,14,15,0,0,[1,1030,0],[[1030,2,143]]],[0,17,7,0,18,19,20,0,[1,1030,25],[[0,21,22,0,0,23,0,0,[1,1030,25],[[1055,2,144]]],[1055,2,25]]],[5,26,0,0,0,0,0,0,[3,1055,0],[[0,27,7,0,28,29,30,0,[3,1055,0],[]],[0,13,7,0,14,31,0,0,[3,1055,0],[]],[0,32,33,0,34,35,0,0,[3,1055,0],[]]]],[7,0,0,0,0,0,0,0,[1,1055,0],[[0,13,7,0,14,36,0,0,[1,1055,0],[[1055,2,145]]]]]]],[4,146,0,0,0,0,0,0,[1,1056,27],[[0,13,7,0,14,15,0,0,[1,1056,0],[[1056,2,147]]],[0,17,7,0,18,19,20,0,[1,1056,26],[[0,21,22,0,0,23,0,0,[1,1056,26],[[1082,2,144]]],[1082,2,25]]],[5,26,0,0,0,0,0,0,[3,1082,0],[[0,27,7,0,28,29,30,0,[3,1082,0],[]],[0,13,7,0,14,31,0,0,[3,1082,0],[]],[0,32,33,0,34,35,0,0,[3,1082,0],[]]]],[7,0,0,0,0,0,0,0,[1,1082,0],[[0,13,7,0,14,36,0,0,[1,1082,0],[[1082,2,148]]]]]]],[4,149,0,0,0,0,0,0,[1,1083,28],[[0,13,7,0,14,15,0,0,[1,1083,0],[[1083,2,150]]],[0,17,7,0,18,19,20,0,[1,1083,27],[[0,21,22,0,0,23,0,0,[1,1083,27],[[1109,2,144]]],[1110,2,25]]],[5,26,0,0,0,0,0,0,[3,1110,0],[[0,27,7,0,28,29,30,0,[3,1110,0],[]],[0,13,7,0,14,31,0,0,[3,1110,0],[]],[0,32,33,0,34,35,0,0,[3,1110,0],[]]]],[7,0,0,0,0,0,0,0,[1,1110,0],[[0,13,7,0,14,36,0,0,[1,1110,0],[[1110,2,151]]]]]]],[4,152,0,0,0,0,0,0,[1,1111,61],[[0,13,7,0,14,15,0,0,[1,1111,0],[[1111,2,153]]],[0,17,7,0,18,19,20,0,[1,1111,60],[[0,21,22,0,0,23,0,0,[1,1111,59],[[1170,2,154]]],[1170,2,25]]],[5,26,0,0,0,0,0,0,[3,1170,0],[[0,27,7,0,28,29,30,0,[3,1171,0],[]],[0,13,7,0,14,31,0,0,[3,1171,0],[]],[0,32,33,0,34,35,0,0,[3,1171,0],[]]]],[7,0,0,0,0,0,0,0,[1,1171,0],[[0,13,7,0,14,36,0,0,[1,1171,0],[[1171,2,155]]]]]]],[4,156,0,0,0,0,0,0,[1,1171,49],[[0,13,7,0,14,15,0,0,[1,1171,0],[[1172,2,157]]],[0,17,7,0,18,19,20,0,[1,1172,47],[[0,21,22,0,0,23,0,0,[1,1172,47],[[1219,2,158]]],[1219,2,25]]],[5,26,0,0,0,0,0,0,[3,1219,0],[[0,27,7,0,28,29,30,0,[3,1219,0],[]],[0,13,7,0,14,31,0,0,[3,1219,0],[]],[0,32,33,0,34,35,0,0,[3,1220,0],[]]]],[7,0,0,0,0,0,0,0,[1,1220,0],[[0,13,7,0,14,36,0,0,[1,1220,0],[[1220,2,159]]]]]]]]],[0,160,7,0,161,162,163,0,[1,1220,0],[[1220,2,164],[1221,2,165]]],[5,166,0,0,0,0,0,0,[3,1221,0],[[0,167,7,0,168,169,170,0,[3,1221,0],[]],[0,171,7,0,172,173,0,0,[3,1221,0],[]]]]]]],[],[1,1,0,0]];
+window.output["suite"] = [1,2,3,0,[],[1,0,3643],[],[[4,0,5,[],[1,225,3414],[[0,6,7,0,8,0,9,0,[1,227,7],[[228,2,10]]],[3,11,0,0,0,0,0,0,[1,236,3397],[[4,12,0,0,0,0,0,0,[1,237,95],[[0,13,7,0,14,15,0,0,[1,238,4],[[239,2,16]]],[0,17,7,0,18,19,20,0,[1,244,83],[[0,21,22,0,0,23,0,0,[1,246,80],[[326,2,24]]],[326,2,25]]],[5,26,0,0,0,0,0,0,[3,327,3],[[0,27,7,0,28,29,30,0,[3,328,1],[]],[0,13,7,0,14,31,0,0,[3,329,0],[]],[0,32,33,0,34,35,0,0,[3,329,1],[]]]],[7,0,0,0,0,0,0,0,[1,330,2],[[0,13,7,0,14,36,0,0,[1,330,1],[[331,2,37]]]]]]],[4,38,0,0,0,0,0,0,[1,332,68],[[0,13,7,0,14,15,0,0,[1,332,1],[[333,2,39]]],[0,17,7,0,18,19,20,0,[1,333,63],[[0,21,22,0,0,23,0,0,[1,334,61],[[395,2,24]]],[396,2,25]]],[5,26,0,0,0,0,0,0,[3,396,2],[[0,27,7,0,28,29,30,0,[3,397,0],[]],[0,13,7,0,14,31,0,0,[3,397,1],[]],[0,32,33,0,34,35,0,0,[3,398,0],[]]]],[7,0,0,0,0,0,0,0,[1,398,2],[[0,13,7,0,14,36,0,0,[1,399,0],[[399,2,40]]]]]]],[4,41,0,0,0,0,0,0,[1,400,74],[[0,13,7,0,14,15,0,0,[1,401,0],[[401,2,42]]],[0,17,7,0,18,19,20,0,[1,402,59],[[0,21,22,0,0,23,0,0,[1,403,58],[[460,2,24]]],[461,2,25]]],[5,26,0,0,0,0,0,0,[3,462,2],[[0,27,7,0,28,29,30,0,[3,462,1],[]],[0,13,7,0,14,31,0,0,[3,463,0],[]],[0,32,33,0,34,35,0,0,[3,463,1],[]]]],[7,0,0,0,0,0,0,0,[1,464,9],[[0,13,7,0,14,36,0,0,[1,464,9],[[473,2,43]]]]]]],[4,44,0,0,0,0,0,0,[1,474,86],[[0,13,7,0,14,15,0,0,[1,474,1],[[475,2,45]]],[0,17,7,0,18,19,20,0,[1,476,80],[[0,21,22,0,0,23,0,0,[1,476,79],[[555,2,24]]],[556,2,25]]],[5,26,0,0,0,0,0,0,[3,556,2],[[0,27,7,0,28,29,30,0,[3,557,0],[]],[0,13,7,0,14,31,0,0,[3,557,1],[]],[0,32,33,0,34,35,0,0,[3,558,0],[]]]],[7,0,0,0,0,0,0,0,[1,558,2],[[0,13,7,0,14,36,0,0,[1,559,0],[[559,2,46]]]]]]],[4,47,0,0,0,0,0,0,[1,561,58],[[0,13,7,0,14,15,0,0,[1,562,1],[[562,2,48]]],[0,17,7,0,18,19,20,0,[1,564,51],[[0,21,22,0,0,23,0,0,[1,564,50],[[614,2,24]]],[615,2,25]]],[5,26,0,0,0,0,0,0,[3,615,2],[[0,27,7,0,28,29,30,0,[3,616,0],[]],[0,13,7,0,14,31,0,0,[3,617,0],[]],[0,32,33,0,34,35,0,0,[3,617,0],[]]]],[7,0,0,0,0,0,0,0,[1,618,1],[[0,13,7,0,14,36,0,0,[1,618,1],[[619,2,49]]]]]]],[4,50,0,0,0,0,0,0,[1,620,86],[[0,13,7,0,14,15,0,0,[1,620,1],[[620,2,51]]],[0,17,7,0,18,19,20,0,[1,621,76],[[0,21,22,0,0,23,0,0,[1,621,76],[[696,2,24]]],[697,2,25]]],[5,26,0,0,0,0,0,0,[3,698,4],[[0,27,7,0,28,29,30,0,[3,699,0],[]],[0,13,7,0,14,31,0,0,[3,700,0],[]],[0,32,33,0,34,35,0,0,[3,701,1],[]]]],[7,0,0,0,0,0,0,0,[1,703,3],[[0,13,7,0,14,36,0,0,[1,703,3],[[705,2,52]]]]]]],[4,53,0,0,0,0,0,0,[1,707,61],[[0,13,7,0,14,15,0,0,[1,708,1],[[709,2,54]]],[0,17,7,0,18,19,20,0,[1,709,52],[[0,21,22,0,0,23,0,0,[1,710,50],[[759,2,55]]],[760,2,25]]],[5,26,0,0,0,0,0,0,[3,762,2],[[0,27,7,0,28,29,30,0,[3,762,0],[]],[0,13,7,0,14,31,0,0,[3,763,0],[]],[0,32,33,0,34,35,0,0,[3,764,0],[]]]],[7,0,0,0,0,0,0,0,[1,765,2],[[0,13,7,0,14,36,0,0,[1,765,2],[[765,2,56]]]]]]],[4,57,0,0,0,0,0,0,[1,768,66],[[0,13,7,0,14,15,0,0,[1,769,1],[[770,2,58]]],[0,17,7,0,18,19,20,0,[1,770,59],[[0,21,22,0,0,23,0,0,[1,771,57],[[827,2,55]]],[829,2,25]]],[5,26,0,0,0,0,0,0,[3,830,2],[[0,27,7,0,28,29,30,0,[3,830,1],[]],[0,13,7,0,14,31,0,0,[3,831,0],[]],[0,32,33,0,34,35,0,0,[3,832,0],[]]]],[7,0,0,0,0,0,0,0,[1,832,2],[[0,13,7,0,14,36,0,0,[1,832,1],[[833,2,59]]]]]]],[4,60,0,0,0,0,0,0,[1,834,88],[[0,13,7,0,14,15,0,0,[1,834,1],[[835,2,61]]],[0,17,7,0,18,19,20,0,[1,835,81],[[0,21,22,0,0,23,0,0,[1,836,79],[[915,2,55]]],[916,2,25]]],[5,26,0,0,0,0,0,0,[3,917,3],[[0,27,7,0,28,29,30,0,[3,917,1],[]],[0,13,7,0,14,31,0,0,[3,919,0],[]],[0,32,33,0,34,35,0,0,[3,920,0],[]]]],[7,0,0,0,0,0,0,0,[1,921,1],[[0,13,7,0,14,36,0,0,[1,921,1],[[922,2,62]]]]]]],[4,63,0,0,0,0,0,0,[1,924,65],[[0,13,7,0,14,15,0,0,[1,924,1],[[925,2,64]]],[0,17,7,0,18,19,20,0,[1,926,58],[[0,21,22,0,0,23,0,0,[1,927,56],[[983,2,55]]],[984,2,25]]],[5,26,0,0,0,0,0,0,[3,985,2],[[0,27,7,0,28,29,30,0,[3,985,1],[]],[0,13,7,0,14,31,0,0,[3,986,0],[]],[0,32,33,0,34,35,0,0,[3,987,0],[]]]],[7,0,0,0,0,0,0,0,[1,987,1],[[0,13,7,0,14,36,0,0,[1,987,1],[[988,2,65]]]]]]],[4,66,0,0,0,0,0,0,[1,989,50],[[0,13,7,0,14,15,0,0,[1,989,1],[[990,2,67]]],[0,17,7,0,18,19,20,0,[1,990,45],[[0,21,22,0,0,23,0,0,[1,991,43],[[1034,2,68]]],[1035,2,25]]],[5,26,0,0,0,0,0,0,[3,1035,2],[[0,27,7,0,28,29,30,0,[3,1036,0],[]],[0,13,7,0,14,31,0,0,[3,1036,1],[]],[0,32,33,0,34,35,0,0,[3,1037,0],[]]]],[7,0,0,0,0,0,0,0,[1,1037,2],[[0,13,7,0,14,36,0,0,[1,1038,0],[[1038,2,69]]]]]]],[4,70,0,0,0,0,0,0,[1,1039,53],[[0,13,7,0,14,15,0,0,[1,1039,1],[[1040,2,71]]],[0,17,7,0,18,19,20,0,[1,1040,48],[[0,21,22,0,0,23,0,0,[1,1041,46],[[1087,2,68]]],[1088,2,25]]],[5,26,0,0,0,0,0,0,[3,1088,2],[[0,27,7,0,28,29,30,0,[3,1089,0],[]],[0,13,7,0,14,31,0,0,[3,1089,1],[]],[0,32,33,0,34,35,0,0,[3,1090,0],[]]]],[7,0,0,0,0,0,0,0,[1,1090,2],[[0,13,7,0,14,36,0,0,[1,1091,1],[[1091,2,72]]]]]]],[4,73,0,0,0,0,0,0,[1,1092,160],[[0,13,7,0,14,15,0,0,[1,1093,1],[[1093,2,74]]],[0,17,7,0,18,19,20,0,[1,1094,154],[[0,21,22,0,0,23,0,0,[1,1096,151],[[1247,2,75]]],[1248,2,25]]],[5,26,0,0,0,0,0,0,[3,1248,2],[[0,27,7,0,28,29,30,0,[3,1249,0],[]],[0,13,7,0,14,31,0,0,[3,1249,1],[]],[0,32,33,0,34,35,0,0,[3,1250,0],[]]]],[7,0,0,0,0,0,0,0,[1,1250,2],[[0,13,7,0,14,36,0,0,[1,1251,1],[[1251,2,76]]]]]]],[4,77,0,0,0,0,0,0,[1,1253,64],[[0,13,7,0,14,15,0,0,[1,1254,2],[[1255,2,78]]],[0,17,7,0,18,19,20,0,[1,1256,55],[[0,21,22,0,0,23,0,0,[1,1257,53],[[1309,2,79]]],[1311,2,25]]],[5,26,0,0,0,0,0,0,[3,1312,2],[[0,27,7,0,28,29,30,0,[3,1312,0],[]],[0,13,7,0,14,31,0,0,[3,1313,0],[]],[0,32,33,0,34,35,0,0,[3,1314,0],[]]]],[7,0,0,0,0,0,0,0,[1,1314,2],[[0,13,7,0,14,36,0,0,[1,1315,1],[[1316,2,80]]]]]]],[4,81,0,0,0,0,0,0,[1,1317,62],[[0,13,7,0,14,15,0,0,[1,1317,1],[[1318,2,82]]],[0,17,7,0,18,19,20,0,[1,1318,55],[[0,21,22,0,0,23,0,0,[1,1319,53],[[1371,2,79]]],[1373,2,25]]],[5,26,0,0,0,0,0,0,[3,1374,3],[[0,27,7,0,28,29,30,0,[3,1375,0],[]],[0,13,7,0,14,31,0,0,[3,1376,0],[]],[0,32,33,0,34,35,0,0,[3,1376,1],[]]]],[7,0,0,0,0,0,0,0,[1,1378,1],[[0,13,7,0,14,36,0,0,[1,1378,1],[[1379,2,83]]]]]]],[4,84,0,0,0,0,0,0,[1,1380,141],[[0,13,7,0,14,15,0,0,[1,1380,1],[[1381,2,85]]],[0,17,7,0,18,19,20,0,[1,1381,134],[[0,21,22,0,0,23,0,0,[1,1382,133],[[1514,2,86]]],[1515,2,25]]],[5,26,0,0,0,0,0,0,[3,1516,3],[[0,27,7,0,28,29,30,0,[3,1517,0],[]],[0,13,7,0,14,31,0,0,[3,1517,1],[]],[0,32,33,0,34,35,0,0,[3,1518,0],[]]]],[7,0,0,0,0,0,0,0,[1,1519,2],[[0,13,7,0,14,36,0,0,[1,1519,1],[[1520,2,87]]]]]]],[4,88,0,0,0,0,0,0,[1,1521,225],[[0,13,7,0,14,15,0,0,[1,1522,0],[[1522,2,89]]],[0,17,7,0,18,19,20,0,[1,1523,219],[[0,21,22,0,0,23,0,0,[1,1523,218],[[1741,2,90]]],[1742,2,25]]],[5,26,0,0,0,0,0,0,[3,1742,2],[[0,27,7,0,28,29,30,0,[3,1743,0],[]],[0,13,7,0,14,31,0,0,[3,1743,1],[]],[0,32,33,0,34,35,0,0,[3,1744,0],[]]]],[7,0,0,0,0,0,0,0,[1,1744,2],[[0,13,7,0,14,36,0,0,[1,1745,1],[[1745,2,91]]]]]]],[4,92,0,0,0,0,0,0,[1,1746,215],[[0,13,7,0,14,15,0,0,[1,1747,0],[[1747,2,93]]],[0,17,7,0,18,19,20,0,[1,1748,209],[[0,21,22,0,0,23,0,0,[1,1748,209],[[1956,2,94]]],[1957,2,25]]],[5,26,0,0,0,0,0,0,[3,1958,1],[[0,27,7,0,28,29,30,0,[3,1958,0],[]],[0,13,7,0,14,31,0,0,[3,1959,0],[]],[0,32,33,0,34,35,0,0,[3,1959,0],[]]]],[7,0,0,0,0,0,0,0,[1,1960,1],[[0,13,7,0,14,36,0,0,[1,1960,1],[[1961,2,95]]]]]]],[4,96,0,0,0,0,0,0,[1,1962,111],[[0,13,7,0,14,15,0,0,[1,1962,1],[[1962,2,97]]],[0,17,7,0,18,19,20,0,[1,1963,105],[[0,21,22,0,0,23,0,0,[1,1963,104],[[2066,2,98]]],[2068,2,25]]],[5,26,0,0,0,0,0,0,[3,2069,2],[[0,27,7,0,28,29,30,0,[3,2070,0],[]],[0,13,7,0,14,31,0,0,[3,2070,0],[]],[0,32,33,0,34,35,0,0,[3,2070,1],[]]]],[7,0,0,0,0,0,0,0,[1,2071,1],[[0,13,7,0,14,36,0,0,[1,2071,1],[[2072,2,99]]]]]]],[4,100,0,0,0,0,0,0,[1,2073,86],[[0,13,7,0,14,15,0,0,[1,2073,1],[[2074,2,101]]],[0,17,7,0,18,19,20,0,[1,2075,80],[[0,21,22,0,0,23,0,0,[1,2075,79],[[2154,2,98]]],[2155,2,25]]],[5,26,0,0,0,0,0,0,[3,2155,2],[[0,27,7,0,28,29,30,0,[3,2156,0],[]],[0,13,7,0,14,31,0,0,[3,2156,0],[]],[0,32,33,0,34,35,0,0,[3,2157,0],[]]]],[7,0,0,0,0,0,0,0,[1,2157,1],[[0,13,7,0,14,36,0,0,[1,2157,1],[[2158,2,102]]]]]]],[4,103,0,0,0,0,0,0,[1,2159,98],[[0,13,7,0,14,15,0,0,[1,2159,1],[[2160,2,104]]],[0,17,7,0,18,19,20,0,[1,2161,91],[[0,21,22,0,0,23,0,0,[1,2162,89],[[2251,2,105]]],[2252,2,25]]],[5,26,0,0,0,0,0,0,[3,2253,2],[[0,27,7,0,28,29,30,0,[3,2254,0],[]],[0,13,7,0,14,31,0,0,[3,2254,1],[]],[0,32,33,0,34,35,0,0,[3,2255,0],[]]]],[7,0,0,0,0,0,0,0,[1,2255,2],[[0,13,7,0,14,36,0,0,[1,2256,0],[[2256,2,106]]]]]]],[4,107,0,0,0,0,0,0,[1,2257,53],[[0,13,7,0,14,15,0,0,[1,2257,1],[[2258,2,108]]],[0,17,7,0,18,19,20,0,[1,2258,48],[[0,21,22,0,0,23,0,0,[1,2259,47],[[2305,2,109]]],[2306,2,25]]],[5,26,0,0,0,0,0,0,[3,2307,1],[[0,27,7,0,28,29,30,0,[3,2307,0],[]],[0,13,7,0,14,31,0,0,[3,2308,0],[]],[0,32,33,0,34,35,0,0,[3,2308,0],[]]]],[7,0,0,0,0,0,0,0,[1,2309,1],[[0,13,7,0,14,36,0,0,[1,2309,1],[[2309,2,110]]]]]]],[4,111,0,0,0,0,0,0,[1,2310,81],[[0,13,7,0,14,15,0,0,[1,2311,0],[[2311,2,112]]],[0,17,7,0,18,19,20,0,[1,2312,75],[[0,21,22,0,0,23,0,0,[1,2312,75],[[2386,2,113]]],[2387,2,25]]],[5,26,0,0,0,0,0,0,[3,2388,1],[[0,27,7,0,28,29,30,0,[3,2388,0],[]],[0,13,7,0,14,31,0,0,[3,2389,0],[]],[0,32,33,0,34,35,0,0,[3,2389,0],[]]]],[7,0,0,0,0,0,0,0,[1,2390,1],[[0,13,7,0,14,36,0,0,[1,2390,0],[[2390,2,114]]]]]]],[4,115,0,0,0,0,0,0,[1,2391,102],[[0,13,7,0,14,15,0,0,[1,2391,1],[[2392,2,116]]],[0,17,7,0,18,19,20,0,[1,2392,97],[[0,21,22,0,0,23,0,0,[1,2393,96],[[2488,2,113]]],[2489,2,25]]],[5,26,0,0,0,0,0,0,[3,2489,2],[[0,27,7,0,28,29,30,0,[3,2490,0],[]],[0,13,7,0,14,31,0,0,[3,2490,1],[]],[0,32,33,0,34,35,0,0,[3,2491,0],[]]]],[7,0,0,0,0,0,0,0,[1,2491,2],[[0,13,7,0,14,36,0,0,[1,2491,2],[[2492,2,117]]]]]]],[4,118,0,0,0,0,0,0,[1,2493,83],[[0,13,7,0,14,15,0,0,[1,2494,1],[[2494,2,119]]],[0,17,7,0,18,19,20,0,[1,2495,77],[[0,21,22,0,0,23,0,0,[1,2496,76],[[2571,2,120]]],[2572,2,25]]],[5,26,0,0,0,0,0,0,[3,2573,1],[[0,27,7,0,28,29,30,0,[3,2573,0],[]],[0,13,7,0,14,31,0,0,[3,2574,0],[]],[0,32,33,0,34,35,0,0,[3,2574,0],[]]]],[7,0,0,0,0,0,0,0,[1,2575,1],[[0,13,7,0,14,36,0,0,[1,2575,1],[[2575,2,121]]]]]]],[4,122,0,0,0,0,0,0,[1,2576,96],[[0,13,7,0,14,15,0,0,[1,2577,0],[[2577,2,123]]],[0,17,7,0,18,19,20,0,[1,2578,91],[[0,21,22,0,0,23,0,0,[1,2579,89],[[2668,2,124]]],[2668,2,25]]],[5,26,0,0,0,0,0,0,[3,2669,2],[[0,27,7,0,28,29,30,0,[3,2669,1],[]],[0,13,7,0,14,31,0,0,[3,2670,0],[]],[0,32,33,0,34,35,0,0,[3,2670,1],[]]]],[7,0,0,0,0,0,0,0,[1,2671,1],[[0,13,7,0,14,36,0,0,[1,2671,1],[[2672,2,125]]]]]]],[4,126,0,0,0,0,0,0,[1,2673,68],[[0,13,7,0,14,15,0,0,[1,2673,1],[[2673,2,127]]],[0,17,7,0,18,19,20,0,[1,2674,64],[[0,21,22,0,0,23,0,0,[1,2674,63],[[2737,2,128]]],[2738,2,25]]],[5,26,0,0,0,0,0,0,[3,2738,2],[[0,27,7,0,28,29,30,0,[3,2739,0],[]],[0,13,7,0,14,31,0,0,[3,2739,0],[]],[0,32,33,0,34,35,0,0,[3,2739,1],[]]]],[7,0,0,0,0,0,0,0,[1,2740,1],[[0,13,7,0,14,36,0,0,[1,2740,1],[[2741,2,129]]]]]]],[4,130,0,0,0,0,0,0,[1,2742,105],[[0,13,7,0,14,15,0,0,[1,2743,1],[[2743,2,131]]],[0,17,7,0,18,19,20,0,[1,2744,97],[[0,21,22,0,0,23,0,0,[1,2745,95],[[2839,2,132]]],[2841,2,25]]],[5,26,0,0,0,0,0,0,[3,2842,3],[[0,27,7,0,28,29,30,0,[3,2842,1],[]],[0,13,7,0,14,31,0,0,[3,2843,1],[]],[0,32,33,0,34,35,0,0,[3,2844,1],[]]]],[7,0,0,0,0,0,0,0,[1,2845,2],[[0,13,7,0,14,36,0,0,[1,2846,1],[[2847,2,133]]]]]]],[4,134,0,0,0,0,0,0,[1,2848,61],[[0,13,7,0,14,15,0,0,[1,2848,1],[[2849,2,135]]],[0,17,7,0,18,19,20,0,[1,2850,54],[[0,21,22,0,0,23,0,0,[1,2850,53],[[2903,2,136]]],[2904,2,25]]],[5,26,0,0,0,0,0,0,[3,2904,3],[[0,27,7,0,28,29,30,0,[3,2905,0],[]],[0,13,7,0,14,31,0,0,[3,2906,0],[]],[0,32,33,0,34,35,0,0,[3,2906,1],[]]]],[7,0,0,0,0,0,0,0,[1,2907,2],[[0,13,7,0,14,36,0,0,[1,2907,2],[[2908,2,137]]]]]]],[4,138,0,0,0,0,0,0,[1,2910,96],[[0,13,7,0,14,15,0,0,[1,2910,1],[[2911,2,139]]],[0,17,7,0,18,19,20,0,[1,2911,91],[[0,21,22,0,0,23,0,0,[1,2912,89],[[3001,2,140]]],[3002,2,25]]],[5,26,0,0,0,0,0,0,[3,3002,2],[[0,27,7,0,28,29,30,0,[3,3003,0],[]],[0,13,7,0,14,31,0,0,[3,3004,0],[]],[0,32,33,0,34,35,0,0,[3,3004,0],[]]]],[7,0,0,0,0,0,0,0,[1,3005,1],[[0,13,7,0,14,36,0,0,[1,3005,1],[[3006,2,141]]]]]]],[4,142,0,0,0,0,0,0,[1,3006,78],[[0,13,7,0,14,15,0,0,[1,3007,0],[[3007,2,143]]],[0,17,7,0,18,19,20,0,[1,3008,73],[[0,21,22,0,0,23,0,0,[1,3008,72],[[3079,2,144]]],[3080,2,25]]],[5,26,0,0,0,0,0,0,[3,3081,2],[[0,27,7,0,28,29,30,0,[3,3081,1],[]],[0,13,7,0,14,31,0,0,[3,3082,0],[]],[0,32,33,0,34,35,0,0,[3,3083,0],[]]]],[7,0,0,0,0,0,0,0,[1,3083,1],[[0,13,7,0,14,36,0,0,[1,3083,1],[[3084,2,145]]]]]]],[4,146,0,0,0,0,0,0,[1,3085,110],[[0,13,7,0,14,15,0,0,[1,3085,1],[[3086,2,147]]],[0,17,7,0,18,19,20,0,[1,3086,105],[[0,21,22,0,0,23,0,0,[1,3086,104],[[3190,2,144]]],[3190,2,25]]],[5,26,0,0,0,0,0,0,[3,3191,2],[[0,27,7,0,28,29,30,0,[3,3192,0],[]],[0,13,7,0,14,31,0,0,[3,3192,0],[]],[0,32,33,0,34,35,0,0,[3,3192,1],[]]]],[7,0,0,0,0,0,0,0,[1,3193,1],[[0,13,7,0,14,36,0,0,[1,3193,1],[[3194,2,148]]]]]]],[4,149,0,0,0,0,0,0,[1,3195,88],[[0,13,7,0,14,15,0,0,[1,3196,1],[[3196,2,150]]],[0,17,7,0,18,19,20,0,[1,3197,82],[[0,21,22,0,0,23,0,0,[1,3198,81],[[3278,2,144]]],[3279,2,25]]],[5,26,0,0,0,0,0,0,[3,3280,2],[[0,27,7,0,28,29,30,0,[3,3280,1],[]],[0,13,7,0,14,31,0,0,[3,3281,0],[]],[0,32,33,0,34,35,0,0,[3,3282,0],[]]]],[7,0,0,0,0,0,0,0,[1,3282,1],[[0,13,7,0,14,36,0,0,[1,3282,1],[[3283,2,151]]]]]]],[4,152,0,0,0,0,0,0,[1,3284,155],[[0,13,7,0,14,15,0,0,[1,3284,1],[[3284,2,153]]],[0,17,7,0,18,19,20,0,[1,3285,150],[[0,21,22,0,0,23,0,0,[1,3285,149],[[3433,2,154]]],[3434,2,25]]],[5,26,0,0,0,0,0,0,[3,3435,2],[[0,27,7,0,28,29,30,0,[3,3436,0],[]],[0,13,7,0,14,31,0,0,[3,3436,0],[]],[0,32,33,0,34,35,0,0,[3,3437,0],[]]]],[7,0,0,0,0,0,0,0,[1,3438,1],[[0,13,7,0,14,36,0,0,[1,3438,1],[[3438,2,155]]]]]]],[4,156,0,0,0,0,0,0,[1,3439,194],[[0,13,7,0,14,15,0,0,[1,3440,0],[[3440,2,157]]],[0,17,7,0,18,19,20,0,[1,3441,188],[[0,21,22,0,0,23,0,0,[1,3441,187],[[3627,2,158]]],[3629,2,25]]],[5,26,0,0,0,0,0,0,[3,3629,2],[[0,27,7,0,28,29,30,0,[3,3630,0],[]],[0,13,7,0,14,31,0,0,[3,3630,0],[]],[0,32,33,0,34,35,0,0,[3,3631,0],[]]]],[7,0,0,0,0,0,0,0,[1,3631,1],[[0,13,7,0,14,36,0,0,[1,3631,1],[[3632,2,159]]]]]]]]],[0,160,7,0,161,162,163,0,[1,3634,1],[[3635,2,164],[3635,2,165]]],[5,166,0,0,0,0,0,0,[3,3637,1],[[0,167,7,0,168,169,170,0,[3,3637,0],[]],[0,171,7,0,172,173,0,0,[3,3637,1],[]]]]]]],[],[1,1,0,0]];
 </script>
 <script type="text/javascript">
 window.output["strings"] = [];
 </script>
 <script type="text/javascript">
-window.output["strings"] = window.output["strings"].concat(["*","*Check Pdf Text","*C:\\Users\\david.nowak\\VSCode Projects\\pdf_checker\\tests\\check_pdf_text.robot","*tests/check_pdf_text.robot","*Vérifier Plusieurs Textes sur Plusieurs Pages","*<p>Vérifie que chaque texte attendu est présent à la page indiquée du PDF\x3c/p>","*Create List","*BuiltIn","*<p>Returns a list containing given items.\x3c/p>","*@{failures}","*@{failures} = [ ]","*${text}    ${page}    IN    @{TEXTS_AND_PAGES}","*${text} = VariaInvest - Assurance vie épargne à primes périodiques, ${page} = 1","*Log","*<p>Logs the given message with the given level.\x3c/p>","*Vérification du texte \"${text}\" à la page ${page}","*Vérification du texte \"VariaInvest - Assurance vie épargne à primes périodiques\" à la page 1","*Run Keyword And Return Status","*<p>Runs the given keyword with given arguments and returns the status as a Boolean value.\x3c/p>","*Text Should Be On Page    ${PDF_PATH}    ${page}    ${text}","*${status}","*Text Should Be On Page","*PDFKeywords","*${PDF_PATH}    ${page}    ${text}","eNqVVctu40YQvO9X9CWQDUhakjYTyTdBzhoCvIiQDXQfkSN5gtEMPQ9i929ytHLabwh/LNVDWabj3QQxDIgc9quqq3smkwktrQnSRJKfgxMqUC1JC2rEXlJOk8nk3cL76GR0dOdsbCR9jCFKTRsl6e7jhj4t1tJ5a4wkwZbdESaiFgdJH4QxX2gptNg6SxeU5VP85/PZNb2n64KE8XhYL/JL+iRdqypJlT0clPeK4x2kCWP6NUrU5GnZPdUOvyUCekmN9UFoOaZ8ns+R0AW1R7JXNQKal0pr6Wj1G62XtwtaVI9ReRWQgH7Z7Zyk7hjEVgOMlrQRWtUqdEcqsmmeT4usKOlWBFQwkrudDAzhfN5jLbKEo7eStFOGrmCUwei65DBZb74RTomVaaUPNKFEqjBA3CquoRFuDwa7P6hx6gCYTXd0ytbqMeJljUyt/ZLstdqi6our7eUJgPnrK80z/ptf5yXqkr5yqkkQuZkjcc6F2KZSDXij+8HxsLSLzeqSGukOACsiPKTh3tcDcwT13CnjgwLNjiIq91bH55TNoNxD96cWJiQbNBdtwxvzeca8FwgbwILsrc4fVKoIH2ommDWAD8Enlq2p00OjRZWEMqUlJ7Z1hIZtIiZ5QJuNrIJCKLYHHLRb6dTkRkdPNtLBKiTojlq26OgY6DSA6BQdgEanQrxPmah6sJAQF5Ns3jKECDjAFG1ZqUwXwqG2ndKvokXHVYdwmpxTi5g7YJAGpQXA6DlpkRmS5oSsde5iolvEzxjdqjvWMPB94rfcjlHNY+/uR+J3BJbJE8VjjDiQJwwGkDusA2rBGpjwrEeOVj10x771kfuORYHBhOuJ2cQK6q1Ez7GoHgTU03LfA0tpzCyDMl4sb5ZFjfiY7R76QQQ+7Tv6MiQnPnlWHiOGdKfgeUP34juaepHOa3U7qbunVv5zLl7HZd17mSTHSbVVz/nx0/JCOY2Bf+mbn9JKM7d7XqGjaIY9HVSfpHzuxbflA/umsS5w68kp/5g2IDMXngMkqSOrh4AHsLV1sB5BZr1GeaC+J+K09v99Mv/vAOJM9VoaoMHmvltQXmRZgb33c2+RroKSF+PV0G3fHQ32HvYTUtkk5W+yOBr0dISomxUt10iSldlP/5mkn5+oVffE94loGq0qXAH8jJEYFM6s6F6MQrEtbkuBxbG3TuHtdjGm+zVuqNXdmFZr3l/LFeXvqShm5QzGw608ocFdkM1uivImv5rOcHtMqIVHOf1xmlNDZTaCzzTL6CLPsh8uafYOlzB9UP1mPV/LfwN8acIH","*${status} = True","*not ${status}","*Set Variable","*<p>Returns the given values which can then be assigned to a variables.\x3c/p>","*❌ Le texte '${text}' n'a pas été trouvé à la page ${page}","*${error_msg}","*${error_msg}    level=WARN","*Append To List","*Collections","*<p>Adds <code>values\x3c/code> to the end of <code>list\x3c/code>.\x3c/p>","*${failures}    ${error_msg}","*✅ Le texte '${text}' a été trouvé à la page ${page}","*✅ Le texte 'VariaInvest - Assurance vie épargne à primes périodiques' a été trouvé à la page 1","*${text} = Prévoyance libre (3b), ${page} = 1","*Vérification du texte \"Prévoyance libre (3b)\" à la page 1","*✅ Le texte 'Prévoyance libre (3b)' a été trouvé à la page 1","*${text} = Description de l'assurance principale, ${page} = 1","*Vérification du texte \"Description de l'assurance principale\" à la page 1","*✅ Le texte 'Description de l'assurance principale' a été trouvé à la page 1","*${text} = Conditions d'assurances, ${page} = 1","*Vérification du texte \"Conditions d'assurances\" à la page 1","*✅ Le texte 'Conditions d'assurances' a été trouvé à la page 1","*${text} = CGA 12002 - Edition 01.05.2023, ${page} = 1","*Vérification du texte \"CGA 12002 - Edition 01.05.2023\" à la page 1","*✅ Le texte 'CGA 12002 - Edition 01.05.2023' a été trouvé à la page 1","*${text} = CPA 10507 - Edition 01.05.2023, ${page} = 1","*Vérification du texte \"CPA 10507 - Edition 01.05.2023\" à la page 1","*✅ Le texte 'CPA 10507 - Edition 01.05.2023' a été trouvé à la page 1","*${text} = Prestations assurées, ${page} = 2","*Vérification du texte \"Prestations assurées\" à la page 2","eNqlVstu3EYQvPsr+mLQNnYZkitKa90CxUIEKMACAXwfkbPSCNwZah6E9Dc5ep1PyM38MVfP7FNWEgXZC5fz6K6uru7mdDqlC6O91IHko7dCeWoldYJ6cSupoul0+mZhpfPCK6MdCeeCHdfS0cKqlSShdZBdJ2l/iH7mM0I3knqrdKN6gf39Ip7sYFCSvv1Jn4VV4koPuE3f/qIpfb6iC9ErLzqSmhrhGBAfhpGizMsyr4qTmhpj4bE3uhXa0/gHddm47oW91QDVNGEVOsDEMe288gH/J+RkB3iw03dCU5up6FY5J1cSRpo7o5yasL9zAPm0sXYrgNsDwO+ZuDfBb+ixXnFoMWIRHkFfM65b2HEI2wxSMy7mco9ra2kCCw+JtgHhyz0wBxsaS4ZvWqnbhMzKmKE9pg1yyRQxlEjSEmTEPwiviRcX1tzLJmUu+ZjtXbgjHx/O6eLXSzqZZWezKi8K+mVcL8VgrLjpmA/erLOz05L3fjNPcJwW51l9csKLl89Ol2VWl7O/MVU8N1O8ZIIX+VlldREP/KiMdlw34xcIc2C+jzVyTmVRvn2WhANx3Af3EDIRCGm11IatsQlks+ptSuEL+SN5tPzKZOSvF9ArMOb0ga5RhvJRrvpORleN6JrQAU+rHqB4R42athKF55Dn3jiWElcf1ujuqTf+DobYhp9Qb1JZRlzyGWeHEf4Y2GRntDVax+Zwp5w3FigSsJWwzd24ziPiXtqlsSvuBXhBQ4k34MWhEfECBR1jaISXG8NHd5bBB9R+LFRnLPiEH2IOBnSaYBHQcsmyH9j7f84TnIWBn+NXb/nWclyjSNklmYBY+/07560/KLIt9fKA+5yuomAHEakYv6JtIo8a8JBW9vxPUlgqjaAiLuG9VKwjZnEFsgQfeCnbkcn2ZXVEOg86OrQceef8O4kDN8Fzb+y64BA/RJGZ5dJKDuM4TZtyiCZEaAL2zE2nblMc6LyYJ41PfY7viRDnC6hIzELJbVBebmRxQCN2vACCSGR7kFgnyVuT0oPG7w4Ui1nyaTBdiM4P70Qpi9342cnhXxoiTyNmTYJ12jCwG2Iudgjg45NCsRSu1Q10kWJHenuhkpnEN2al23UtDJ5G9KJRflyzj1uhoiKhLdCRCqYTLYKC3toM3UC1UQC95VaH8gBBnVC8B3Q63ZlBEwpVsesY+06Yp358ltfF/4U5pesFXUKUutlePKJ3wcVhULzxVhqp3M6jbcINlwRRlfO8rA++IkSnuBMwqC3wqoauaIa3IjX0dxvV043A2e2XRP+Sy/cYGqeIeF5s1BVD22j3iWcMR8hTo4nzmMrxi+V2AD0fTJGqzqn6iapqXs8R+8eCfx9PyrrGW1UkZMBZzM+r+hzjbl4V2Blwo85P85J6qousSNPrXVkUb9/T/A2+qpjDVPzb76zvulVumw==","*✅ Le texte 'Prestations assurées' a été trouvé à la page 2","*${text} = Financement de l'assurance, ${page} = 2","*Vérification du texte \"Financement de l'assurance\" à la page 2","*✅ Le texte 'Financement de l'assurance' a été trouvé à la page 2","*${text} = 218.15, ${page} = 2","*Vérification du texte \"218.15\" à la page 2","*✅ Le texte '218.15' a été trouvé à la page 2","*${text} = 2'617.80, ${page} = 2","*Vérification du texte \"2'617.80\" à la page 2","*✅ Le texte '2'617.80' a été trouvé à la page 2","*${text} = Répartition de la prime d'épargne, ${page} = 3","*Vérification du texte \"Répartition de la prime d'épargne\" à la page 3","eNqNVMFO20AQvfMVc0EBKXad0FQhN0RbhAQSKlLuw3oTVnK8Zsdr0b/pEbef0Bv+sb7dxCFpq7SRYtme2Tdv3rxxkiR0actal570c+3Y1JRrKpgqXmo6oyRJjr50bcWuNrWxZR91ZqUpH8TIstR0VzBiA1M2Wmojole6rGlEJ/ddq7wzddee0ux/kJR1Tktly5yBwJ6qv0KrR2vEEJKECg0YuzDFXpp3KX3agC7ZAc1oGmUZHW9fb5I16ZICMQmkFigdb1BYxWLhyF3grUzFkTv7Z+ilujZHWOjmjf62Um5LPObOQtLuG3k8dG2DdK+LQPgA3hDCPK3TcKrSvka6UPe9djsFFObmWK3xAs2UbrRACbQUUWWbK/TkDQkOUEhErOxavM0xHOuLoGc+ePxa2fqxexEdu1dcKF8AzgdOWlK68CIG3KwTsIPqQq5rxRcoJyQDbroXF7CqwgstuLGOH4pYPAwI3fshkGVXucApMUWksuQl4IIydOWsrzTd+tAdzdHt1e2c7i/o5PVHvH39eRrapdI0Gh7pPXtgRlAl9mtwGcI+QWHiKMQw1gTAR+O06s2JMrHEChSDFYMmuq5/H51oemBcxLsoyU7J4EYY32FwUT4VTHCQZDkINFlhCUATyda79ZbolQnqbhgDmgUVuVRgDwBdodCWw9Zo0rOH0r6qiq4N82e0KdRoJ0FveF/ZVR/bW8uFeY7FNku2dhx8dmvzfqI0g1MqU3NhZCMISPg1ZhDLuqjerhI3f3pglw37ZWS5GcSepdPdXTuwvmW/gGFx9pbwkP7pRS/qWkqmBuiw3Jyd4etYDtajhObXtM2VXf3W2l7iz2/xnk2Qt+fC/7ZDSmfvaDyeTqaoeJ6F3/n70WSCp3GWjrJ0nI0nlE1n48lsdJZOxxkiDU5M0g/piCqaZAOcSfHNO8GH7/iUpkf4oNNnEw3+9on/BWIiRUo=","*✅ Le texte 'Répartition de la prime d'épargne' a été trouvé à la page 3","*${text} = Participation aux excédents, ${page} = 3","*Vérification du texte \"Participation aux excédents\" à la page 3","*✅ Le texte 'Participation aux excédents' a été trouvé à la page 3","*${text} = Evolution des valeurs de l'assurance épargne selon 3 scénarios de, ${page} = 4","*Vérification du texte \"Evolution des valeurs de l'assurance épargne selon 3 scénarios de\" à la page 4","eNqNVUlu20AQvOcVfTEmAiJl9sVXw0aOQRDkPqbGNgOGEkhK8Bfyi1z1Dn4s1ZQlygmySICG7Kmprq5uUsvlkm427VDaHZXnocv1QOtCTaZtfixkablcvrndb5rdUG9abPW0z03Zdf0EE7nvd11uq0LjYZu7x7ZQXxogDfXVeGhzV28maFfadflW2oFuclPtmlOWrvRDnrjHH+AbD9XTeGDCd78m63L1lAcqJ4HHrWlnPKx31VFgbntqypz8de71eHjI+02X74G5ptsXyY8ZNQx1oU9n5H23G2gAw0Ouu6IWJFdS0tXH3A11VW+PkvPuGa4h1RpHevrM92qlHF2dmOt2jwLBXFo42g1TJQ+bdj1dbJtcHdO9TqwXtKTx+8mKL3OlRw8m68+Gn9XffLj7q75tt/lahvFQKC8mMN+/+PZnS6t/Yo+ihs2A0Av8N8lz7tfi/9eg+4mWJOxVKy21g0On7znoSQmnLOFiyZdW4tfqMCMCGSG1ppCAMEKhp1rE6GZEJCuCdaRcAMSKJA1+XZQzJFHAyYQ0BpAgTNDkRULiE8RISsJ6SyaxlCSi54iOFxBFSomoJDnHxSgtjHcc82nOZTQpK5QNFKxmlIXaNMWMmVGGlBc2OEqTahWE5ZNeeHWBsqSiCAmLUIkNUEmkZHhRkHPGOdJASMbZIIHTWrhgOerjbKbxpI2wkl0PPjLOCcU4i0r1jAu84ZFRC5m4Vh0mGZpNu+CLvJGiAc46xQ2SqAO4JFy64Eu8oR3zRcN8Bk0Fn4GFcuZD9xFxGAYjtGV9xokAfViknzthFRn0HL0xUDnljSgcxwL6doHTHGEb4T7imA42EgMjRZDzCFmDtguNbljhPfffGpGQBYtLs8/WMoGTkdxLP6wHUeDF6XkGMIw4GdBQyPesz2K4UO9peY8GRccFJskf5JpGSsuVkseHRcZr7a6VWUXNDd3jhFv5laItOSlwht9ub/E4XC0ovsFLn+7q6Umf/wZ+AksYopI=","*✅ Le texte 'Evolution des valeurs de l'assurance épargne selon 3 scénarios de' a été trouvé à la page 4","*${text} = Informations complémentaires, ${page} = 8","*Vérification du texte \"Informations complémentaires\" à la page 8","eNq9V01vGzcQvedXzKWQBUiqZFeFk5shxEEApy2SNndql1IJcMkNPxbOv8mx6rn/YP9Y3gxX8iqxAedSA4atXZIz8+a9N9R8PqeNd0m7TPo+BWUS1ZqsolbtNV3TfD5/8dbtfGhUMt5FqnzT2v7QaJeUCTrS71tr9vKS6ol5WCrnTLAs6DaYqPFWxZiDcpWmCxXSgq7obnMzpbunVtXepBmpTrnEKVXeVTZHOTvzJ+SbxhtmFLSL2uydDmQ1tfioczg7E38p4gRTI6hJ/YF0kocWtSAFV5lW5XvqD0OV8YlgC9pghxljg/RT8LnDLtIOp/WHneI6NOPmalOW7fuD6w9BccSzA99aihO15x5kahCSCwfGyDNzoo4qFRlXHByNNQVnLDJIuj/oUaYLusPpHWLkULao6m8UgNKTJBaRJLbgnUJKduJ3uwB0tMWJVxQr5KiC8WWvdrVmLOii5pI6H9TWAu7Gf9ZuRqcn08XH7yKeFeUYHYUsVWuSsiTFozT81tmkUYmVjvGx+lplSip16VejI9eKbbbKdiBvqXtAqs6VnIPubFUsDDhfI4l+j9ho6/+I2kPUu8INzjKWnuvQaSZ2HXwRahs8Ytage/+FstOkatWmk/4SktnNgHpSjWQSDZcejTMRLLHC/1IKq61RxumiW+hAtaoqCzTt8QZ/O/aH/tB5m7VA1yhn+n8AwbjCBb0+tbHxtdmZ6tuM7Kl5gMnibYf/WHYnNcQTFx7NpdUisxmvSj4nSrppI2u59SJmzmibWbEMi/DO4qlyTog0No3+X7hPQU56y4Gh0/7wKWvR5agRRe9YbX2IT3nMSL2Fj6fwUjMKpRZGxmDUtMJaE48u9/y8FxurcjHMcc9PuA44xGdDijnAtcmznYkQlKY7RdabIplJf4BOHMaCwcAITiKyhnPy7IBAa6B9seBingjJL4Ukx1Mv7l7fvJ8SgoKPvM1ObqrKA4zbmz83NyTjgHH7kE1EiTpJIa9RZJz/Be6S56GjXXookPUz74xmIRRv3xldABC3rLUgMKQQiydbU3IEj1oVdujDTLzHN012XBAfIML0gn8c7LVKmbtS+KYD7MHJ5xl5eFt5xQG24vTgvymzsrQHhl4GxqxQHvgFRn2UHU/Z/oCxnAZ7e4xmAyzfBhGz4okev60F0Lx591H0ouNQ2aPgDCe73GBOeSHMAOmg5FMnhyUlEqAx28wWwDj89vZ2ytOr1bCzHYrtjGKCByjVoq98wWCWE7MuW06eywMalQ4PsRb0wUiuo1RP8eEBYklfqFAzSAfAKq6TxaThULWePaXUZ0HIt5ij8EsAfpgNJ9RirAecP5hoLMLeBr2LrGRUhf79cZTikXDcFB0QLd//aGow4SDTqPAV4OXgTOB5eX4Z6Q97ICSuf7KCeuCUUHq4K/T/WX26qzENBXDGz03AVAQSEbceSozl8iXWxI2an3WKOtwfo262ViiAAjBNDaNvLGEHpxGUHKiqSrdJyyDGDMPhZrhBjnzZmdF8g2d2UNpx9peNRyUd8VcypDv/WRC0Bn2gi6vtVCxcbpxrYu8RcPmJqSwTNzBN0UnFEwU5A3FFq5nodfPmRk6t+HYqHQYSZltU+jAlZHx9GmzhB9k20fc4VObzxNjIWFXeAkUfpH0ADAznG7Dl8XmEW/KuUunek2Ie6Ce8PLugx2EMD/4l5aCfxedEAcZ1poxEFhh2ZJvKzRrtOo4BLRe7N7j3tpreZXbGY6EDwPEc4UgXaMGseP302Zfj9+dzBbZTAwj45y1m42faKOAFI3r19MLrn+ny8nqNLzX0csk/L39Zrdf4dLlcrJaLy+XlmpbXry7Xr1ZXi+vLJd502LFe/LpYUUvr5QR7FsslXayWy5+mdP0C347oVm5Go+9LXwHfxAK+","*✅ Le texte 'Informations complémentaires' a été trouvé à la page 8","*${text} = Renseignements médicaux, ${page} = 8","*Vérification du texte \"Renseignements médicaux\" à la page 8","*✅ Le texte 'Renseignements médicaux' a été trouvé à la page 8","*${text} = Conformité fiscale, ${page} = 11","*Vérification du texte \"Conformité fiscale\" à la page 11","eNqVV01T3EYQvftX9G2haldAiKsgp2xhiFNlcjCY+yANy7ikGXk+tnB+jW9hffYllaP+WF73SIvWu+tKToDU0x+v33sjZrMZXTgbtU2kn6JXJlKlqVbUqoWmkxOazWavPlhNwZWmW8Vuxe9/8y61mq5TTLqmt66ujF3QzZxm3726Mwi+vuNXR/Q+aRwOdNE9Vx4/XyP84u3s5PzknK6Vj2ZhP9Odi15TiZ5UGekXutF+aUo8qY22sXuutSQ9otuCjs9+PqOz41M6Pz/Hk6XRvy6kfCPVi/KRh3twvjHc+IMJpcL5yyfdtLUyqNO65AmPWu9aF5SNdFLQG710xlM1MXJWReMsVQlB2urEL1QIySuLtt7pnY91iCSgDkm0lNkLzkFpZqr13XPgJ4dT6r5QdClS4xqMPWXQAyDz3SqYSqNEGMYJ9Oh84ICbZEJAbQ5XNhCjpgJyrRaI4zxDGpuabuVd4PaQLZoHU+YxB4wO+hA+wcvw5j6pe7wABzDiAvO4RH/8foVe674+WIPQsk5BAJskm48qNBQYIN0oW2kJncwZK4YNabTlRqUUBuzxxnE9mnfdGZCpJ+suCrrQMWpqNKejMFFtW5tPYNqnNDE1P1gIKjlfq31wln95/BwkDOUb52VkBgI8OSyw1bAODf179OfMkkEc4WlsxVl4uXuWU22k0k/ad38xz+oe1+4bfmN0dM3haOeHqe67le1WWJdh/gYhRtN9bXhewMqAhqhiituLA6MMa4t7XpqKBUJvmCe18IRc97fUHrEejegavy3xWKWn3W1BdraCcwg0X6h8lMVMqS0wbtH/ndm3b6e7xTUVBo+OO7hT9zX7Q9MkC+gha9OAqZVRMUehBUhoin6pBRUpKl9lPXCzp8f0EZoP0qlr2ojdValC4pdC2L+iqluVtfJr8W9gOerEa+jUYye6r4yT/0gjnL4Wy9QsSP4JbVKAzUn0SJW7umvZEb0oFh1oC0/iZ1yioHmiex2csdPsXtsOJC0+cGtiZSpFLxQuE5cUoo1HDL06sZuhCstyKZZNHAaPAFb7TKignwo229CtQER5Nah64hooEDWONpilvXcMRKBb1gPTl4vaCXtnq+Q8PBkFw4sfbGwFHg6r4X3oAe3nuJ9McANxgJTTq7LUsn7xBfF/0zvP+lBBN4aWDiyybDEwmj/lLNZTmfByIre+JR4dR4BjVqASRLYYzEeemoUP29whCewnvNTGgwfczXwylwfZW8yQr4wfGa9kqPQSnQcl99qA9FpD2iuEMTlsXsjgV+JIgi0nK/nS4ifiwPOqMdaE2O/iARLEfSFiRsiglozDwfzq4hB1jUDEzh0Q77kuuwq46Tw778hUeoPvnjNakb2Zq/fKAlKiORigYdK2sCDVDFdcPdFPaE3wBI52AIX3+hFb5AtBYnO5rSvlw/dMyxNfXWT2bPg/GIRLAbD2q7xXctmwybIIdtcVwePFJawa8k4QSK7h7muzUAOpxj0Uw6dMtxpsrp7AIgo6fd1fvu8u5++n1MsnCwNcRnTFt4MBarz67Am5dcuZ7RrXLYUNGuVqaBcQwf5G6FmIRFxBvjymhI+V2A8vtyITceTfsDITU06NvQydVFu6WVtD/mwIoyxhIw2mL+iWCdV7jESviQz1ipGFMco85X6cxSfEPEc8fSEA2u4/zTSJp6LzgHtVmN7jIEEv/OXm/YJRHK4RufMz96b/S3kKxQwLeDpc2uj8EZ9M/IlYjyf/T58d6LPMiXd8WsgtGPdCO/yX4ONgfyF71FSM2xswo0WffJnAdvi+q3UZsVimRvEK/1fQlRH4R/9q/AtrzcsS","*✅ Le texte 'Conformité fiscale' a été trouvé à la page 11","*${text} = Compte-rendu de l'entretien de conseil dans le domaine de l'assurance vie, ${page} = 12","*Vérification du texte \"Compte-rendu de l'entretien de conseil dans le domaine de l'assurance vie\" à la page 12","eNqtV81u20YQvucp5iYJkBxZtgvLvlR1msSA7aS2EyCnYEWu5C2oXXqXFOwH6Hv0aLWX3nuL3qHP029mSYqyHSABEhiRxP2ZmW+++WY4GAzoxNlC25L0XeGVKSjVlCnK1VzT7ogGg8GLD1ZTcIlZr4r1itffeFfmms7LotQZvXVZauycriY0eLT00WDz+UdeekmXpcbhQCfrh9Tj8wDbT94Odse7YzpXvjBze08fXeE1JfBJJQUd0ZX2S5PgSWa0LdYPmZZLX9L1Dg0P9w/pcLhH4/EYT5ZG/zwX8wuxvpPc0HuvrS49pR0VQumVxVWff9w/6l64RR9W1ivLX16pQpNVJgS21Kczl6jMALUewxy0yTLt27F8/rHOfPmnT5cw76wkTGXwoe1hj7CF3GzmGcLcu9wFUxhs/5EA0btpZuaqutfYmfOL6he41UHsXufeBL1ltQsK7NBexb/MGcIKZZEMXhXbm89OJr0enclqjasiZBs/5hY0jYcDgjQ2Mbkq72i9ytarBcwHSstnrz2i//6AhybFJlORPYvrYNGxrOJO+H5b4lMW1qsQFzqoD23TiuWJK5faFyUzvW1CxwpjUlrFywi8Xgy8FNxigW+upO3nKZ6jKEOvcQOh8c6UXcG1/EiVBRt0TQIk1PxpFcRLFFYRgHiFHzNjW8g0dhYI7MYhqH4b0Y3RqQrRRZA9KTPCjXMpAbk0NaHwZlpWBMCpu2S9SiUN0WzOxc85ki2cqc2WxomlYszEjFfJDRIXkYSnNjQM65MyNhhCeh5nv7jPo5czyFygDHIWaP0nlVC3TXqENoq1BF9DovPCTDPdtmoRZsuNykFKvYviieiXKPsn3gBeeBmhxnaQUZnmsPyS03ohhSG8W5rICGMZwyZngMKkkZ6Inc8XepGHqnI2xGvnu8+OR6BLyA+CdD5ElJr7CYahCWmJQHIwuU5gpMiGGH1aMILV6YqXZFHpBas10oa1jsr9+iF8lVYk3UZzOQorUmdRtpwy7aFfVqOkQbh7HFuwWPARkKiCb66tF5Smyt5KxTUXtEGvRQAGCoNyU8brmnUiHH6pGl7WF9QOzrgbSpCd5/jRR9Y4PuDI4bK/0VcgJ6TiH46rgBOxXgH8OZ4au2RnOCGh+Dr5bkskeWYYeFUiMTZUnOAMwtLeWD1WSsUfS9ZCuSytBSoqSPfsatLboffOcOEZuOYLxV/V1PmUayHlrUUt0HBR9LrS10dSK0KpUKd5Zm5LMFFQNrPZeoX42Z5cwjDmRvi2p6ibS23ci3tcf7pXpbPeM328Z+p17wl1gysDQ2HnmdCyxaSZCRChKA2gkgvBTI10YFZhaFBmgmT8OAbAyYLQFgUL/ky6jTRnBr3Kf6e0z/YKzhIjgkYBjmBTldkQoitV98ocRiPUxUJXJhGeymrIpjogIbEfRcNwvY1qN/TqmuSvLU3in2nnnvUmdxYTVYXlgmcn28xx3CPEKuvFzNzhf8CJeHkPU7SIVIFM45oNWihahGnWD1wxmMVKKciNo1U0gM549rRTgehsK5i6/hin9Qq1FJtZh2k/U2UIIn1Jpnwswy6uQpp529O049oosriNeVbrH0+HKgwyaDn+Nu26EuMQudUaJDQUTDiUQCchFtHBVAYhyIeo8KwMfKjjkgI2RYWlnSDDsa8eP64A1UQtESOkBEBCuQpz2+rQ9eyQtgsGZZhnHAuPS1ssijOa0LfS+kSlXrcGEyFjLS+VV3HmEgLVTrFEbVpXhKVquFa677bGo8IHkT9oSEyCmknWChNEvcSlQqpRQoauYK5dzT16dRT2kpUMLwIixpw7IWgq/ufKxF3JjTMQ7GNYhIszZ5OaRgu3iMUol7T6Czxrx9Cv2mKd9diqc41+sf5LdAjoRGNGuGM090dVtqqlmafQPYN0ouO2HpA0IaDTjPdNhbnfddJ0kXpO6RYKRcqDx5e/6dely8onW76SQzANooFJOGAIssobF3MGqYohfPkXQo73iZmp52ocrAj+zDvGczufmQjpDKAg7d885Vcf33JsazW+JR1952vGd5+iK7wIxAn7aOv7qS3O0Hw+D3d3RsPRAXVr4HsnIoeD2BQ27yqPW2FdiZh8WD0e55Ebg4GcLE0aS2U0Ojw47NPpNb0/eTWhyclvH06vTq9P313Q7ng0pPPJ5fXpm4tPJ5OzyS+X7+j15OLiU5/gH/52x4f7/e19NBru7A6j88PDo9H+0einZ57tb58aD/nfeH/34OAF3urptbGxCpsX/f8B7GTuqg==","*✅ Le texte 'Compte-rendu de l'entretien de conseil dans le domaine de l'assurance vie' a été trouvé à la page 12","*${text} = Déclaration de contribuable (auto-certification EAR), ${page} = 13","*Vérification du texte \"Déclaration de contribuable (auto-certification EAR)\" à la page 13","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","*✅ Le texte 'Déclaration de contribuable (auto-certification EAR)' a été trouvé à la page 13","*${text} = Proposition pour une assurance sur la vie, ${page} = 14","*Vérification du texte \"Proposition pour une assurance sur la vie\" à la page 14","eNpdVF1P2zAUfedX3JepIJGQhIa1eVpVYJsEVUURmoT24DpusZTYwR8V/UUje9pvWP7YjpMK0KpKce71Pffc4+NEUURzrZxQnsSLM0w6KgVVjBq2FZSOKYqio6XRjbbSSa2o0d6QV4KYtd4wxQXhGSp2UlCWTfIJfb+n5fxyRjP+7OWh7laXciM5618OLXQlUa7+/qGl6dqd3vdwlVwbQcfn65MFMuUIRJSjleaya13XnpLSNQlHDWrCMoAdNt2J7pcn5mklu1fwrwQFjOXQaKH9TlSINe/z/KClMFYrJSxGNk5y2TAgAYNDF8Pc24Zh4q6FLHQGxkIJDA5+b0IgyvZ9MPSQtaB76Ywo6JaVDG8zUCpHIBpQChpndOXQgMudrAqady1GZ45JE7jWiLCKrY3u1VEhcM2U2tOdF/SY/iz6RQni8+61NHiOabGcnd1ozioJpYZN828UUTrNErDAfFsAXDIXCkkxaW1gXlCSxvin08k4zGD/ywJj0Z/cAHxsT+gxG7ChTi1tQQ9IlSFZ0Epwd5CGO8zWB0XdVHoPUg+YH1yZfyGh+FP3GpivoIN3ha3XumRftkb7RtTeeVHF/ImuopoFheDDjbA2OAjIPpxlAZNxxLQ00jpxDw27tnnSCpmrviWYFMnn6Ti/yPIsp689Nt324BtDN0xtvQgT4fhRG5YFvSUGv8OsXBsQbbQqB0mgLV1qXJf3BI4Ntil1DRPBZQDbsuoUAfgJCGXXbqQaboOwLsRVcBMALZxqg+HKPm1piwPvWsNC+IPD4iA7rUayoj3UI9yhyluJEe0pOe2DsKFEfTgsAGi5C7ej+w0zkkSTZ4/GNqb07HBjI5om4Tcdp3mOtyyJ0yTOEgiWTIosL9LzeAILRbRDRR5fxCk1lCcj1MRJQsdpknw6oTQ7wveCrmV/xT98Qv4BnS2NoA==","*✅ Le texte 'Proposition pour une assurance sur la vie' a été trouvé à la page 14","*${text} = Personnes participant au contrat, ${page} = 14","*Vérification du texte \"Personnes participant au contrat\" à la page 14","*✅ Le texte 'Personnes participant au contrat' a été trouvé à la page 14","*${text} = Prestations et Primes, ${page} = 15","*Vérification du texte \"Prestations et Primes\" à la page 15","eNp1lM9u2zgQxu99irkUdoBIlZSqdbWnbJOiBbKF0Qa5FHsYS7Q7AE2q/GPUb9Or+hp6sf0oJotggfXF1FD8Zr7fDFUUBb23JigTSf0MjiXQoEgzjXxQVLdUFMWLe8fG75ULngZnBX8qkN1pOXAQazzdS3Cqo2scGVbKBDdPeLwNHKiXk+iOPttjR1vETVp8iYq+1X8jvL1+dWd71hLmKYduOKhUg2Hxnk0PoS2f/X9Cn5fM+dzaX9C3Bke3yh3Fd/SA+JB2Ovqq+qCiQ1ncB5SSgygshu62OHKqbevsXnkPPcJLUWmtuvt50vM0frcmGTmO2p4h092xOUSVEo7s8EJadpSjNFokArreOqf8aM2Qa4UtugG2ZxtOEUca7FF60eA9TwfWlwiYkBSGedqLkWSRlA8pbpCMIOhJKw8lM0hmfwDTeXKcwnDpfXQpbZmQ0NeVaDqTgjMadfQCE/6Sgo1BZSXzDCQErJzQP5p/o6EkSPIjIrEv6dacrDzNhtXSLw5Gp8wj3qfEwImSHwcDc7J1ckSem3naRTiJqXYMWqCOqrqs67Kpmja1zsPkgnaRymxxSrMk+YAZDepm2aA1Lzz8xfNc7z9+WHJRYCd7Fhh4wIo/mVNiWND1vyX63KiTKJp/EfrM7mAUfT/vnMDi+uHTBdXUVPT6avX2qimrippVW1VpcSe7hHvpzQBjY/YHxD2nDojpeeR+GWhoHVgMre+2SfCKjlZ80q3rt2UL0XpT4o7lso/K+GX4mtUbbG+qxzi8LmFcAxcwL2POzfEnrmw/TwPALPk5HqARHksDaB4lsKa/7LDcqJFFpReSEO0iJIMkD3QC/Lyz/vPhywU6Azj7dBfAMLFjDKz3iXzqOZ+Xlqsn63+QT3OZBDIU6pWOUvRy+X8z0ryiptm0G3TlXZV+717XLT42YFPWVR6JatM1bVdflRsAK+iEE235pqxppLZaVbkb67qqXoJt8wIfKvqQ/Tz7dv0DaKazGQ==","*✅ Le texte 'Prestations et Primes' a été trouvé à la page 15","*${text} = Bénéficiaires, ${page} = 16","*Vérification du texte \"Bénéficiaires\" à la page 16","eNqVkk1OwzAQhfc9xduggtQY2yVV2iUI7mGlk2IUOZF/oh6HZXMOX4xxJUQRqkS98ozf+8Yzmqqq8DK4SC6BjtEbG7En9AajORDUBlVVLZ7z7PLc2dYa6yng1aE1oQgnSyv0SxNC8sa1BAoRYUih9TZy5NCZiZLHPmH05M7XH7m4QO3z3OZT+C5PPgzOEc7aPP+3DHGakYP7GKyLK+TPAu5Mir9UgaPOuHi1XDGOxrMgzwfTU7iKQmAaS6nQbnN1Pp/KPKk0w/kb/AHveebmLX8cfVGn45Uhr/5QBdaP0LqpG1TYynK2T6quOdJSKCm01DVks9P1Tq1FoyW/TOyoxUYojKjlkj1CStwrKe8eoPSCFwVv1pXeLnbnCzYC2Ds=","*✅ Le texte 'Bénéficiaires' a été trouvé à la page 16","*${text} = Déclarations de Fanny Calabro, ${page} = 17","*Vérification du texte \"Déclarations de Fanny Calabro\" à la page 17","eNqNVLty2zAQ7P0V12RkzZA0RVu27Ebj+FHGzqRJC1GwfB4QYABQE+drUoZ9mtT8seyRkiXH45moEQnw9nb3FkjTlK6cjdo2pL9HrzjSUpNRVKuVpskZpWl6cN21pVFeRXY2yP6tsvaZrpRRC+/osoy85ti1gULtPF50IB3Ja7MpUWtdkhl1LTrYlfZ01zB9cpbuBfRbo3+ka9cE8l27agx3v7yutI3UWHIN1aYJrBu/gQ9z+kpfGDuckNGHYQwAg7+LSfYvIAD6GoraEJZJmZoth0onIMU9PTyx0ZBlokqodGgE/qqJrnIL7ISEHrmuh6LKRZfQ2mE9gUdelY9NHLbkrQZreTTOrrpWUwCJtFKeLVYHJrCvdNVCRVnoWtO1zrgVa1GKph4ct35SDUMCINXghecgGtAocgmftJ/TIayqDXtaKhhdAlwFuCJig6izigH5vBnGw/gd64qMbuyaA6Y+WJcMgJBPkwKyOVD3k9bask96W7v2CVaJHJmP/J9Q0JWC1P7TvXHLwO7lY+kmiMhZQC7md92fOX1ulF3OEcNqwdoKUISkMD/OUHa53o5y09CKLZuGpwOvw8nsmJ6ycUIoL5FmRprhppXZvmYCVY0XN0uwOAaGt33aMG8LZI1sbe3p5W/sgeXPfaTrnQpZBhiK8DQ/EbIfuxYgD1zylvRy1FjdZwmz69MmvLfe1dpXykpkhm6wtW+0OydQIRAUWYKxVxq4YiOj3SPcD91QfK7x6Wi/6ZGY+gZipFYcUzYi7I3a+VQUXTNCG/bVCNTSVdA4WNBHVh4kmWa3Rwj2Shliu8R5xNCGOKmXTCM33gGcB1dGKgQZTbmn6FVCT4XPTdRhwwXayzhcE3BJ2uwWuAKwWoDFIU5gxZtAYrn7HcfvmP3ioCjBXPpgvBq6bAzR7dWWcr45/m9kZBHXBz9IXs4yOjmiophNZ5TSeS6/85PJdIq3Is8meVbkxZTy2UUxvZgcZ7Mix84aFdPsNJtQTdN8hJosz5H/PP8wxjE9wGVNt9xnbO/+/gtAkh2m","*✅ Le texte 'Déclarations de Fanny Calabro' a été trouvé à la page 17","*${text} = Activités sportives et relations avec l'étranger, ${page} = 17","*Vérification du texte \"Activités sportives et relations avec l'étranger\" à la page 17","*✅ Le texte 'Activités sportives et relations avec l'étranger' a été trouvé à la page 17","*${text} = Généralités, ${page} = 18","*Vérification du texte \"Généralités\" à la page 18","eNqVU8FO3DAQvfMVc6kAiYQkkGrhEkW0bJGgrVQJcR0cQ40SO43tCPVreiSc+wf5sT47y3YvPXSlaO3xzPOb98ZJktCF0U5qT/LZDawcNZJapp4fJeUrSpJkbz1Pep4GbpWbJ0tfvKLPRlPt+2F+saHgh5dtK0mwslZSxy03StL86qRNRuMtsbV+mKcDeVhRHdacp1SP8udy3MzT0/yLrPGdCoCW+sH0xiqnjMbG+CFGBbgO7JCyHxFZC0SxCJRHXMlvnDytB+N7STfegRzd4nB9c0vf6uqOipQ+bqkZT7wlMk9oESh0H3t+UELiLq8lCEnrOPAJFUuMvRvQrgQBWdEd1Sl1CiqxQvi6rqm+omveiHOlG9npICE9oR8NOecX5AFtkLAAmEoL7lnEHKj6yEoHTPF9/t0FP74GHQIcdcaph4o+BOlZNwTx4qI62W3NKefbSAZ6Ba7/oyDsNB3GQKtohxrnSf5Vi+IFCC+QLNxRkE2A4WJgXuBvQDH2nVH2KNSJXSJb8IbhMRS69265VosWilKU+I1kIAfrTuPYiM3E7cJUdPHpcvttpUIK97DEP4cpE2jtH4kBLRphoxMj/GmCE0g3XYcDQp+Jau3xkrsZFSFk7+JkA7g8pqJYlXg2dJaF39lpXpbYFVmaZ2mRFSVlq/OiPM9P0lWR4WRERZm+T3Pqqcz2UZNmGR3kWfbuECLu4QHSJeYAwuy8yT8tD1D7","*✅ Le texte 'Généralités' a été trouvé à la page 18","*${text} = Renseignements médicaux, ${page} = 19","*Vérification du texte \"Renseignements médicaux\" à la page 19","eNp9VctyGzcQvPsr5pISVcVdLymtLPGicl5HJZErLl9B7JCEswts8GDR/pocxZzzB/tj6QGfspSoSiotMJjp6Wk0iqKgH5yNbBPxJnplIjVMraJeLZkmd1QUxZtHtoHN0nLHNgbqhm1jtEobenCWfkkGKXyfWraaZ/TRRc8UlWlbJrakuxlN3lX79d6ZJsjyH8sZ1TVNSvopcijWLgVSOibGMSlDLpFa89fdzrCNw3ZMKpF2yQdgDFTjr7dmePL4UNYOWw5jSW2sVr3SBkekGXS1BhpqklfI27dJztM1Be6UsRzuP9G0JFXSr37YBtQ+VJUq0bs0bznsaQlIgbQAJ5th2P6ZEWP7Ilk0oE2DBOP8ydSpVjWGc3heMHZhfJeRaWeXw9aaqFoGgrmUZ3soDSTL1ObmMhtSbc97HsI9jVYOmYLkQYea+2icBUU2mpUJUXXGGoC7pE90dU4yCMpzPrIcZNXNA/u1khyHOoCFs9cl/Q7gKxd6gWrCLmZPAG8EDujv5qlV0RmZRQCiwrSBenSxFh4VQoSkyRRrTq9AO9pxQI88w9+CjXaM58gLFaOMQTiXkaQ2qigUH8odFQji6pLen2RB+j+VcVITKJOcGAJm1ocveuXiath61XOKPN4tGSV6Bb5dQOuWSQi5yUp5nsG7BYcAWiy3z3XSA1YmCjHzdnjq8K8L2HHKR6PBWWYMVboUDp9CO+SAexlc153EKHmt0S5CtDTqlQf93PUtLp02S+U5Cvjdv7gIxdniGq1hKepLSf5bcuaeHuae334u371SCb9e+g1HocfUD9uFUXL/sQYRnehshu3n4a/MCbJgXmcDr14ZBWFqtyVQKNucpeHFgmEAYG2dreJ48MD2C3X+qKARjgQ5Q3MzqiblZFpOq+kVFfTRBIicOt5FQySQ41PmUe5szsPa2PvvMSPcGPoQuV8pUPt4kNzsfR/5wXXjrGTrOimmGrQSAC8dU0hCOlcWf6WVmpuTm93TiyoFPSbeT7UxGzFPuq7H8Ny6og/o9C4rbf5S3q+Seq5v3Ghw6Q+3e7Hwx1GJS2mFWv5bj0I/4QukCY0iwjfGrdVBkmMp3Rg1H55ETc8PnhvZ/yW1MBhOmxchLBe+h5xZTNosOUSz+DYKxglxGE7hRQ28PJ2zAnOnVooOtxhvhYjoEDTq2GsjuzJKbeB2l5DhpCrz0wKa8L4N2xH8UuS9EfvcfWYtg7XV8E92QNmX8rrdGSyNoP0W1rS3YKAzdi1NLLNgw8kE4HO4PkIWisrZIBh0STdvaTq9rW8hirtKfu6uJ3gcC5pWJSBC0TVVt7NpPZtclbfTCjtrnKjLm3JCPdXVBc6UVUWjSVV9dwmffYN3m36GNKXj01P+LyBv6KU=","*✅ Le texte 'Renseignements médicaux' a été trouvé à la page 19","*${text} = Origine/Provenance des fonds, ${page} = 21","*Vérification du texte \"Origine/Provenance des fonds\" à la page 21","*--- Contenu extrait de la page 21 ---\nOrigine/Provenance des fonds Oui Non D'où proviennent les fonds qui vont servir à payer les primes? (cocher/compléter ce qui convient): X Autre (préciser):Revenus de l'activité professionnelle Epargne personnelle X Revenus/fortune du conjoint X Gains de loterie X Produit d'une vente immobilière X Dons/Héritage X 8/ 22858 - 90000094155 - 20.10.2025 08:25:13.820 - v 225.6.1 p 50'000.00 (100%) 12\n--- Fin de page 21 ---","*✅ Le texte 'Origine/Provenance des fonds' a été trouvé à la page 21","*${text} = Identification du proposant et déclaration de l'ayant droit économique, ${page} = 22","*Vérification du texte \"Identification du proposant et déclaration de l'ayant droit économique\" à la page 22","eNqNVstu20YU3ecrLgIUogBRouSosLUzEiRtERcBAgTdjsmRfAtyhprhCFG/Jsuq6/4Bf6znzlAPJ7Vhb+R53Ne5555hnuf01ppOm0D6a+cUd1RpqhW1aqNpsaA8z1/9WmnT8ZpL1bE1VAVqnW2tV6YjDYP+UNbKDYewHqm9HFXOwh0OrbENb4OmW3K6aWt2xE3bH8Rkpxs4J88xqONGUzDxsg2y5W2DrUr7dOglQMlmS8qY/oA1vHvECOLKU7bHRoOrnmos16gomuCfUvIzMdyYtEfMIDmwDk5T/43e/vKe5ksqimKaU9ZyzdrR1f1YEtGGSgVHIxt22nViUY2CibE6SU9AaPt/I3pDohkb2dSmUk2sEbh1+1anK/1hZ4FSqSOCgRp0QUCDe5QzntJzoL97MeLbMOJ6putax5KfvDihcoQLef8tr9glBiATAUywqRXuiBPVtsp1rLEPNxFiayqPOEyVRQuw2//TwUMqxJMK9MHZgLrvQgcn9IU1fbj7Qp9vJcGnU69OzmPm54Rm3pbcH7r+gBbyDtZ6Rb/bZhJhhbl0TBoPcOSqqnH+TqU+Gex7wX0mrID7CCLs46+qGW4zP17RbeW09+L50+2EalumMwRR+0ipCnmWDN9/fFKOPKjKG6O6gU3Id81D2wBD7L8tgxBhIkVvIutt8GKFSoYhAsI7i/lw2gCJDqansgF/k0AH7eIhKC3QZZfTOEPtHXehVtJGhF8DdfccUcfCwBR1J/OwZgHWmlmNySCONExYO6nqXvlEfthz/3cpi/MluwZjOVJlp2p1X4NZDQb6ZPJgO7txqn3gyPxUPfYFQvTrlPoES+5WJEYlKPcozATbMEF7Wuu6tNKuSaMO1v1pg5tcmoJn/WHDHTdpZgDSIxvAWQUBDISCV8p+s5heJwet5B5mwsZjAz1BbWr2kSnUWgFmSO44rxjgPIqavtRK8DiCcJys9mHvj1onB2diIzrvuIpDtyKQVAA58cs63jDIqofhj2SSERQJtWV/QJMjCb/LaiLTeK/8UeOlGUOFaePHhr6gisY6SeWHGqrzHb86Py+YTb1h3yV6lqLvDkEzFBmFQNN8AZ8cpaNRX7kJTRRhFaLN0ARoxVamv44TpdggT4Eyk3xH4EZwSV6RLqCQAYj5YzoPYNvG6DG9hoGPz0KcFrkDnoj3uK6t81Gj/q/8U52vhcdHFP2AoX8EYtw/QnHqelLNVoeomk4fhUK79PAdcYyNBH2VqwSxp9Q0IngaqmeIkgT3pUTxFzTxoPXHi5fhrF/6JGATeSy3IallUpkBukxHqWmhbaIs1UWTMijag/6LSh0xwTjuWN7pCX3E+5zUezW/WRR0J8/PxuxpUUznxXRRLPBkX68Wb1ZXi8+nui9fyxXdzPAlc728BplvCvm7eTNfLrH6zsdyNb+aXiNITjtYLKc/T+fU0rIYyUdBUVA2L4qfxuDnK3wW0XuOj+/Fl9J/tN94Qw==","*✅ Le texte 'Identification du proposant et déclaration de l'ayant droit économique' a été trouvé à la page 22","*${text} = Observations / remarques, ${page} = 23","*Vérification du texte \"Observations / remarques\" à la page 23","*--- Contenu extrait de la page 23 ---\nObservations / remarques 10/ 22858 - 90000094155 - 20.10.2025 08:25:13.820 - v 225.6.1 p 50'000.00 (100%) 12\n--- Fin de page 23 ---","*✅ Le texte 'Observations / remarques' a été trouvé à la page 23","*${text} = Protection des données et dispositions finales, ${page} = 24","*Vérification du texte \"Protection des données et dispositions finales\" à la page 24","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","*✅ Le texte 'Protection des données et dispositions finales' a été trouvé à la page 24","*${text} = Conditions d'assurances, ${page} = 25","*Vérification du texte \"Conditions d'assurances\" à la page 25","eNqFVUFy00AQvPOKuVBKqmyxUiJIfDMOSTllIEWo3NfSxmxK2hUrrSvc+AMf4AbiG/oJL6Fn5VSUEIpcnJV2Znq6e0bT6ZQW1rTKeFK3rZO6pUJRKamWG0VpRtPp9BluFLrV1jRURLJpvJMmVw0tzuaUpEKkNKU3ww0SSSyyOBXpAY3CNn1n+s7JElG19Y7K+zzU8FnSViuKrqTTcmm2qmkjZL1a0uICRUQmXv23SC1dq3Nf6v6nQx1Z16XO5ZprSn9LI+C5reqy7yplWqn5LliQbd9trNM4ncwntLqY0Ifl2YSWF6RaWizpUm+MbD1fP1eUKxS7BmS5tdqFjE43VKIdxTzh1mePLgKyz15TFYFn6juUAQVN36lmsgt2fVejDc/UV9IE/Mhorq2rFPXfAzugT3MswBR9l5fS3dV2qv/hyRsoqNAXdxTq50/yP/m7e6R8xN1I5phWimqnjIJMo+ccxT5RrrHGBJjhnXKUTOitLCSwn0pjvoDbUq6dpRPZqhmlIk4Ei5eROJqlh7PkeKWVn1FynAoEAsgGQSdDkzIIjlrNHf3BoBHsCTrPB54081RF/a8Wr3WBN5AGXElfu/4n2vHowIJ1iRjkuuMNPGiWrFDhQRHpwPlQcxBNG9C1RreGtpDc76ozWwg8zHbjsrKarvuuGEi+szR+tkqXZeCLJQEyp9goDzmmvdXlfD+m80i2LUwDNrsN8rBEbCNiD0OCRoGE8JSPANjQvamuMVdGs9dHzTIQOKPxdW0dnIN6GIjAQY5JaDROrPADt4wnh903AjpkhnlHhcFjaOhBYfBVSc1TiUewVExvmFJZBhMz061yFRjTg19HNazyW8c5wqZYfqSLxcmc5jn3GxBO6Gak+yBmmI8gehkNDgh1xpB2EzU4P6wEuy71Ru42G/xmfckXB0lLSBp0VLRmBT/pEAekLnhvb/V6vn/vpq0P44ABYq1HGLBTNtqwKwrmzBvGXmNzQGi6sUwEU1dYqKFcTO/hu99fvz2Yk1ezTMySg0cjMozNP6YqTS6fmJjJU3zSO1uFJYBFZPDvaMDkl+AiZOo7TGj6gtL0KDvCwjwW/Hd8mGT4SDwunwFsfASsU9oiIotfxgnVlIkIMbEQtJcI8XwfCZ/hA0On2nDR0TfnD+hcWsY=","*✅ Le texte 'Conditions d'assurances' a été trouvé à la page 25","*${text} = Signatures, ${page} = 25","*Vérification du texte \"Signatures\" à la page 25","*✅ Le texte 'Signatures' a été trouvé à la page 25","*${text} = Déclaration et signature de l'agent, ${page} = 25","*Vérification du texte \"Déclaration et signature de l'agent\" à la page 25","*✅ Le texte 'Déclaration et signature de l'agent' a été trouvé à la page 25","*${text} = Choix du plan d'investissement, ${page} = 26","*Vérification du texte \"Choix du plan d'investissement\" à la page 26","eNqtVk1vGzcQvedXDHKRDViy5NitlUvrCnFToG7TODV6K6hdSmLAJTf8EOwc+0t6tHrurcf9Qf0LfUPu6stWTrUNeJcznJk373G4/X6fJtYEaSLJ++CEClRK0oJqMZd09hX1+/0XvxpJ3haqWYVmxfbvnY21pJsYotT01upSmTndXlF/z3Sn4Hxzx6ZTeh8lNnuaNI+lw/8LuE/e9kfj0ZhuhAtqbh7ozgYnqUBNogj0mm6lW6oCK1pJE5pHLVPQU/owoOHl+SVdDl/ReDzGylLJb+cpfZWyD4oFvWMYo9NzeuekkdFR2RPeRycMYv7+//3Q0U+2OqHaNSvDD6UIkoxQ3nOmY/pxK+2dcEr8YJbSB2ywtfWSah29Qn0eT8J4lKmSAwLICsBJLGVBpZrNmhWQBLQPqWruWlAWGxDFq6nGOqzoYARnyWGOh7lA5oC2ybBraJPAYGhmTemZXVRQpKQD+uCs8ltp/TNekIbpgDQrrgRtTgpyHLnsPck26FheWHXfxjJPIR9BbwJaekWF6gu09tEfU2kh0eYv3i5nM1mECEnm6gvuBIdbpuioaKb0TlgU1gU92wp6Qlp+YrkyIyUcpKuUQVyfkUwFGCojwcdzDvCK+HhDpui5GrQdWRQfj+ZPcrKqtdrkGm3lGtBE7gUSuWXTmM7eEp1WMyWRGR0CcQVUz141t9gpPoE9JnEjKAifNAySk/MJ49bvkVRYrdEtNWMNsAUYZeA+CWW8YphOFraqhIF2UyOR5QAzohR1i3VpPU2ltwhykl7akgECGxjoPgPInwnyKsScaqYMgCjGOaBbdXiIHL3Ew8tjAvxS+XxyhH/KTdn8kwrNTJyQBHjexI12Iu1J1K0ho92H0W4676VGuRA82alW81y9blZzoVH5m5bt1/TLTjVJRocFuREMeMuOT2YVJgg62YH0CKmWIo0BwziEAgI+hggGRBwAIzbxYacfE++7ejj5EgedMVhAyxITkUAo8p+0esnqT8fwvma2JbutuS0S9jz9siS7zH4jRT9IqHiQAROeZtgCVKR7XHXWKZSFPa1cmQ4eKEuhIyj7wkEf0NUx/dxi3x5CCLuwTn3Oo2JzQEZMWh4BOX3aCNrRlFrozVzZU8c39O8fj7heUgLUVPFBSjepTJY3aIWtlIeJ+6CquvkbgNiEmxeBQmxNebQmrclujPZE8SkqrzYnUtt5TswRriqLIevSUF881DYsmkdmJiXOgF2OhJ3SzES7732zEjrVxKp3lpuNFkPYBj2wEXwHLgIwPMvtDLVWU3DMbQhQKzMCyj730zFqW+LI890llhaPeSgkfxuLBVKlacEdXHMhiiJWUfPkOsXgqFVAo3NDK54ovPuCOCYv5YvtghkcDderfHOyX7v03TFNRC2KbhZ3R4EbnBXscaGsqc4FObnkLyBhDK9PXQz7VUzeXtPXF73hcLhVytYiauK30XD4jE9eHa2dLjZOXfXb6+epPL7K083Kh1hjkqqSMXk6gtTA3FLmwx5dIL6wMCJyzR8jUPZgG4EOnQYQ9OIZ2Y75rDP7zu53Hc4POHQ1P2ef5Cs9HhilE2yYOkvXaPUDPv+GowH+RuPLc/ot/77AByddZ+FsfYP+B7IC/Oc=","*✅ Le texte 'Choix du plan d'investissement' a été trouvé à la page 26","*${text} = Principales caractéristiques et principaux risques de placement collectifs de capitaux, ${page} = 30","*Vérification du texte \"Principales caractéristiques et principaux risques de placement collectifs de capitaux\" à la page 30","eNqNVs1uIzcMvu9T8OYWsJ0EaYF499AuUrS7QAMsmm7u8oxsa6GRJvoxnOfoC+wxbh+htw76Xv1IjceOawM52RYp8uPHj5Qnkwndepe0y6Q3KSiTqNZkFbVqqen6kiaTyZvPTlP0lem2qduy/Zfgc6vpLqesLX3wtjZuSffvaXJkejBwvntg0wX9ljUuR7rtnuuAz+/hfvthcjW7mtGdCsks3RM9+BQ0VcCkqkRv6V6HtalwYo12qXu2WoJe0O9Turz57oZuLq9pNpvhZG30j0tJ30j2abWiT1zG1cU1vac2+NZHho9wta9yg4D8Mz65tOqeo6bbcwbw4XOgeZbztc+RjFv40OhAEQaLcioVALnbBhOTecw40UkMOJCfDIDr7r5Sdri/1nCMUe/SraX0btuqsATjtXKRHVurquJTeWt1lcxizO6NcqZ75htfC6JWA0/iGLDWJqJawGPGQadTSKVchV8xLxYG35Pu2UgAE1ModS+Mg5vBTbVWBdhCGQQF89XKm80eKpA5qkfHlTBudlZ1gWJHKoIkTk4PKhj1US5M6VcASAw60j9/7euM+0Jh+JtphHnhXS1493zAFiEU7pN3TwgzPd9BENqGbhthwDcVXzCoNyuVUcJaU/KZeXlVQ41bwSqIS0//j3FKHy1pR5waqOR6t7XdthTaBgOuW5U3455TtCpqg/IDx8QgHggfZWBSuSnScum0tNkk412RqOAnhidnPiMAOF+YSslB5Zu2Ty9djT6vMPXdVpd+nO4Cy0S1JgnQxzxC9EklaajiH/TD6y6XfrEkVdv6IH6QnkkZ/KAtRa57QeUQS1ndn1ytqhvj0A1mk1lFMU3uC2fFobaki6Y5bXCQceQWDMPBumAcL1Pgxrzbum4LmnBlDBfCMlxrtuWzE3hQLjhe9vI3fA2EM0buBgMd0u0nas5SiCiAZfs68g5qYPWWWUf0f//Ia9ECZ+aowI6OLo0+Gpi3O4VmaD9UUC81HmWLFMa9EQEhe2gl7k783JqlEqfhbMjBUtsdmqbxc2OZ9fF+GBooj8eM5a6b/iuEWRwgBIsgqtfFWezKYlU4xUMqhPE6jS1YylJPCfbNYzYgG+Oy7DcW9IaAwjl7fMuJcR7gYYfNO2QZY8YspgRzh1QZMb7kYGouckiC1rNQHIvHlYXg51/6dvGG4MfCmlQuHZawj/AkWsUekesHnVc5eRxDO68XRV5zcHDr6kMVyPPEaHnkGFS/a1A9tDjmPt9nLmLMhJxYr4W7Sp5SXmNxpJb8/2CU3cAr/Jjo0eE8jTlbDbGIigbqe27mygkxeOd4cbGopJ0nALQ2ixxrUahlr8iibbAVzQRqifIQW7gJCi7a5s2LjPw8MROy/eIOL4vLLBa77Y0iyx4YnVzi9A5JmDSAR2vKi69Yqrk6Fsk+wgF98iAHD/KiMD6lT0Mzzrwz+5dheG6OmnNSDT+devze4E8c/WykFQf/6/4DEBLHoA==","*✅ Le texte 'Principales caractéristiques et principaux risques de placement collectifs de capitaux' a été trouvé à la page 30","*Get Length","*<p>Returns and logs the length of the given item as an integer.\x3c/p>","*${failures}","*${nb_failures}","*Length is 0.","*${nb_failures} = 0","*${nb_failures} &gt; 0","*Catenate","*<p>Catenates the given items together and returns the resulted string.\x3c/p>","*SEPARATOR=\\n    @{failures}","*${failure_summary}","*Fail","*<p>Fails the test with the given message and optionally alters its tags.\x3c/p>","*${nb_failures} contrôle(s) en échec:\\n${failure_summary}"]);
+window.output["strings"] = window.output["strings"].concat(["*","*Check Pdf Text","*c:\\Users\\david.nowak\\VSCode Projects\\pdf_checker\\tests\\check_pdf_text.robot","eNqzSVTIKEpNs1VKy8xJtdLX13e20g8tTi0q1k9JLMtM0cvLL0/M1g8Lds5PSVU1Mggoys9KTS4p1i9ISYtPzkhNzk4t0i9JLQaKgHnxIPGS1IoSvaL8pPwSJTuaGGujn2gHAJQeQkI=","*Vérifier Plusieurs Textes sur Plusieurs Pages","*<p>Vérifie que chaque texte attendu est présent à la page indiquée du PDF\x3c/p>","*Create List","*BuiltIn","*<p>Returns a list containing given items.\x3c/p>","*@{failures}","*@{failures} = [ ]","*${text} | ${page} IN [ @{TEXTS_AND_PAGES} ]","*${text} = VariaInvest - Assurance vie épargne à primes périodiques, ${page} = 1","*Log","*<p>Logs the given message with the given level.\x3c/p>","*Vérification du texte \"${text}\" à la page ${page}","*Vérification du texte \"VariaInvest - Assurance vie épargne à primes périodiques\" à la page 1","*Run Keyword And Return Status","*<p>Runs the given keyword with given arguments and returns the status as a Boolean value.\x3c/p>","*Text Should Be On Page, ${PDF_PATH}, ${page}, ${text}","*${status}","*Text Should Be On Page","*PDFKeywords","*${PDF_PATH}, ${page}, ${text}","eNqVVctu40YQvO9X9CWQDUhakjYTyTdBzhoCvIiQDXQfkSN5gtEMPQ9i929ytHLabwh/LNVDWabj3QQxDIgc9quqq3smkwktrQnSRJKfgxMqUC1JC2rEXlJOk8nk3cL76GR0dOdsbCR9jCFKTRsl6e7jhj4t1tJ5a4wkwZbdESaiFgdJH4QxX2gptNg6SxeU5VP85/PZNb2n64KE8XhYL/JL+iRdqypJlT0clPeK4x2kCWP6NUrU5GnZPdUOvyUCekmN9UFoOaZ8ns+R0AW1R7JXNQKal0pr6Wj1G62XtwtaVI9ReRWQgH7Z7Zyk7hjEVgOMlrQRWtUqdEcqsmmeT4usKOlWBFQwkrudDAzhfN5jLbKEo7eStFOGrmCUwei65DBZb74RTomVaaUPNKFEqjBA3CquoRFuDwa7P6hx6gCYTXd0ytbqMeJljUyt/ZLstdqi6our7eUJgPnrK80z/ptf5yXqkr5yqkkQuZkjcc6F2KZSDXij+8HxsLSLzeqSGukOACsiPKTh3tcDcwT13CnjgwLNjiIq91bH55TNoNxD96cWJiQbNBdtwxvzeca8FwgbwILsrc4fVKoIH2ommDWAD8Enlq2p00OjRZWEMqUlJ7Z1hIZtIiZ5QJuNrIJCKLYHHLRb6dTkRkdPNtLBKiTojlq26OgY6DSA6BQdgEanQrxPmah6sJAQF5Ns3jKECDjAFG1ZqUwXwqG2ndKvokXHVYdwmpxTi5g7YJAGpQXA6DlpkRmS5oSsde5iolvEzxjdqjvWMPB94rfcjlHNY+/uR+J3BJbJE8VjjDiQJwwGkDusA2rBGpjwrEeOVj10x771kfuORYHBhOuJ2cQK6q1Ez7GoHgTU03LfA0tpzCyDMl4sb5ZFjfiY7R76QQQ+7Tv6MiQnPnlWHiOGdKfgeUP34juaepHOa3U7qbunVv5zLl7HZd17mSTHSbVVz/nx0/JCOY2Bf+mbn9JKM7d7XqGjaIY9HVSfpHzuxbflA/umsS5w68kp/5g2IDMXngMkqSOrh4AHsLV1sB5BZr1GeaC+J+K09v99Mv/vAOJM9VoaoMHmvltQXmRZgb33c2+RroKSF+PV0G3fHQ32HvYTUtkk5W+yOBr0dISomxUt10iSldlP/5mkn5+oVffE94loGq0qXAH8jJEYFM6s6F6MQrEtbkuBxbG3TuHtdjGm+zVuqNXdmFZr3l/LFeXvqShm5QzGw608ocFdkM1uivImv5rOcHtMqIVHOf1xmlNDZTaCzzTL6CLPsh8uafYOlzB9UP1mPV/LfwN8acIH","*${status} = True","*not ${status}","*Set Variable","*<p>Returns the given values which can then be assigned to a variables.\x3c/p>","*❌ Le texte '${text}' n'a pas été trouvé à la page ${page}","*${error_msg}","*${error_msg}, level=WARN","*Append To List","*Collections","*<p>Adds <code>values\x3c/code> to the end of <code>list\x3c/code>.\x3c/p>","*${failures}, ${error_msg}","*✅ Le texte '${text}' a été trouvé à la page ${page}","*✅ Le texte 'VariaInvest - Assurance vie épargne à primes périodiques' a été trouvé à la page 1","*${text} = Prévoyance libre (3b), ${page} = 1","*Vérification du texte \"Prévoyance libre (3b)\" à la page 1","*✅ Le texte 'Prévoyance libre (3b)' a été trouvé à la page 1","*${text} = Description de l'assurance principale, ${page} = 1","*Vérification du texte \"Description de l'assurance principale\" à la page 1","*✅ Le texte 'Description de l'assurance principale' a été trouvé à la page 1","*${text} = Conditions d'assurances, ${page} = 1","*Vérification du texte \"Conditions d'assurances\" à la page 1","*✅ Le texte 'Conditions d'assurances' a été trouvé à la page 1","*${text} = CGA 12002 - Edition 01.05.2023, ${page} = 1","*Vérification du texte \"CGA 12002 - Edition 01.05.2023\" à la page 1","*✅ Le texte 'CGA 12002 - Edition 01.05.2023' a été trouvé à la page 1","*${text} = CPA 10507 - Edition 01.05.2023, ${page} = 1","*Vérification du texte \"CPA 10507 - Edition 01.05.2023\" à la page 1","*✅ Le texte 'CPA 10507 - Edition 01.05.2023' a été trouvé à la page 1","*${text} = Prestations assurées, ${page} = 2","*Vérification du texte \"Prestations assurées\" à la page 2","eNqlVstu3EYQvPsr+mLQNnYZkitKa90CxUIEKMACAXwfkbPSCNwZah6E9Dc5ep1PyM38MVfP7FNWEgXZC5fz6K6uru7mdDqlC6O91IHko7dCeWoldYJ6cSupoul0+mZhpfPCK6MdCeeCHdfS0cKqlSShdZBdJ2l/iH7mM0I3knqrdKN6gf39Ip7sYFCSvv1Jn4VV4koPuE3f/qIpfb6iC9ErLzqSmhrhGBAfhpGizMsyr4qTmhpj4bE3uhXa0/gHddm47oW91QDVNGEVOsDEMe288gH/J+RkB3iw03dCU5up6FY5J1cSRpo7o5yasL9zAPm0sXYrgNsDwO+ZuDfBb+ixXnFoMWIRHkFfM65b2HEI2wxSMy7mco9ra2kCCw+JtgHhyz0wBxsaS4ZvWqnbhMzKmKE9pg1yyRQxlEjSEmTEPwiviRcX1tzLJmUu+ZjtXbgjHx/O6eLXSzqZZWezKi8K+mVcL8VgrLjpmA/erLOz05L3fjNPcJwW51l9csKLl89Ol2VWl7O/MVU8N1O8ZIIX+VlldREP/KiMdlw34xcIc2C+jzVyTmVRvn2WhANx3Af3EDIRCGm11IatsQlks+ptSuEL+SN5tPzKZOSvF9ArMOb0ga5RhvJRrvpORleN6JrQAU+rHqB4R42athKF55Dn3jiWElcf1ujuqTf+DobYhp9Qb1JZRlzyGWeHEf4Y2GRntDVax+Zwp5w3FigSsJWwzd24ziPiXtqlsSvuBXhBQ4k34MWhEfECBR1jaISXG8NHd5bBB9R+LFRnLPiEH2IOBnSaYBHQcsmyH9j7f84TnIWBn+NXb/nWclyjSNklmYBY+/07560/KLIt9fKA+5yuomAHEakYv6JtIo8a8JBW9vxPUlgqjaAiLuG9VKwjZnEFsgQfeCnbkcn2ZXVEOg86OrQceef8O4kDN8Fzb+y64BA/RJGZ5dJKDuM4TZtyiCZEaAL2zE2nblMc6LyYJ41PfY7viRDnC6hIzELJbVBebmRxQCN2vACCSGR7kFgnyVuT0oPG7w4Ui1nyaTBdiM4P70Qpi9342cnhXxoiTyNmTYJ12jCwG2Iudgjg45NCsRSu1Q10kWJHenuhkpnEN2al23UtDJ5G9KJRflyzj1uhoiKhLdCRCqYTLYKC3toM3UC1UQC95VaH8gBBnVC8B3Q63ZlBEwpVsesY+06Yp358ltfF/4U5pesFXUKUutlePKJ3wcVhULzxVhqp3M6jbcINlwRRlfO8rA++IkSnuBMwqC3wqoauaIa3IjX0dxvV043A2e2XRP+Sy/cYGqeIeF5s1BVD22j3iWcMR8hTo4nzmMrxi+V2AD0fTJGqzqn6iapqXs8R+8eCfx9PyrrGW1UkZMBZzM+r+hzjbl4V2Blwo85P85J6qousSNPrXVkUb9/T/A2+qpjDVPzb76zvulVumw==","*✅ Le texte 'Prestations assurées' a été trouvé à la page 2","*${text} = Financement de l'assurance, ${page} = 2","*Vérification du texte \"Financement de l'assurance\" à la page 2","*✅ Le texte 'Financement de l'assurance' a été trouvé à la page 2","*${text} = 218.15, ${page} = 2","*Vérification du texte \"218.15\" à la page 2","*✅ Le texte '218.15' a été trouvé à la page 2","*${text} = 2'617.80, ${page} = 2","*Vérification du texte \"2'617.80\" à la page 2","*✅ Le texte '2'617.80' a été trouvé à la page 2","*${text} = Répartition de la prime d'épargne, ${page} = 3","*Vérification du texte \"Répartition de la prime d'épargne\" à la page 3","eNqNVMFO20AQvfMVc0EBKXad0FQhN0RbhAQSKlLuw3oTVnK8Zsdr0b/pEbef0Bv+sb7dxCFpq7SRYtme2Tdv3rxxkiR0actal570c+3Y1JRrKpgqXmo6oyRJjr50bcWuNrWxZR91ZqUpH8TIstR0VzBiA1M2Wmojole6rGlEJ/ddq7wzddee0ux/kJR1Tktly5yBwJ6qv0KrR2vEEJKECg0YuzDFXpp3KX3agC7ZAc1oGmUZHW9fb5I16ZICMQmkFigdb1BYxWLhyF3grUzFkTv7Z+ilujZHWOjmjf62Um5LPObOQtLuG3k8dG2DdK+LQPgA3hDCPK3TcKrSvka6UPe9djsFFObmWK3xAs2UbrRACbQUUWWbK/TkDQkOUEhErOxavM0xHOuLoGc+ePxa2fqxexEdu1dcKF8AzgdOWlK68CIG3KwTsIPqQq5rxRcoJyQDbroXF7CqwgstuLGOH4pYPAwI3fshkGVXucApMUWksuQl4IIydOWsrzTd+tAdzdHt1e2c7i/o5PVHvH39eRrapdI0Gh7pPXtgRlAl9mtwGcI+QWHiKMQw1gTAR+O06s2JMrHEChSDFYMmuq5/H51oemBcxLsoyU7J4EYY32FwUT4VTHCQZDkINFlhCUATyda79ZbolQnqbhgDmgUVuVRgDwBdodCWw9Zo0rOH0r6qiq4N82e0KdRoJ0FveF/ZVR/bW8uFeY7FNku2dhx8dmvzfqI0g1MqU3NhZCMISPg1ZhDLuqjerhI3f3pglw37ZWS5GcSepdPdXTuwvmW/gGFx9pbwkP7pRS/qWkqmBuiw3Jyd4etYDtajhObXtM2VXf3W2l7iz2/xnk2Qt+fC/7ZDSmfvaDyeTqaoeJ6F3/n70WSCp3GWjrJ0nI0nlE1n48lsdJZOxxkiDU5M0g/piCqaZAOcSfHNO8GH7/iUpkf4oNNnEw3+9on/BWIiRUo=","*✅ Le texte 'Répartition de la prime d'épargne' a été trouvé à la page 3","*${text} = Participation aux excédents, ${page} = 3","*Vérification du texte \"Participation aux excédents\" à la page 3","*✅ Le texte 'Participation aux excédents' a été trouvé à la page 3","*${text} = Evolution des valeurs de l'assurance épargne selon 3 scénarios de, ${page} = 4","*Vérification du texte \"Evolution des valeurs de l'assurance épargne selon 3 scénarios de\" à la page 4","eNqNVUlu20AQvOcVfTEmAiJl9sVXw0aOQRDkPqbGNgOGEkhK8Bfyi1z1Dn4s1ZQlygmySICG7Kmprq5uUsvlkm427VDaHZXnocv1QOtCTaZtfixkablcvrndb5rdUG9abPW0z03Zdf0EE7nvd11uq0LjYZu7x7ZQXxogDfXVeGhzV28maFfadflW2oFuclPtmlOWrvRDnrjHH+AbD9XTeGDCd78m63L1lAcqJ4HHrWlnPKx31VFgbntqypz8de71eHjI+02X74G5ptsXyY8ZNQx1oU9n5H23G2gAw0Ouu6IWJFdS0tXH3A11VW+PkvPuGa4h1RpHevrM92qlHF2dmOt2jwLBXFo42g1TJQ+bdj1dbJtcHdO9TqwXtKTx+8mKL3OlRw8m68+Gn9XffLj7q75tt/lahvFQKC8mMN+/+PZnS6t/Yo+ihs2A0Av8N8lz7tfi/9eg+4mWJOxVKy21g0On7znoSQmnLOFiyZdW4tfqMCMCGSG1ppCAMEKhp1rE6GZEJCuCdaRcAMSKJA1+XZQzJFHAyYQ0BpAgTNDkRULiE8RISsJ6SyaxlCSi54iOFxBFSomoJDnHxSgtjHcc82nOZTQpK5QNFKxmlIXaNMWMmVGGlBc2OEqTahWE5ZNeeHWBsqSiCAmLUIkNUEmkZHhRkHPGOdJASMbZIIHTWrhgOerjbKbxpI2wkl0PPjLOCcU4i0r1jAu84ZFRC5m4Vh0mGZpNu+CLvJGiAc46xQ2SqAO4JFy64Eu8oR3zRcN8Bk0Fn4GFcuZD9xFxGAYjtGV9xokAfViknzthFRn0HL0xUDnljSgcxwL6doHTHGEb4T7imA42EgMjRZDzCFmDtguNbljhPfffGpGQBYtLs8/WMoGTkdxLP6wHUeDF6XkGMIw4GdBQyPesz2K4UO9peY8GRccFJskf5JpGSsuVkseHRcZr7a6VWUXNDd3jhFv5laItOSlwht9ub/E4XC0ovsFLn+7q6Umf/wZ+AksYopI=","*✅ Le texte 'Evolution des valeurs de l'assurance épargne selon 3 scénarios de' a été trouvé à la page 4","*${text} = Informations complémentaires, ${page} = 8","*Vérification du texte \"Informations complémentaires\" à la page 8","eNq9V01vGzcQvedXzKWQBUiqZFeFk5shxEEApy2SNndql1IJcMkNPxbOv8mx6rn/YP9Y3gxX8iqxAedSA4atXZIz8+a9N9R8PqeNd0m7TPo+BWUS1ZqsolbtNV3TfD5/8dbtfGhUMt5FqnzT2v7QaJeUCTrS71tr9vKS6ol5WCrnTLAs6DaYqPFWxZiDcpWmCxXSgq7obnMzpbunVtXepBmpTrnEKVXeVTZHOTvzJ+SbxhtmFLSL2uydDmQ1tfioczg7E38p4gRTI6hJ/YF0kocWtSAFV5lW5XvqD0OV8YlgC9pghxljg/RT8LnDLtIOp/WHneI6NOPmalOW7fuD6w9BccSzA99aihO15x5kahCSCwfGyDNzoo4qFRlXHByNNQVnLDJIuj/oUaYLusPpHWLkULao6m8UgNKTJBaRJLbgnUJKduJ3uwB0tMWJVxQr5KiC8WWvdrVmLOii5pI6H9TWAu7Gf9ZuRqcn08XH7yKeFeUYHYUsVWuSsiTFozT81tmkUYmVjvGx+lplSip16VejI9eKbbbKdiBvqXtAqs6VnIPubFUsDDhfI4l+j9ho6/+I2kPUu8INzjKWnuvQaSZ2HXwRahs8Ytage/+FstOkatWmk/4SktnNgHpSjWQSDZcejTMRLLHC/1IKq61RxumiW+hAtaoqCzTt8QZ/O/aH/tB5m7VA1yhn+n8AwbjCBb0+tbHxtdmZ6tuM7Kl5gMnibYf/WHYnNcQTFx7NpdUisxmvSj4nSrppI2u59SJmzmibWbEMi/DO4qlyTog0No3+X7hPQU56y4Gh0/7wKWvR5agRRe9YbX2IT3nMSL2Fj6fwUjMKpRZGxmDUtMJaE48u9/y8FxurcjHMcc9PuA44xGdDijnAtcmznYkQlKY7RdabIplJf4BOHMaCwcAITiKyhnPy7IBAa6B9seBingjJL4Ukx1Mv7l7fvJ8SgoKPvM1ObqrKA4zbmz83NyTjgHH7kE1EiTpJIa9RZJz/Be6S56GjXXookPUz74xmIRRv3xldABC3rLUgMKQQiydbU3IEj1oVdujDTLzHN012XBAfIML0gn8c7LVKmbtS+KYD7MHJ5xl5eFt5xQG24vTgvymzsrQHhl4GxqxQHvgFRn2UHU/Z/oCxnAZ7e4xmAyzfBhGz4okev60F0Lx591H0ouNQ2aPgDCe73GBOeSHMAOmg5FMnhyUlEqAx28wWwDj89vZ2ytOr1bCzHYrtjGKCByjVoq98wWCWE7MuW06eywMalQ4PsRb0wUiuo1RP8eEBYklfqFAzSAfAKq6TxaThULWePaXUZ0HIt5ij8EsAfpgNJ9RirAecP5hoLMLeBr2LrGRUhf79cZTikXDcFB0QLd//aGow4SDTqPAV4OXgTOB5eX4Z6Q97ICSuf7KCeuCUUHq4K/T/WX26qzENBXDGz03AVAQSEbceSozl8iXWxI2an3WKOtwfo262ViiAAjBNDaNvLGEHpxGUHKiqSrdJyyDGDMPhZrhBjnzZmdF8g2d2UNpx9peNRyUd8VcypDv/WRC0Bn2gi6vtVCxcbpxrYu8RcPmJqSwTNzBN0UnFEwU5A3FFq5nodfPmRk6t+HYqHQYSZltU+jAlZHx9GmzhB9k20fc4VObzxNjIWFXeAkUfpH0ADAznG7Dl8XmEW/KuUunek2Ie6Ce8PLugx2EMD/4l5aCfxedEAcZ1poxEFhh2ZJvKzRrtOo4BLRe7N7j3tpreZXbGY6EDwPEc4UgXaMGseP302Zfj9+dzBbZTAwj45y1m42faKOAFI3r19MLrn+ny8nqNLzX0csk/L39Zrdf4dLlcrJaLy+XlmpbXry7Xr1ZXi+vLJd502LFe/LpYUUvr5QR7FsslXayWy5+mdP0C347oVm5Go+9LXwHfxAK+","*✅ Le texte 'Informations complémentaires' a été trouvé à la page 8","*${text} = Renseignements médicaux, ${page} = 8","*Vérification du texte \"Renseignements médicaux\" à la page 8","*✅ Le texte 'Renseignements médicaux' a été trouvé à la page 8","*${text} = Conformité fiscale, ${page} = 11","*Vérification du texte \"Conformité fiscale\" à la page 11","eNqVV01T3EYQvftX9G2haldAiKsgp2xhiFNlcjCY+yANy7ikGXk+tnB+jW9hffYllaP+WF73SIvWu+tKToDU0x+v33sjZrMZXTgbtU2kn6JXJlKlqVbUqoWmkxOazWavPlhNwZWmW8Vuxe9/8y61mq5TTLqmt66ujF3QzZxm3726Mwi+vuNXR/Q+aRwOdNE9Vx4/XyP84u3s5PzknK6Vj2ZhP9Odi15TiZ5UGekXutF+aUo8qY22sXuutSQ9otuCjs9+PqOz41M6Pz/Hk6XRvy6kfCPVi/KRh3twvjHc+IMJpcL5yyfdtLUyqNO65AmPWu9aF5SNdFLQG710xlM1MXJWReMsVQlB2urEL1QIySuLtt7pnY91iCSgDkm0lNkLzkFpZqr13XPgJ4dT6r5QdClS4xqMPWXQAyDz3SqYSqNEGMYJ9Oh84ICbZEJAbQ5XNhCjpgJyrRaI4zxDGpuabuVd4PaQLZoHU+YxB4wO+hA+wcvw5j6pe7wABzDiAvO4RH/8foVe674+WIPQsk5BAJskm48qNBQYIN0oW2kJncwZK4YNabTlRqUUBuzxxnE9mnfdGZCpJ+suCrrQMWpqNKejMFFtW5tPYNqnNDE1P1gIKjlfq31wln95/BwkDOUb52VkBgI8OSyw1bAODf179OfMkkEc4WlsxVl4uXuWU22k0k/ad38xz+oe1+4bfmN0dM3haOeHqe67le1WWJdh/gYhRtN9bXhewMqAhqhiituLA6MMa4t7XpqKBUJvmCe18IRc97fUHrEejegavy3xWKWn3W1BdraCcwg0X6h8lMVMqS0wbtH/ndm3b6e7xTUVBo+OO7hT9zX7Q9MkC+gha9OAqZVRMUehBUhoin6pBRUpKl9lPXCzp8f0EZoP0qlr2ojdValC4pdC2L+iqluVtfJr8W9gOerEa+jUYye6r4yT/0gjnL4Wy9QsSP4JbVKAzUn0SJW7umvZEb0oFh1oC0/iZ1yioHmiex2csdPsXtsOJC0+cGtiZSpFLxQuE5cUoo1HDL06sZuhCstyKZZNHAaPAFb7TKignwo229CtQER5Nah64hooEDWONpilvXcMRKBb1gPTl4vaCXtnq+Q8PBkFw4sfbGwFHg6r4X3oAe3nuJ9McANxgJTTq7LUsn7xBfF/0zvP+lBBN4aWDiyybDEwmj/lLNZTmfByIre+JR4dR4BjVqASRLYYzEeemoUP29whCewnvNTGgwfczXwylwfZW8yQr4wfGa9kqPQSnQcl99qA9FpD2iuEMTlsXsjgV+JIgi0nK/nS4ifiwPOqMdaE2O/iARLEfSFiRsiglozDwfzq4hB1jUDEzh0Q77kuuwq46Tw778hUeoPvnjNakb2Zq/fKAlKiORigYdK2sCDVDFdcPdFPaE3wBI52AIX3+hFb5AtBYnO5rSvlw/dMyxNfXWT2bPg/GIRLAbD2q7xXctmwybIIdtcVwePFJawa8k4QSK7h7muzUAOpxj0Uw6dMtxpsrp7AIgo6fd1fvu8u5++n1MsnCwNcRnTFt4MBarz67Am5dcuZ7RrXLYUNGuVqaBcQwf5G6FmIRFxBvjymhI+V2A8vtyITceTfsDITU06NvQydVFu6WVtD/mwIoyxhIw2mL+iWCdV7jESviQz1ipGFMco85X6cxSfEPEc8fSEA2u4/zTSJp6LzgHtVmN7jIEEv/OXm/YJRHK4RufMz96b/S3kKxQwLeDpc2uj8EZ9M/IlYjyf/T58d6LPMiXd8WsgtGPdCO/yX4ONgfyF71FSM2xswo0WffJnAdvi+q3UZsVimRvEK/1fQlRH4R/9q/AtrzcsS","*✅ Le texte 'Conformité fiscale' a été trouvé à la page 11","*${text} = Compte-rendu de l'entretien de conseil dans le domaine de l'assurance vie, ${page} = 12","*Vérification du texte \"Compte-rendu de l'entretien de conseil dans le domaine de l'assurance vie\" à la page 12","eNqtV81u20YQvucp5iYJkBxZtgvLvlR1msSA7aS2EyCnYEWu5C2oXXqXFOwH6Hv0aLWX3nuL3qHP029mSYqyHSABEhiRxP2ZmW+++WY4GAzoxNlC25L0XeGVKSjVlCnK1VzT7ogGg8GLD1ZTcIlZr4r1itffeFfmms7LotQZvXVZauycriY0eLT00WDz+UdeekmXpcbhQCfrh9Tj8wDbT94Odse7YzpXvjBze08fXeE1JfBJJQUd0ZX2S5PgSWa0LdYPmZZLX9L1Dg0P9w/pcLhH4/EYT5ZG/zwX8wuxvpPc0HuvrS49pR0VQumVxVWff9w/6l64RR9W1ivLX16pQpNVJgS21Kczl6jMALUewxy0yTLt27F8/rHOfPmnT5cw76wkTGXwoe1hj7CF3GzmGcLcu9wFUxhs/5EA0btpZuaqutfYmfOL6he41UHsXufeBL1ltQsK7NBexb/MGcIKZZEMXhXbm89OJr0enclqjasiZBs/5hY0jYcDgjQ2Mbkq72i9ytarBcwHSstnrz2i//6AhybFJlORPYvrYNGxrOJO+H5b4lMW1qsQFzqoD23TiuWJK5faFyUzvW1CxwpjUlrFywi8Xgy8FNxigW+upO3nKZ6jKEOvcQOh8c6UXcG1/EiVBRt0TQIk1PxpFcRLFFYRgHiFHzNjW8g0dhYI7MYhqH4b0Y3RqQrRRZA9KTPCjXMpAbk0NaHwZlpWBMCpu2S9SiUN0WzOxc85ki2cqc2WxomlYszEjFfJDRIXkYSnNjQM65MyNhhCeh5nv7jPo5czyFygDHIWaP0nlVC3TXqENoq1BF9DovPCTDPdtmoRZsuNykFKvYviieiXKPsn3gBeeBmhxnaQUZnmsPyS03ohhSG8W5rICGMZwyZngMKkkZ6Inc8XepGHqnI2xGvnu8+OR6BLyA+CdD5ElJr7CYahCWmJQHIwuU5gpMiGGH1aMILV6YqXZFHpBas10oa1jsr9+iF8lVYk3UZzOQorUmdRtpwy7aFfVqOkQbh7HFuwWPARkKiCb66tF5Smyt5KxTUXtEGvRQAGCoNyU8brmnUiHH6pGl7WF9QOzrgbSpCd5/jRR9Y4PuDI4bK/0VcgJ6TiH46rgBOxXgH8OZ4au2RnOCGh+Dr5bkskeWYYeFUiMTZUnOAMwtLeWD1WSsUfS9ZCuSytBSoqSPfsatLboffOcOEZuOYLxV/V1PmUayHlrUUt0HBR9LrS10dSK0KpUKd5Zm5LMFFQNrPZeoX42Z5cwjDmRvi2p6ibS23ci3tcf7pXpbPeM328Z+p17wl1gysDQ2HnmdCyxaSZCRChKA2gkgvBTI10YFZhaFBmgmT8OAbAyYLQFgUL/ky6jTRnBr3Kf6e0z/YKzhIjgkYBjmBTldkQoitV98ocRiPUxUJXJhGeymrIpjogIbEfRcNwvY1qN/TqmuSvLU3in2nnnvUmdxYTVYXlgmcn28xx3CPEKuvFzNzhf8CJeHkPU7SIVIFM45oNWihahGnWD1wxmMVKKciNo1U0gM549rRTgehsK5i6/hin9Qq1FJtZh2k/U2UIIn1Jpnwswy6uQpp529O049oosriNeVbrH0+HKgwyaDn+Nu26EuMQudUaJDQUTDiUQCchFtHBVAYhyIeo8KwMfKjjkgI2RYWlnSDDsa8eP64A1UQtESOkBEBCuQpz2+rQ9eyQtgsGZZhnHAuPS1ssijOa0LfS+kSlXrcGEyFjLS+VV3HmEgLVTrFEbVpXhKVquFa677bGo8IHkT9oSEyCmknWChNEvcSlQqpRQoauYK5dzT16dRT2kpUMLwIixpw7IWgq/ufKxF3JjTMQ7GNYhIszZ5OaRgu3iMUol7T6Czxrx9Cv2mKd9diqc41+sf5LdAjoRGNGuGM090dVtqqlmafQPYN0ouO2HpA0IaDTjPdNhbnfddJ0kXpO6RYKRcqDx5e/6dely8onW76SQzANooFJOGAIssobF3MGqYohfPkXQo73iZmp52ocrAj+zDvGczufmQjpDKAg7d885Vcf33JsazW+JR1952vGd5+iK7wIxAn7aOv7qS3O0Hw+D3d3RsPRAXVr4HsnIoeD2BQ27yqPW2FdiZh8WD0e55Ebg4GcLE0aS2U0Ojw47NPpNb0/eTWhyclvH06vTq9P313Q7ng0pPPJ5fXpm4tPJ5OzyS+X7+j15OLiU5/gH/52x4f7/e19NBru7A6j88PDo9H+0einZ57tb58aD/nfeH/34OAF3urptbGxCpsX/f8B7GTuqg==","*✅ Le texte 'Compte-rendu de l'entretien de conseil dans le domaine de l'assurance vie' a été trouvé à la page 12","*${text} = Déclaration de contribuable (auto-certification EAR), ${page} = 13","*Vérification du texte \"Déclaration de contribuable (auto-certification EAR)\" à la page 13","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","*✅ Le texte 'Déclaration de contribuable (auto-certification EAR)' a été trouvé à la page 13","*${text} = Proposition pour une assurance sur la vie, ${page} = 14","*Vérification du texte \"Proposition pour une assurance sur la vie\" à la page 14","eNpdVF1P2zAUfedX3JepIJGQhIa1eVpVYJsEVUURmoT24DpusZTYwR8V/UUje9pvWP7YjpMK0KpKce71Pffc4+NEUURzrZxQnsSLM0w6KgVVjBq2FZSOKYqio6XRjbbSSa2o0d6QV4KYtd4wxQXhGSp2UlCWTfIJfb+n5fxyRjP+7OWh7laXciM5618OLXQlUa7+/qGl6dqd3vdwlVwbQcfn65MFMuUIRJSjleaya13XnpLSNQlHDWrCMoAdNt2J7pcn5mklu1fwrwQFjOXQaKH9TlSINe/z/KClMFYrJSxGNk5y2TAgAYNDF8Pc24Zh4q6FLHQGxkIJDA5+b0IgyvZ9MPSQtaB76Ywo6JaVDG8zUCpHIBpQChpndOXQgMudrAqady1GZ45JE7jWiLCKrY3u1VEhcM2U2tOdF/SY/iz6RQni8+61NHiOabGcnd1ozioJpYZN828UUTrNErDAfFsAXDIXCkkxaW1gXlCSxvin08k4zGD/ywJj0Z/cAHxsT+gxG7ChTi1tQQ9IlSFZ0Epwd5CGO8zWB0XdVHoPUg+YH1yZfyGh+FP3GpivoIN3ha3XumRftkb7RtTeeVHF/ImuopoFheDDjbA2OAjIPpxlAZNxxLQ00jpxDw27tnnSCpmrviWYFMnn6Ti/yPIsp689Nt324BtDN0xtvQgT4fhRG5YFvSUGv8OsXBsQbbQqB0mgLV1qXJf3BI4Ntil1DRPBZQDbsuoUAfgJCGXXbqQaboOwLsRVcBMALZxqg+HKPm1piwPvWsNC+IPD4iA7rUayoj3UI9yhyluJEe0pOe2DsKFEfTgsAGi5C7ej+w0zkkSTZ4/GNqb07HBjI5om4Tcdp3mOtyyJ0yTOEgiWTIosL9LzeAILRbRDRR5fxCk1lCcj1MRJQsdpknw6oTQ7wveCrmV/xT98Qv4BnS2NoA==","*✅ Le texte 'Proposition pour une assurance sur la vie' a été trouvé à la page 14","*${text} = Personnes participant au contrat, ${page} = 14","*Vérification du texte \"Personnes participant au contrat\" à la page 14","*✅ Le texte 'Personnes participant au contrat' a été trouvé à la page 14","*${text} = Prestations et Primes, ${page} = 15","*Vérification du texte \"Prestations et Primes\" à la page 15","eNp1lM9u2zgQxu99irkUdoBIlZSqdbWnbJOiBbKF0Qa5FHsYS7Q7AE2q/GPUb9Or+hp6sf0oJotggfXF1FD8Zr7fDFUUBb23JigTSf0MjiXQoEgzjXxQVLdUFMWLe8fG75ULngZnBX8qkN1pOXAQazzdS3Cqo2scGVbKBDdPeLwNHKiXk+iOPttjR1vETVp8iYq+1X8jvL1+dWd71hLmKYduOKhUg2Hxnk0PoS2f/X9Cn5fM+dzaX9C3Bke3yh3Fd/SA+JB2Ovqq+qCiQ1ncB5SSgygshu62OHKqbevsXnkPPcJLUWmtuvt50vM0frcmGTmO2p4h092xOUSVEo7s8EJadpSjNFokArreOqf8aM2Qa4UtugG2ZxtOEUca7FF60eA9TwfWlwiYkBSGedqLkWSRlA8pbpCMIOhJKw8lM0hmfwDTeXKcwnDpfXQpbZmQ0NeVaDqTgjMadfQCE/6Sgo1BZSXzDCQErJzQP5p/o6EkSPIjIrEv6dacrDzNhtXSLw5Gp8wj3qfEwImSHwcDc7J1ckSem3naRTiJqXYMWqCOqrqs67Kpmja1zsPkgnaRymxxSrMk+YAZDepm2aA1Lzz8xfNc7z9+WHJRYCd7Fhh4wIo/mVNiWND1vyX63KiTKJp/EfrM7mAUfT/vnMDi+uHTBdXUVPT6avX2qimrippVW1VpcSe7hHvpzQBjY/YHxD2nDojpeeR+GWhoHVgMre+2SfCKjlZ80q3rt2UL0XpT4o7lso/K+GX4mtUbbG+qxzi8LmFcAxcwL2POzfEnrmw/TwPALPk5HqARHksDaB4lsKa/7LDcqJFFpReSEO0iJIMkD3QC/Lyz/vPhywU6Azj7dBfAMLFjDKz3iXzqOZ+Xlqsn63+QT3OZBDIU6pWOUvRy+X8z0ryiptm0G3TlXZV+717XLT42YFPWVR6JatM1bVdflRsAK+iEE235pqxppLZaVbkb67qqXoJt8wIfKvqQ/Tz7dv0DaKazGQ==","*✅ Le texte 'Prestations et Primes' a été trouvé à la page 15","*${text} = Bénéficiaires, ${page} = 16","*Vérification du texte \"Bénéficiaires\" à la page 16","eNqVkk1OwzAQhfc9xduggtQY2yVV2iUI7mGlk2IUOZF/oh6HZXMOX4xxJUQRqkS98ozf+8Yzmqqq8DK4SC6BjtEbG7En9AajORDUBlVVLZ7z7PLc2dYa6yng1aE1oQgnSyv0SxNC8sa1BAoRYUih9TZy5NCZiZLHPmH05M7XH7m4QO3z3OZT+C5PPgzOEc7aPP+3DHGakYP7GKyLK+TPAu5Mir9UgaPOuHi1XDGOxrMgzwfTU7iKQmAaS6nQbnN1Pp/KPKk0w/kb/AHveebmLX8cfVGn45Uhr/5QBdaP0LqpG1TYynK2T6quOdJSKCm01DVks9P1Tq1FoyW/TOyoxUYojKjlkj1CStwrKe8eoPSCFwVv1pXeLnbnCzYC2Ds=","*✅ Le texte 'Bénéficiaires' a été trouvé à la page 16","*${text} = Déclarations de Fanny Calabro, ${page} = 17","*Vérification du texte \"Déclarations de Fanny Calabro\" à la page 17","eNqNVLty2zAQ7P0V12RkzZA0RVu27Ebj+FHGzqRJC1GwfB4QYABQE+drUoZ9mtT8seyRkiXH45moEQnw9nb3FkjTlK6cjdo2pL9HrzjSUpNRVKuVpskZpWl6cN21pVFeRXY2yP6tsvaZrpRRC+/osoy85ti1gULtPF50IB3Ja7MpUWtdkhl1LTrYlfZ01zB9cpbuBfRbo3+ka9cE8l27agx3v7yutI3UWHIN1aYJrBu/gQ9z+kpfGDuckNGHYQwAg7+LSfYvIAD6GoraEJZJmZoth0onIMU9PTyx0ZBlokqodGgE/qqJrnIL7ISEHrmuh6LKRZfQ2mE9gUdelY9NHLbkrQZreTTOrrpWUwCJtFKeLVYHJrCvdNVCRVnoWtO1zrgVa1GKph4ct35SDUMCINXghecgGtAocgmftJ/TIayqDXtaKhhdAlwFuCJig6izigH5vBnGw/gd64qMbuyaA6Y+WJcMgJBPkwKyOVD3k9bask96W7v2CVaJHJmP/J9Q0JWC1P7TvXHLwO7lY+kmiMhZQC7md92fOX1ulF3OEcNqwdoKUISkMD/OUHa53o5y09CKLZuGpwOvw8nsmJ6ycUIoL5FmRprhppXZvmYCVY0XN0uwOAaGt33aMG8LZI1sbe3p5W/sgeXPfaTrnQpZBhiK8DQ/EbIfuxYgD1zylvRy1FjdZwmz69MmvLfe1dpXykpkhm6wtW+0OydQIRAUWYKxVxq4YiOj3SPcD91QfK7x6Wi/6ZGY+gZipFYcUzYi7I3a+VQUXTNCG/bVCNTSVdA4WNBHVh4kmWa3Rwj2Shliu8R5xNCGOKmXTCM33gGcB1dGKgQZTbmn6FVCT4XPTdRhwwXayzhcE3BJ2uwWuAKwWoDFIU5gxZtAYrn7HcfvmP3ioCjBXPpgvBq6bAzR7dWWcr45/m9kZBHXBz9IXs4yOjmiophNZ5TSeS6/85PJdIq3Is8meVbkxZTy2UUxvZgcZ7Mix84aFdPsNJtQTdN8hJosz5H/PP8wxjE9wGVNt9xnbO/+/gtAkh2m","*✅ Le texte 'Déclarations de Fanny Calabro' a été trouvé à la page 17","*${text} = Activités sportives et relations avec l'étranger, ${page} = 17","*Vérification du texte \"Activités sportives et relations avec l'étranger\" à la page 17","*✅ Le texte 'Activités sportives et relations avec l'étranger' a été trouvé à la page 17","*${text} = Généralités, ${page} = 18","*Vérification du texte \"Généralités\" à la page 18","eNqVU8FO3DAQvfMVc6kAiYQkkGrhEkW0bJGgrVQJcR0cQ40SO43tCPVreiSc+wf5sT47y3YvPXSlaO3xzPOb98ZJktCF0U5qT/LZDawcNZJapp4fJeUrSpJkbz1Pep4GbpWbJ0tfvKLPRlPt+2F+saHgh5dtK0mwslZSxy03StL86qRNRuMtsbV+mKcDeVhRHdacp1SP8udy3MzT0/yLrPGdCoCW+sH0xiqnjMbG+CFGBbgO7JCyHxFZC0SxCJRHXMlvnDytB+N7STfegRzd4nB9c0vf6uqOipQ+bqkZT7wlMk9oESh0H3t+UELiLq8lCEnrOPAJFUuMvRvQrgQBWdEd1Sl1CiqxQvi6rqm+omveiHOlG9npICE9oR8NOecX5AFtkLAAmEoL7lnEHKj6yEoHTPF9/t0FP74GHQIcdcaph4o+BOlZNwTx4qI62W3NKefbSAZ6Ba7/oyDsNB3GQKtohxrnSf5Vi+IFCC+QLNxRkE2A4WJgXuBvQDH2nVH2KNSJXSJb8IbhMRS69265VosWilKU+I1kIAfrTuPYiM3E7cJUdPHpcvttpUIK97DEP4cpE2jtH4kBLRphoxMj/GmCE0g3XYcDQp+Jau3xkrsZFSFk7+JkA7g8pqJYlXg2dJaF39lpXpbYFVmaZ2mRFSVlq/OiPM9P0lWR4WRERZm+T3Pqqcz2UZNmGR3kWfbuECLu4QHSJeYAwuy8yT8tD1D7","*✅ Le texte 'Généralités' a été trouvé à la page 18","*${text} = Renseignements médicaux, ${page} = 19","*Vérification du texte \"Renseignements médicaux\" à la page 19","eNp9VctyGzcQvPsr5pISVcVdLymtLPGicl5HJZErLl9B7JCEswts8GDR/pocxZzzB/tj6QGfspSoSiotMJjp6Wk0iqKgH5yNbBPxJnplIjVMraJeLZkmd1QUxZtHtoHN0nLHNgbqhm1jtEobenCWfkkGKXyfWraaZ/TRRc8UlWlbJrakuxlN3lX79d6ZJsjyH8sZ1TVNSvopcijWLgVSOibGMSlDLpFa89fdzrCNw3ZMKpF2yQdgDFTjr7dmePL4UNYOWw5jSW2sVr3SBkekGXS1BhpqklfI27dJztM1Be6UsRzuP9G0JFXSr37YBtQ+VJUq0bs0bznsaQlIgbQAJ5th2P6ZEWP7Ilk0oE2DBOP8ydSpVjWGc3heMHZhfJeRaWeXw9aaqFoGgrmUZ3soDSTL1ObmMhtSbc97HsI9jVYOmYLkQYea+2icBUU2mpUJUXXGGoC7pE90dU4yCMpzPrIcZNXNA/u1khyHOoCFs9cl/Q7gKxd6gWrCLmZPAG8EDujv5qlV0RmZRQCiwrSBenSxFh4VQoSkyRRrTq9AO9pxQI88w9+CjXaM58gLFaOMQTiXkaQ2qigUH8odFQji6pLen2RB+j+VcVITKJOcGAJm1ocveuXiath61XOKPN4tGSV6Bb5dQOuWSQi5yUp5nsG7BYcAWiy3z3XSA1YmCjHzdnjq8K8L2HHKR6PBWWYMVboUDp9CO+SAexlc153EKHmt0S5CtDTqlQf93PUtLp02S+U5Cvjdv7gIxdniGq1hKepLSf5bcuaeHuae334u371SCb9e+g1HocfUD9uFUXL/sQYRnehshu3n4a/MCbJgXmcDr14ZBWFqtyVQKNucpeHFgmEAYG2dreJ48MD2C3X+qKARjgQ5Q3MzqiblZFpOq+kVFfTRBIicOt5FQySQ41PmUe5szsPa2PvvMSPcGPoQuV8pUPt4kNzsfR/5wXXjrGTrOimmGrQSAC8dU0hCOlcWf6WVmpuTm93TiyoFPSbeT7UxGzFPuq7H8Ny6og/o9C4rbf5S3q+Seq5v3Ghw6Q+3e7Hwx1GJS2mFWv5bj0I/4QukCY0iwjfGrdVBkmMp3Rg1H55ETc8PnhvZ/yW1MBhOmxchLBe+h5xZTNosOUSz+DYKxglxGE7hRQ28PJ2zAnOnVooOtxhvhYjoEDTq2GsjuzJKbeB2l5DhpCrz0wKa8L4N2xH8UuS9EfvcfWYtg7XV8E92QNmX8rrdGSyNoP0W1rS3YKAzdi1NLLNgw8kE4HO4PkIWisrZIBh0STdvaTq9rW8hirtKfu6uJ3gcC5pWJSBC0TVVt7NpPZtclbfTCjtrnKjLm3JCPdXVBc6UVUWjSVV9dwmffYN3m36GNKXj01P+LyBv6KU=","*✅ Le texte 'Renseignements médicaux' a été trouvé à la page 19","*${text} = Origine/Provenance des fonds, ${page} = 21","*Vérification du texte \"Origine/Provenance des fonds\" à la page 21","*--- Contenu extrait de la page 21 ---\nOrigine/Provenance des fonds Oui Non D'où proviennent les fonds qui vont servir à payer les primes? (cocher/compléter ce qui convient): X Autre (préciser):Revenus de l'activité professionnelle Epargne personnelle X Revenus/fortune du conjoint X Gains de loterie X Produit d'une vente immobilière X Dons/Héritage X 8/ 22858 - 90000094155 - 20.10.2025 08:25:13.820 - v 225.6.1 p 50'000.00 (100%) 12\n--- Fin de page 21 ---","*✅ Le texte 'Origine/Provenance des fonds' a été trouvé à la page 21","*${text} = Identification du proposant et déclaration de l'ayant droit économique, ${page} = 22","*Vérification du texte \"Identification du proposant et déclaration de l'ayant droit économique\" à la page 22","eNqNVstu20YU3ecrLgIUogBRouSosLUzEiRtERcBAgTdjsmRfAtyhprhCFG/Jsuq6/4Bf6znzlAPJ7Vhb+R53Ne5555hnuf01ppOm0D6a+cUd1RpqhW1aqNpsaA8z1/9WmnT8ZpL1bE1VAVqnW2tV6YjDYP+UNbKDYewHqm9HFXOwh0OrbENb4OmW3K6aWt2xE3bH8Rkpxs4J88xqONGUzDxsg2y5W2DrUr7dOglQMlmS8qY/oA1vHvECOLKU7bHRoOrnmos16gomuCfUvIzMdyYtEfMIDmwDk5T/43e/vKe5ksqimKaU9ZyzdrR1f1YEtGGSgVHIxt22nViUY2CibE6SU9AaPt/I3pDohkb2dSmUk2sEbh1+1anK/1hZ4FSqSOCgRp0QUCDe5QzntJzoL97MeLbMOJ6putax5KfvDihcoQLef8tr9glBiATAUywqRXuiBPVtsp1rLEPNxFiayqPOEyVRQuw2//TwUMqxJMK9MHZgLrvQgcn9IU1fbj7Qp9vJcGnU69OzmPm54Rm3pbcH7r+gBbyDtZ6Rb/bZhJhhbl0TBoPcOSqqnH+TqU+Gex7wX0mrID7CCLs46+qGW4zP17RbeW09+L50+2EalumMwRR+0ipCnmWDN9/fFKOPKjKG6O6gU3Id81D2wBD7L8tgxBhIkVvIutt8GKFSoYhAsI7i/lw2gCJDqansgF/k0AH7eIhKC3QZZfTOEPtHXehVtJGhF8DdfccUcfCwBR1J/OwZgHWmlmNySCONExYO6nqXvlEfthz/3cpi/MluwZjOVJlp2p1X4NZDQb6ZPJgO7txqn3gyPxUPfYFQvTrlPoES+5WJEYlKPcozATbMEF7Wuu6tNKuSaMO1v1pg5tcmoJn/WHDHTdpZgDSIxvAWQUBDISCV8p+s5heJwet5B5mwsZjAz1BbWr2kSnUWgFmSO44rxjgPIqavtRK8DiCcJys9mHvj1onB2diIzrvuIpDtyKQVAA58cs63jDIqofhj2SSERQJtWV/QJMjCb/LaiLTeK/8UeOlGUOFaePHhr6gisY6SeWHGqrzHb86Py+YTb1h3yV6lqLvDkEzFBmFQNN8AZ8cpaNRX7kJTRRhFaLN0ARoxVamv44TpdggT4Eyk3xH4EZwSV6RLqCQAYj5YzoPYNvG6DG9hoGPz0KcFrkDnoj3uK6t81Gj/q/8U52vhcdHFP2AoX8EYtw/QnHqelLNVoeomk4fhUK79PAdcYyNBH2VqwSxp9Q0IngaqmeIkgT3pUTxFzTxoPXHi5fhrF/6JGATeSy3IallUpkBukxHqWmhbaIs1UWTMijag/6LSh0xwTjuWN7pCX3E+5zUezW/WRR0J8/PxuxpUUznxXRRLPBkX68Wb1ZXi8+nui9fyxXdzPAlc728BplvCvm7eTNfLrH6zsdyNb+aXiNITjtYLKc/T+fU0rIYyUdBUVA2L4qfxuDnK3wW0XuOj+/Fl9J/tN94Qw==","*✅ Le texte 'Identification du proposant et déclaration de l'ayant droit économique' a été trouvé à la page 22","*${text} = Observations / remarques, ${page} = 23","*Vérification du texte \"Observations / remarques\" à la page 23","*--- Contenu extrait de la page 23 ---\nObservations / remarques 10/ 22858 - 90000094155 - 20.10.2025 08:25:13.820 - v 225.6.1 p 50'000.00 (100%) 12\n--- Fin de page 23 ---","*✅ Le texte 'Observations / remarques' a été trouvé à la page 23","*${text} = Protection des données et dispositions finales, ${page} = 24","*Vérification du texte \"Protection des données et dispositions finales\" à la page 24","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","*✅ Le texte 'Protection des données et dispositions finales' a été trouvé à la page 24","*${text} = Conditions d'assurances, ${page} = 25","*Vérification du texte \"Conditions d'assurances\" à la page 25","eNqFVUFy00AQvPOKuVBKqmyxUiJIfDMOSTllIEWo3NfSxmxK2hUrrSvc+AMf4AbiG/oJL6Fn5VSUEIpcnJV2Znq6e0bT6ZQW1rTKeFK3rZO6pUJRKamWG0VpRtPp9BluFLrV1jRURLJpvJMmVw0tzuaUpEKkNKU3ww0SSSyyOBXpAY3CNn1n+s7JElG19Y7K+zzU8FnSViuKrqTTcmm2qmkjZL1a0uICRUQmXv23SC1dq3Nf6v6nQx1Z16XO5ZprSn9LI+C5reqy7yplWqn5LliQbd9trNM4ncwntLqY0Ifl2YSWF6RaWizpUm+MbD1fP1eUKxS7BmS5tdqFjE43VKIdxTzh1mePLgKyz15TFYFn6juUAQVN36lmsgt2fVejDc/UV9IE/Mhorq2rFPXfAzugT3MswBR9l5fS3dV2qv/hyRsoqNAXdxTq50/yP/m7e6R8xN1I5phWimqnjIJMo+ccxT5RrrHGBJjhnXKUTOitLCSwn0pjvoDbUq6dpRPZqhmlIk4Ei5eROJqlh7PkeKWVn1FynAoEAsgGQSdDkzIIjlrNHf3BoBHsCTrPB54081RF/a8Wr3WBN5AGXElfu/4n2vHowIJ1iRjkuuMNPGiWrFDhQRHpwPlQcxBNG9C1RreGtpDc76ozWwg8zHbjsrKarvuuGEi+szR+tkqXZeCLJQEyp9goDzmmvdXlfD+m80i2LUwDNrsN8rBEbCNiD0OCRoGE8JSPANjQvamuMVdGs9dHzTIQOKPxdW0dnIN6GIjAQY5JaDROrPADt4wnh903AjpkhnlHhcFjaOhBYfBVSc1TiUewVExvmFJZBhMz061yFRjTg19HNazyW8c5wqZYfqSLxcmc5jn3GxBO6Gak+yBmmI8gehkNDgh1xpB2EzU4P6wEuy71Ru42G/xmfckXB0lLSBp0VLRmBT/pEAekLnhvb/V6vn/vpq0P44ABYq1HGLBTNtqwKwrmzBvGXmNzQGi6sUwEU1dYqKFcTO/hu99fvz2Yk1ezTMySg0cjMozNP6YqTS6fmJjJU3zSO1uFJYBFZPDvaMDkl+AiZOo7TGj6gtL0KDvCwjwW/Hd8mGT4SDwunwFsfASsU9oiIotfxgnVlIkIMbEQtJcI8XwfCZ/hA0On2nDR0TfnD+hcWsY=","*✅ Le texte 'Conditions d'assurances' a été trouvé à la page 25","*${text} = Signatures, ${page} = 25","*Vérification du texte \"Signatures\" à la page 25","*✅ Le texte 'Signatures' a été trouvé à la page 25","*${text} = Déclaration et signature de l'agent, ${page} = 25","*Vérification du texte \"Déclaration et signature de l'agent\" à la page 25","*✅ Le texte 'Déclaration et signature de l'agent' a été trouvé à la page 25","*${text} = Choix du plan d'investissement, ${page} = 26","*Vérification du texte \"Choix du plan d'investissement\" à la page 26","eNqtVk1vGzcQvedXDHKRDViy5NitlUvrCnFToG7TODV6K6hdSmLAJTf8EOwc+0t6tHrurcf9Qf0LfUPu6stWTrUNeJcznJk373G4/X6fJtYEaSLJ++CEClRK0oJqMZd09hX1+/0XvxpJ3haqWYVmxfbvnY21pJsYotT01upSmTndXlF/z3Sn4Hxzx6ZTeh8lNnuaNI+lw/8LuE/e9kfj0ZhuhAtqbh7ozgYnqUBNogj0mm6lW6oCK1pJE5pHLVPQU/owoOHl+SVdDl/ReDzGylLJb+cpfZWyD4oFvWMYo9NzeuekkdFR2RPeRycMYv7+//3Q0U+2OqHaNSvDD6UIkoxQ3nOmY/pxK+2dcEr8YJbSB2ywtfWSah29Qn0eT8J4lKmSAwLICsBJLGVBpZrNmhWQBLQPqWruWlAWGxDFq6nGOqzoYARnyWGOh7lA5oC2ybBraJPAYGhmTemZXVRQpKQD+uCs8ltp/TNekIbpgDQrrgRtTgpyHLnsPck26FheWHXfxjJPIR9BbwJaekWF6gu09tEfU2kh0eYv3i5nM1mECEnm6gvuBIdbpuioaKb0TlgU1gU92wp6Qlp+YrkyIyUcpKuUQVyfkUwFGCojwcdzDvCK+HhDpui5GrQdWRQfj+ZPcrKqtdrkGm3lGtBE7gUSuWXTmM7eEp1WMyWRGR0CcQVUz141t9gpPoE9JnEjKAifNAySk/MJ49bvkVRYrdEtNWMNsAUYZeA+CWW8YphOFraqhIF2UyOR5QAzohR1i3VpPU2ltwhykl7akgECGxjoPgPInwnyKsScaqYMgCjGOaBbdXiIHL3Ew8tjAvxS+XxyhH/KTdn8kwrNTJyQBHjexI12Iu1J1K0ho92H0W4676VGuRA82alW81y9blZzoVH5m5bt1/TLTjVJRocFuREMeMuOT2YVJgg62YH0CKmWIo0BwziEAgI+hggGRBwAIzbxYacfE++7ejj5EgedMVhAyxITkUAo8p+0esnqT8fwvma2JbutuS0S9jz9siS7zH4jRT9IqHiQAROeZtgCVKR7XHXWKZSFPa1cmQ4eKEuhIyj7wkEf0NUx/dxi3x5CCLuwTn3Oo2JzQEZMWh4BOX3aCNrRlFrozVzZU8c39O8fj7heUgLUVPFBSjepTJY3aIWtlIeJ+6CquvkbgNiEmxeBQmxNebQmrclujPZE8SkqrzYnUtt5TswRriqLIevSUF881DYsmkdmJiXOgF2OhJ3SzES7732zEjrVxKp3lpuNFkPYBj2wEXwHLgIwPMvtDLVWU3DMbQhQKzMCyj730zFqW+LI890llhaPeSgkfxuLBVKlacEdXHMhiiJWUfPkOsXgqFVAo3NDK54ovPuCOCYv5YvtghkcDderfHOyX7v03TFNRC2KbhZ3R4EbnBXscaGsqc4FObnkLyBhDK9PXQz7VUzeXtPXF73hcLhVytYiauK30XD4jE9eHa2dLjZOXfXb6+epPL7K083Kh1hjkqqSMXk6gtTA3FLmwx5dIL6wMCJyzR8jUPZgG4EOnQYQ9OIZ2Y75rDP7zu53Hc4POHQ1P2ef5Cs9HhilE2yYOkvXaPUDPv+GowH+RuPLc/ot/77AByddZ+FsfYP+B7IC/Oc=","*✅ Le texte 'Choix du plan d'investissement' a été trouvé à la page 26","*${text} = Principales caractéristiques et principaux risques de placement collectifs de capitaux, ${page} = 30","*Vérification du texte \"Principales caractéristiques et principaux risques de placement collectifs de capitaux\" à la page 30","eNqNVs1uIzcMvu9T8OYWsJ0EaYF499AuUrS7QAMsmm7u8oxsa6GRJvoxnOfoC+wxbh+htw76Xv1IjceOawM52RYp8uPHj5Qnkwndepe0y6Q3KSiTqNZkFbVqqen6kiaTyZvPTlP0lem2qduy/Zfgc6vpLqesLX3wtjZuSffvaXJkejBwvntg0wX9ljUuR7rtnuuAz+/hfvthcjW7mtGdCsks3RM9+BQ0VcCkqkRv6V6HtalwYo12qXu2WoJe0O9Turz57oZuLq9pNpvhZG30j0tJ30j2abWiT1zG1cU1vac2+NZHho9wta9yg4D8Mz65tOqeo6bbcwbw4XOgeZbztc+RjFv40OhAEQaLcioVALnbBhOTecw40UkMOJCfDIDr7r5Sdri/1nCMUe/SraX0btuqsATjtXKRHVurquJTeWt1lcxizO6NcqZ75htfC6JWA0/iGLDWJqJawGPGQadTSKVchV8xLxYG35Pu2UgAE1ModS+Mg5vBTbVWBdhCGQQF89XKm80eKpA5qkfHlTBudlZ1gWJHKoIkTk4PKhj1US5M6VcASAw60j9/7euM+0Jh+JtphHnhXS1493zAFiEU7pN3TwgzPd9BENqGbhthwDcVXzCoNyuVUcJaU/KZeXlVQ41bwSqIS0//j3FKHy1pR5waqOR6t7XdthTaBgOuW5U3455TtCpqg/IDx8QgHggfZWBSuSnScum0tNkk412RqOAnhidnPiMAOF+YSslB5Zu2Ty9djT6vMPXdVpd+nO4Cy0S1JgnQxzxC9EklaajiH/TD6y6XfrEkVdv6IH6QnkkZ/KAtRa57QeUQS1ndn1ytqhvj0A1mk1lFMU3uC2fFobaki6Y5bXCQceQWDMPBumAcL1Pgxrzbum4LmnBlDBfCMlxrtuWzE3hQLjhe9vI3fA2EM0buBgMd0u0nas5SiCiAZfs68g5qYPWWWUf0f//Ia9ECZ+aowI6OLo0+Gpi3O4VmaD9UUC81HmWLFMa9EQEhe2gl7k783JqlEqfhbMjBUtsdmqbxc2OZ9fF+GBooj8eM5a6b/iuEWRwgBIsgqtfFWezKYlU4xUMqhPE6jS1YylJPCfbNYzYgG+Oy7DcW9IaAwjl7fMuJcR7gYYfNO2QZY8YspgRzh1QZMb7kYGouckiC1rNQHIvHlYXg51/6dvGG4MfCmlQuHZawj/AkWsUekesHnVc5eRxDO68XRV5zcHDr6kMVyPPEaHnkGFS/a1A9tDjmPt9nLmLMhJxYr4W7Sp5SXmNxpJb8/2CU3cAr/Jjo0eE8jTlbDbGIigbqe27mygkxeOd4cbGopJ0nALQ2ixxrUahlr8iibbAVzQRqifIQW7gJCi7a5s2LjPw8MROy/eIOL4vLLBa77Y0iyx4YnVzi9A5JmDSAR2vKi69Yqrk6Fsk+wgF98iAHD/KiMD6lT0Mzzrwz+5dheG6OmnNSDT+devze4E8c/WykFQf/6/4DEBLHoA==","*✅ Le texte 'Principales caractéristiques et principaux risques de placement collectifs de capitaux' a été trouvé à la page 30","*Get Length","*<p>Returns and logs the length of the given item as an integer.\x3c/p>","*${failures}","*${nb_failures}","*Length is 0","*${nb_failures} = 0","*${nb_failures} &gt; 0","*Catenate","*<p>Catenates the given items together and returns the resulted string.\x3c/p>","*SEPARATOR=\\n, @{failures}","*${failure_summary}","*Fail","*<p>Fails the test with the given message and optionally alters its tags.\x3c/p>","*${nb_failures} contrôle(s) en échec:\\n${failure_summary}"]);
 </script>
 <script type="text/javascript">
-window.output["stats"] = [[{"elapsed":"00:00:01","fail":0,"label":"All Tests","pass":1,"skip":0}],[],[{"elapsed":"00:00:01","fail":0,"id":"s1","label":"Check Pdf Text","name":"Check Pdf Text","pass":1,"skip":0}]];
+window.output["stats"] = [[{"elapsed":"00:00:03","fail":0,"label":"All Tests","pass":1,"skip":0}],[],[{"elapsed":"00:00:04","fail":0,"id":"s1","label":"Check Pdf Text","name":"Check Pdf Text","pass":1,"skip":0}]];
 </script>
 <script type="text/javascript">
 window.output["errors"] = [];
 </script>
 <script type="text/javascript">
-window.output["baseMillis"] = 1763024193809;
+window.output["baseMillis"] = 1763462759892;
 </script>
 <script type="text/javascript">
-window.output["generated"] = 1246;
+window.output["generated"] = 3699;
 </script>
 <script type="text/javascript">
 window.output["expand_keywords"] = null;
@@ -2102,7 +1831,7 @@ window.settings = {"defaultLevel":"INFO","minLevel":"INFO","reportURL":"report.h
 </script>
 <title></title>
 </head>
-<body data-theme="dark">
+<body>
 <div id="javascript-disabled">
   <h1>Opening Robot Framework log failed</h1>
   <ul>
@@ -2112,13 +1841,12 @@ window.settings = {"defaultLevel":"INFO","minLevel":"INFO","reportURL":"report.h
   </ul>
 </div>
 <script type="text/javascript">removeJavaScriptDisabledWarning();</script>
+
 <div id="header"></div>
 <div id="statistics-container"></div>
 
 <script type="text/javascript">
 $(document).ready(function() {
-    storage.init();
-    theme.init(storage);
     try {
         var topsuite = window.testdata.suite();
     } catch (error) {
@@ -2126,7 +1854,6 @@ $(document).ready(function() {
         return;
     }
     initLayout(topsuite.name, 'Log');
-    theme.reflectPreference();
     addStatistics();
     addErrors();
     addExecutionLog(topsuite);
@@ -2167,6 +1894,25 @@ function drawErrorsRecursively(errors, target) {
         // Errors may have moved scroll position. Resetting location re-scrolls.
         if (window.location.hash)
             window.location.replace(window.location.hash);
+        highlightLinkTarget();
+    }
+}
+
+function highlightLinkTarget() {
+    if (window.location.hash) {
+        var target = $(window.location.hash);
+        highlight(target);
+    }
+}
+
+function highlight(element, color) {
+    if (color === undefined)
+        color = 242;
+    if (color < 255) {
+        element.css({'background-color': 'rgb('+color+','+color+','+color+')'});
+        setTimeout(function () { highlight(element, color+1); }, 300);
+    } else {
+        element.css({'background-color': ''});
     }
 }
 
@@ -2182,8 +1928,9 @@ function makeElementVisible(id) {
         util.map(ids, expandElementWithId);
         if (ids.length) {
             expandFailed(window.testdata.findLoaded(util.last(ids)));
+            window.location.hash = '';
             window.location.hash = id;
-            document.getElementById(id).scrollIntoView();
+            highlightLinkTarget();
         }
     });
 }
@@ -2207,7 +1954,7 @@ function addExecutionLog(main) {
 
 <script type="text/x-jquery-tmpl" id="tagStatisticsRowTemplate">
   <tr class="row-${$item.index}">
-    <td class="stats-col-name" title="${doc}">
+    <td class="stats-col-name" title="{{html doc}}">
       <div class="stat-name">
         <span>{{html label}}</span>
         {{if info}}(${info}){{/if}}
@@ -2381,9 +2128,8 @@ function addExecutionLog(main) {
       <div class="element-header-left" title="${type}  {{if name}}{{html fullName}}  {{/if}}[${status}]">
         <span class="elapsed" title="Elapsed time">${times.elapsedTime}</span>
         <span class="label ${status.toLowerCase()}">${type}</span>
-        <span class="assign">{{html assign}}</span>
+        <span>{{html assign}}</span>
         <span class="name"><span class="parent-name">{{html libname}}{{if libname}} . {{/if}}</span>{{html name}}</span>
-        &nbsp;
         <span class="arg">{{html arguments}}</span>
       </div>
       <div class="element-header-right" onclick="stopPropagation(event)">
@@ -2417,12 +2163,6 @@ function addExecutionLog(main) {
           <th>Start / End / Elapsed:</th>
           <td>${times.startTime} / ${times.endTime} / ${times.elapsedTime}</td>
         </tr>
-        {{if message()}}
-        <tr>
-          <th>Message:</th>
-          <td class="message">{{html message()}}</td>
-        </tr>
-        {{/if}}
       </table>
     </div>
   </div>
@@ -2445,7 +2185,6 @@ function addExecutionLog(main) {
   <div id="log-level-selector">
   Log level:
     <select onchange="logLevelSelected(this.options[selectedIndex].value)">
-      <option value="3">WARN</option>
       <option value="2">INFO</option>
       <option value="1">DEBUG</option>
       {{if showTrace()}}<option value="0">TRACE</option>{{/if}}
